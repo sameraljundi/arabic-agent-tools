@@ -4,9 +4,10 @@
 Arabic test set and reports word error rate (WER) and character error rate (CER),
 overall and per dialect.
 
-Status (31 Dec 2026): the script is written and tested end to end with a stand-in
-model, but no real scores yet. The cloud computer it was built on cannot reach
-huggingface.co, which hosts both the Whisper weights and the open Arabic test sets.
+Status (31 Dec 2026): first real baseline done. Whisper small scored 33.8% WER and
+12.4% CER on 150 Syrian clips from GigaSpeechBench (mostly broadcast speech, much
+of it close to MSA). Details, per-gender scores and how to rebuild the clip list are in
+`results/whisper-small_gigaspeechbench-syr150/NOTES.md`.
 
 ## Scoring
 
