@@ -1,0 +1,28 @@
+# Audio stays out of git (keep recordings in object storage; commit manifests only)
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.m4a
+*.opus
+audio/
+
+# Model weights and checkpoints
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.gguf
+*.h5
+models/
+checkpoints/
+
+# Caches and environments
+__pycache__/
+.cache/
+.huggingface/
+hf_cache/
+venv/
+.venv/

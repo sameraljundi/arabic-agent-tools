@@ -1,0 +1,7 @@
+faster-whisper==1.2.1
+jiwer==4.0.0
+datasets==5.2.0
+soundfile==0.14.0
+# For --hf-model only (pick the torch build that matches your GPU):
+# torch
+# transformers
