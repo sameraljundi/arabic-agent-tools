@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+{% block title %}الإدارة{% endblock %}
+{% block content %}
+<h1>الإدارة</h1>
+{% if flash %}<p class="notice">{{ flash }}</p>{% endif %}
+{% if new_code %}
+<div class="card warn">
+  <h2>رابط دخول {{ new_code.name }}</h2>
+  <p>انسخ الرابط وأرسله للمراجع الآن. لن يظهر مرة أخرى (يمكن إنشاء رمز جديد لاحقاً).</p>
+  <p class="ltr"><code>{{ new_code.link }}</code></p>
+  <p class="muted">الرمز وحده: <span class="ltr"><code>{{ new_code.code }}</code></span></p>
+</div>
+{% endif %}
+{% if new_key %}
+<div class="card warn">
+  <h2>مفتاح الأداة الآلية «{{ new_key.name }}»</h2>
+  <p>انسخه الآن، لن يظهر مرة أخرى.</p>
+  <p class="ltr"><code>{{ new_key.key }}</code></p>
+</div>
+{% endif %}
+
+<div class="card">
+  <h2>دعوة مراجع</h2>
+  <form method="post" action="/admin/reviewers">
+    <input type="hidden" name="csrf" value="{{ csrf }}">
+    <label for="name">الاسم</label><input type="text" id="name" name="name" required>
+    <label for="specialty">الاختصاص</label><input type="text" id="specialty" name="specialty" placeholder="مهندس زراعي، طبيب بيطري…">
+    <label for="contact">وسيلة تواصل (للمشرف فقط)</label><input type="text" id="contact" name="contact" placeholder="رقم واتساب أو بريد">
+    <label style="font-weight:normal"><input type="checkbox" name="is_admin" value="1"> مشرف (يستطيع الدعوة والاستيراد والتصدير)</label>
+    <p><button class="btn">إنشاء رابط دخول</button></p>
+  </form>
+</div>
+
+<div class="card" style="overflow-x:auto">
+  <h2>المراجعون</h2>
+  <table>
+    <tr><th>الاسم</th><th>الاختصاص</th><th>آخر دخول</th><th></th></tr>
+    {% for r in reviewers %}
+    <tr>
+      <td>{{ r.name }}{% if r.is_admin %} <span class="tag">مشرف</span>{% endif %}{% if not r.active %} <span class="tag">موقوف</span>{% endif %}<div class="muted">{{ r.contact }}</div></td>
+      <td>{{ r.specialty }}</td>
+      <td class="muted">{{ r.last_login_at | dt }}</td>
+      <td>
+        <form method="post" action="/admin/reviewers/{{ r.id }}/reset-code" style="display:inline"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn secondary small">رمز جديد</button></form>
+        {% if r.id != me.id %}<form method="post" action="/admin/reviewers/{{ r.id }}/toggle" style="display:inline"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn secondary small">{% if r.active %}إيقاف{% else %}تفعيل{% endif %}</button></form>{% endif %}
+      </td>
+    </tr>
+    {% endfor %}
+  </table>
+</div>
+
+<div class="card">
+  <h2>استيراد أسئلة (JSONL)</h2>
+  <p class="muted">سطر JSON لكل سؤال. تُقبل أسماء الحقول القديمة والجديدة. إذا تغيّر نص سؤال موجود، تبقى مراجعاته محفوظة لكنها لا تُحسب حتى تُراجع النسخة الجديدة.</p>
+  <form method="post" action="/admin/import" enctype="multipart/form-data">
+    <input type="hidden" name="csrf" value="{{ csrf }}">
+    <input type="file" name="file" accept=".jsonl,.json,.txt" required>
+    <button class="btn">استيراد</button>
+  </form>
+</div>
+
+<div class="card">
+  <h2>تصدير</h2>
+  <p>
+    <a class="btn secondary small" href="/admin/export.jsonl?status=approved">المعتمدة JSONL</a>
+    <a class="btn secondary small" href="/admin/export.csv?status=approved">المعتمدة CSV</a>
+    <a class="btn secondary small" href="/admin/export.jsonl">الكل JSONL</a>
+    <a class="btn secondary small" href="/admin/export.csv">الكل CSV</a>
+  </p>
+</div>
+
+<div class="card" style="overflow-x:auto">
+  <h2>مفاتيح الأدوات الآلية</h2>
+  <p class="muted">تسمح لأدوات البحث الآلية بقراءة الأسئلة وإضافة ملاحظات عبر <span class="ltr"><code>POST /api/entries/{id}/notes</code></span>. الملاحظات لا تُحسب حكماً. التوثيق: <a href="/api/docs">/api/docs</a></p>
+  <form method="post" action="/admin/agent-keys">
+    <input type="hidden" name="csrf" value="{{ csrf }}">
+    <label for="kname">اسم الأداة</label><input type="text" id="kname" name="name" required>
+    <p><button class="btn">إنشاء مفتاح</button></p>
+  </form>
+  <table><tr><th>الاسم</th><th>الحالة</th><th></th></tr>
+  {% for k in keys %}
+  <tr><td>{{ k.name }}</td><td>{% if k.active %}فعّال{% else %}ملغى{% endif %}</td>
+  <td>{% if k.active %}<form method="post" action="/admin/agent-keys/{{ k.id }}/revoke"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn secondary small">إلغاء</button></form>{% endif %}</td></tr>
+  {% endfor %}
+  </table>
+</div>
+{% endblock %}

@@ -1,0 +1,26 @@
+# Render Blueprint. Creates ONE web service; the database is your Neon Postgres
+# (paste its connection string as DATABASE_URL when Render asks).
+services:
+  - type: web
+    name: farming-qa-review
+    runtime: python
+    plan: free
+    rootDir: .   # set to farming/review_site when deploying from the arabic-agent-tools repo
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT --proxy-headers --forwarded-allow-ips="*"
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.1
+      - key: APP_ENV
+        value: production
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        sync: false
+      - key: PUBLIC_BASE_URL
+        sync: false
+      - key: BOOTSTRAP_ADMIN_CODE
+        sync: false
+      - key: BOOTSTRAP_ADMIN_NAME
+        value: Admin

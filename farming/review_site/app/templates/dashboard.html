@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}لوحة المتابعة{% endblock %}
+{% block content %}
+<h1>لوحة المتابعة</h1>
+<div class="stats">
+  <div class="stat"><b>{{ total }}</b>كل الأسئلة</div>
+  {% for s in statuses %}
+  <a class="stat list-item" href="/entries?status={{ s }}"><b class="st-{{ s }}">{{ counts[s] }}</b>{{ STATUS_LABELS[s] }}</a>
+  {% endfor %}
+</div>
+
+<div class="card">
+  <h2>أسئلة السلامة الحرجة ({{ safety_total }})</h2>
+  <p class="muted">تحتاج كل واحدة موافقة مختصَّين اثنين.</p>
+  <table><tr>{% for s in statuses %}<th>{{ STATUS_LABELS[s] }}</th>{% endfor %}</tr>
+  <tr>{% for s in statuses %}<td><a href="/entries?safety=yes&status={{ s }}">{{ safety_counts[s] }}</a></td>{% endfor %}</tr></table>
+</div>
+
+<div class="card" style="overflow-x:auto">
+  <h2>حسب الموضوع</h2>
+  <table>
+    <tr><th>الموضوع</th>{% for s in statuses %}<th>{{ STATUS_LABELS[s] }}</th>{% endfor %}</tr>
+    {% for topic, c in by_topic %}
+    <tr><td>{{ topic }}</td>{% for s in statuses %}<td>{{ c[s] }}</td>{% endfor %}</tr>
+    {% endfor %}
+  </table>
+</div>
+
+<div class="card">
+  <h2>المراجعون</h2>
+  <table><tr><th>الاسم</th><th>الاختصاص</th><th>عدد المراجعات</th></tr>
+  {% for r in reviewers %}<tr><td>{{ r.name }}</td><td>{{ r.specialty }}</td><td>{{ review_counts[r.id] }}</td></tr>{% endfor %}
+  </table>
+  <p class="muted">ملاحظات بحثية آلية: {{ note_count }}</p>
+</div>
+{% endblock %}

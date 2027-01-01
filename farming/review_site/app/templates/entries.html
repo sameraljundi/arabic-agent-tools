@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block title %}الأسئلة{% endblock %}
+{% block content %}
+<h1>الأسئلة والأجوبة <span class="muted">({{ total }})</span></h1>
+<form class="card filters" method="get" action="/entries">
+  <div><label for="q">بحث</label><input type="search" id="q" name="q" value="{{ filters.q }}" placeholder="كلمة من السؤال أو الجواب"></div>
+  <div><label for="topic">الموضوع</label>
+    <select id="topic" name="topic"><option value="">الكل</option>
+      {% for t in topics %}<option value="{{ t }}" {% if filters.topic == t %}selected{% endif %}>{{ t }}</option>{% endfor %}
+    </select></div>
+  <div><label for="safety">سلامة حرجة</label>
+    <select id="safety" name="safety">
+      <option value="">الكل</option>
+      <option value="yes" {% if filters.safety == 'yes' %}selected{% endif %}>نعم فقط</option>
+      <option value="no" {% if filters.safety == 'no' %}selected{% endif %}>لا</option>
+    </select></div>
+  <div><label for="status">الحالة</label>
+    <select id="status" name="status">
+      <option value="">الكل</option>
+      <option value="open" {% if filters.status == 'open' %}selected{% endif %}>لم تُحسم بعد</option>
+      {% for s, label in STATUS_LABELS.items() %}<option value="{{ s }}" {% if filters.status == s %}selected{% endif %}>{{ label }}</option>{% endfor %}
+    </select></div>
+  <div><label for="mine">مراجعاتي</label>
+    <select id="mine" name="mine">
+      <option value="">الكل</option>
+      <option value="todo" {% if filters.mine == 'todo' %}selected{% endif %}>لم أراجعها بعد</option>
+    </select></div>
+  <div><button class="btn">تصفية</button></div>
+</form>
+
+{% for e in entries %}{% set es = statuses[e.id] %}
+<a class="card list-item" href="/entries/{{ e.id | urlencode }}">
+  <div class="muted">
+    <span class="st-{{ es.status }}">{{ STATUS_LABELS[es.status] }}</span>
+    {% if es.status == 'needs_second' %}({{ es.approvals }}/{{ es.required }}){% endif %}
+    {% if e.safety_critical %}<span class="tag safety">سلامة حرجة</span>{% endif %}
+    {% if e.time_sensitive %}<span class="tag time">مرتبط بالوقت</span>{% endif %}
+    {% if e.topic %}<span class="tag">{{ e.topic }}</span>{% endif %}
+    {% if e.id in my_reviewed %}<span class="tag">✓ راجعتها</span>{% endif %}
+  </div>
+  <div class="q">{{ e.question }}</div>
+  <div class="muted">{{ e.answer[:160] }}{% if e.answer|length > 160 %}…{% endif %}</div>
+</a>
+{% else %}
+<p class="card">لا توجد أسئلة تطابق هذا البحث.</p>
+{% endfor %}
+
+{% if pages > 1 %}
+<div class="pager">
+  {% if page > 1 %}<a class="btn secondary small" href="/entries?{{ qs(page=page-1) }}">السابق</a>{% endif %}
+  <span>صفحة {{ page }} من {{ pages }}</span>
+  {% if page < pages %}<a class="btn secondary small" href="/entries?{{ qs(page=page+1) }}">التالي</a>{% endif %}
+</div>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,5 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card error"><h1>تعذّر إكمال الطلب ({{ code }})</h1><p>{{ message }}</p>
+<p><a href="javascript:history.back()">رجوع</a> · <a href="/">الصفحة الرئيسية</a></p></div>
+{% endblock %}

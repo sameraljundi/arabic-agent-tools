@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+{% block title %}مراجعة {{ entry.id }}{% endblock %}
+{% block content %}
+{% if saved %}<p class="notice">شكراً، تم حفظ مراجعتك.
+  {% if next_id %}<a href="/entries/{{ next_id | urlencode }}">السؤال التالي ←</a>{% else %}لا توجد أسئلة أخرى بانتظارك.{% endif %}</p>{% endif %}
+
+<div class="card">
+  <div class="muted">
+    <span class="ltr">{{ entry.id }}</span> ·
+    <span class="st-{{ es.status }}">{{ STATUS_LABELS[es.status] }}</span>
+    (موافقات {{ es.approvals }} من {{ es.required }} مطلوبة)
+  </div>
+  <div>
+    {% if entry.safety_critical %}<span class="tag safety">سلامة حرجة: تحتاج موافقة مختصَّين اثنين</span>{% endif %}
+    {% if entry.time_sensitive %}<span class="tag time">مرتبط بالوقت{% if entry.as_of %}، بتاريخ {{ entry.as_of }}{% endif %}</span>{% endif %}
+    {% if entry.topic %}<span class="tag">{{ entry.topic }}</span>{% endif %}
+    {% if entry.region %}<span class="tag">{{ entry.region }}</span>{% endif %}
+    {% if entry.audience %}<span class="tag">{{ entry.audience }}</span>{% endif %}
+    {% if entry.confidence %}<span class="tag">ثقة: {{ entry.confidence }}</span>{% endif %}
+  </div>
+  <h2>السؤال (باللهجة السورية)</h2>
+  <p class="q">{{ entry.question }}</p>
+  <h2>الجواب (بالفصحى)</h2>
+  <p class="answer">{{ entry.answer }}</p>
+  {% if sources %}<h2>المصادر</h2><ul>{% for s in sources %}<li class="ltr">{% if s.startswith('http://') or s.startswith('https://') %}<a href="{{ s }}" rel="noopener noreferrer nofollow" target="_blank">{{ s }}</a>{% else %}{{ s }}{% endif %}</li>{% endfor %}</ul>{% endif %}
+  {% if extras %}<details><summary class="muted">معلومات إضافية من الملف</summary><table>
+    {% for k, v in extras.items() %}<tr><td class="ltr muted">{{ k }}</td><td>{{ v if v is string else v|tojson }}</td></tr>{% endfor %}
+  </table></details>{% endif %}
+</div>
+
+<form class="card" method="post" action="/entries/{{ entry.id | urlencode }}/review">
+  <input type="hidden" name="csrf" value="{{ csrf }}">
+  <h2>{% if mine %}عدّل مراجعتك{% else %}مراجعتك{% endif %}</h2>
+  {% if mine and mine.content_hash != entry.content_hash %}<p class="warn">تغيّر نص السؤال أو الجواب بعد مراجعتك السابقة، لذلك لم تعد محسوبة. راجعه من جديد.</p>{% endif %}
+  <div class="verdicts">
+    {% for v, label in VERDICT_LABELS.items() %}
+    <label><input type="radio" name="verdict" value="{{ v }}" required {% if mine and mine.verdict == v and mine.content_hash == entry.content_hash %}checked{% endif %}>{{ label }}</label>
+    {% endfor %}
+  </div>
+  <label for="edited_answer">الجواب المعدّل (اختياري، عدّل النص مباشرة)</label>
+  <textarea id="edited_answer" name="edited_answer">{{ (mine.edited_answer if mine and mine.edited_answer else entry.answer) }}</textarea>
+  <label for="comment">ملاحظة أو سبب</label>
+  <textarea id="comment" name="comment" style="min-height:5rem" placeholder="مثلاً: الجرعة غير مناسبة للأغنام، أو المصدر قديم">{{ mine.comment if mine else '' }}</textarea>
+  <label for="specialty">اختصاصك</label>
+  <input type="text" id="specialty" name="specialty" value="{{ me.specialty }}" placeholder="مثلاً: مهندس زراعي - وقاية نبات">
+  <p><button class="btn">حفظ المراجعة</button></p>
+</form>
+
+{% if notes %}
+<div class="card agent">
+  <h2>ملاحظات بحثية آلية ({{ notes|length }})</h2>
+  <p class="muted">كتبتها أدوات بحث آلية. هي للمساعدة فقط، ولا تُحسب موافقةً أو رفضاً.</p>
+  {% for n in notes %}
+  <div style="border-top:1px solid var(--line);padding-top:.4rem;margin-top:.4rem">
+    <div class="muted">{{ n.agent_name }} · {{ n.created_at | dt }}</div>
+    <p class="answer">{{ n.note }}</p>
+    {% if n.suggested_answer %}<details><summary>جواب مقترح</summary><p class="answer">{{ n.suggested_answer }}</p></details>{% endif %}
+    {% set ns = note_sources(n) %}{% if ns %}<ul>{% for s in ns %}<li class="ltr">{{ s }}</li>{% endfor %}</ul>{% endif %}
+  </div>
+  {% endfor %}
+</div>
+{% endif %}
+
+{% if history %}
+<div class="card">
+  <h2>سجل المراجعات</h2>
+  <table>
+    <tr><th>المراجع</th><th>الحكم</th><th>ملاحظة</th><th>التاريخ</th></tr>
+    {% for r in history %}
+    <tr>
+      <td>{{ r.reviewer.name }}{% if r.specialty %}<div class="muted">{{ r.specialty }}</div>{% endif %}</td>
+      <td>{{ VERDICT_LABELS[r.verdict] }}{% if r.content_hash != entry.content_hash %}<div class="muted">على نسخة أقدم</div>{% endif %}{% if r.edited_answer %}<div class="muted">مع جواب معدّل</div>{% endif %}</td>
+      <td>{{ r.comment }}</td>
+      <td class="muted">{{ r.created_at | dt }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+</div>
+{% endif %}
+{% endblock %}
