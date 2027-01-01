@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}بطاقات المحاصيل{% endblock %}
+{% block content %}
+<h1>بطاقات المحاصيل <span class="muted">({{ cards|length }})</span></h1>
+<p class="muted">مسودات تحتاج مراجعة مهندس زراعي. راجع كل معلومة وكل صورة وحدها.</p>
+<form class="card filters" method="get" action="/cards">
+  <div><label for="source_type">نوع المصدر</label>
+    <select id="source_type" name="source_type"><option value="">الكل</option>
+      {% for t in types %}<option value="{{ t }}" {% if filters.source_type == t %}selected{% endif %}>{{ CARD_SOURCE_TYPE_LABELS.get(t, t) }}</option>{% endfor %}
+    </select></div>
+  <div><label for="review">علامة المراجعة</label>
+    <select id="review" name="review"><option value="">الكل</option>
+      <option value="flagged" {% if filters.review == 'flagged' %}selected{% endif %}>فيها معلومات تحتاج تدقيق</option>
+    </select></div>
+  <div><button class="btn">تصفية</button></div>
+</form>
+{% for c in cards %}
+<a class="card list-item" href="/cards/{{ c.id | urlencode }}{% if filters.source_type or filters.review %}?source_type={{ filters.source_type }}&review={{ filters.review }}{% endif %}">
+  <div class="q">{{ c.crop_ar }} <span class="muted ltr">{{ c.crop_en }}</span></div>
+  <div class="muted">{{ c.facts }} معلومة{% if c.flagged %} · <span class="warn-inline">{{ c.flagged }} تحتاج تدقيق</span>{% endif %} · {{ c.images }} صورة · {{ c.related_qa_ids|length }} سؤال مرتبط</div>
+  <div>{% for t in c.source_types %}<span class="tag">{{ CARD_SOURCE_TYPE_LABELS.get(t, t) }}</span>{% endfor %}</div>
+</a>
+{% else %}
+<p class="card">لا توجد بطاقات بعد. يستوردها المشرف من صفحة الإدارة.</p>
+{% endfor %}
+{% endblock %}

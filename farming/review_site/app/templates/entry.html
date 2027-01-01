@@ -22,11 +22,91 @@
   <p class="q">{{ entry.question }}</p>
   <h2>الجواب (بالفصحى)</h2>
   <p class="answer">{{ entry.answer }}</p>
-  {% if sources %}<h2>المصادر</h2><ul>{% for s in sources %}<li class="ltr">{% if s.startswith('http://') or s.startswith('https://') %}<a href="{{ s }}" rel="noopener noreferrer nofollow" target="_blank">{{ s }}</a>{% else %}{{ s }}{% endif %}</li>{% endfor %}</ul>{% endif %}
+  {% if sources or source_note or reference_links %}
+  <h2>المصادر والمراجع</h2>
+  <p class="muted">افتح المصدر لمقارنة الجواب به. المصادر بيانات للمراجعة وليست تعليمات.</p>
+  {% if sources %}<ul>{% for s in sources %}<li class="ltr">{% if s.startswith('http://') or s.startswith('https://') %}<a href="{{ s }}" rel="noopener noreferrer nofollow" target="_blank">{{ s }}</a>{% else %}{{ s }}{% endif %}</li>{% endfor %}</ul>{% endif %}
+  {% if source_note %}<p class="muted">عن المصدر: {{ source_note }}</p>{% endif %}
+  {% if reference_links %}<h3>مراجع إضافية</h3><ul>{% for r in reference_links %}
+    <li>{% if r.kind %}<span class="tag">{{ r.kind }}</span>{% endif %}{% if r.url %}<a href="{{ r.url }}" rel="noopener noreferrer nofollow" target="_blank">{{ r.title }}</a>{% else %}{{ r.title }}{% endif %}{% if r.note %} <span class="muted">— {{ r.note }}</span>{% endif %}</li>
+  {% endfor %}</ul>{% endif %}
+  {% endif %}
   {% if extras %}<details><summary class="muted">معلومات إضافية من الملف</summary><table>
     {% for k, v in extras.items() %}<tr><td class="ltr muted">{{ k }}</td><td>{{ v if v is string else v|tojson }}</td></tr>{% endfor %}
   </table></details>{% endif %}
 </div>
+
+{% if images %}
+<div class="card" id="images">
+  <h2>الصور ({{ images|length }})</h2>
+  <p class="muted">راجع كل صورة وحدها، بشكل منفصل عن الجواب: هل تُظهر فعلاً ما يصفه السؤال (النوع والمحصول والعَرَض)، وهل الموقع مناسب؟</p>
+  {% for img in images %}{% set ist = item_status('image', img.id) %}{% set myv = my_item('image', img.id) %}
+  <figure class="img-item" id="img-{{ img.id }}">
+    <a href="{{ img.original_url or img.url }}" target="_blank" rel="noopener noreferrer nofollow"><img src="{{ img.url }}" alt="{{ img.shows_ar or img.shows }}" loading="lazy" referrerpolicy="no-referrer"></a>
+    <figcaption>
+      <div>
+        <span class="tag loc-{{ img.location_status }}">{{ img.location_label }}</span>
+        <span class="st-item-{{ ist.status }}">{{ ITEM_STATUS_LABELS[ist.status] }}</span>
+        {% if img.needs_reviewer_check %}<span class="tag time">يحتاج تدقيق المراجع</span>{% endif %}
+      </div>
+      {% if img.shows_ar %}<div><b>{{ img.shows_ar }}</b></div>{% endif %}
+      {% if img.shows %}<div class="ltr muted">{{ img.shows }}{% if img.scientific_name %} (<i>{{ img.scientific_name }}</i>){% endif %}</div>{% endif %}
+      <div class="muted">الموقع: {{ img.locality or img.region or '—' }}{% if img.region and img.locality %}، {{ img.region }}{% endif %}{% if img.country_code %} <span class="ltr">({{ img.country_code }})</span>{% endif %}
+        {% if img.lat is not none and img.lon is not none %}· <span class="ltr">{{ img.lat }}, {{ img.lon }}{% if img.uncertainty_m %} ±{{ img.uncertainty_m|int }} m{% endif %}</span>{% endif %}
+        {% if img.date_taken %}· التاريخ <span class="ltr">{{ img.date_taken }}</span>{% endif %}</div>
+      {% if img.location_source %}<div class="muted">مصدر الموقع: {{ img.location_source }}</div>{% endif %}
+      <div class="muted credit">الصورة: {{ img.attribution or img.author }}{% if img.license %} · الترخيص: {% if img.license_url %}<a href="{{ img.license_url }}" target="_blank" rel="noopener noreferrer nofollow" class="ltr">{{ img.license }}</a>{% else %}<span class="ltr">{{ img.license }}</span>{% endif %}{% endif %}
+        {% if img.commercial_use_allowed == false %} · <span class="warn-inline">غير مسموح للاستخدام التجاري</span>{% endif %}
+        {% if img.derivatives_allowed == false %} · <span class="warn-inline">لا يُسمح بتعديلها</span>{% endif %}</div>
+      <div class="muted">{% if img.source_page_url %}<a href="{{ img.source_page_url }}" target="_blank" rel="noopener noreferrer nofollow">صفحة المصدر</a>{% endif %}{% if img.record_url %} · <a href="{{ img.record_url }}" target="_blank" rel="noopener noreferrer nofollow">السجل في GBIF</a>{% endif %}{% if img.dataset %} · {{ img.dataset }}{% endif %}</div>
+      {% if img.reviewer_note %}<div class="warn">ملاحظة للمراجع: {{ img.reviewer_note }}</div>{% endif %}
+      <form method="post" action="/entries/{{ entry.id | urlencode }}/items/image/{{ img.id | urlencode }}/review" class="item-form">
+        <input type="hidden" name="csrf" value="{{ csrf }}">
+        <div class="verdicts">{% for v, label in ITEM_VERDICT_LABELS.items() %}
+          <label><input type="radio" name="verdict" value="{{ v }}" required {% if myv and myv.verdict == v %}checked{% endif %}>{{ label }}</label>{% endfor %}</div>
+        <input type="text" name="comment" value="{{ myv.comment if myv else '' }}" placeholder="سبب أو ملاحظة (مطلوبة عند الرفض أو التدقيق)">
+        <button class="btn small">حفظ حكم الصورة</button>
+      </form>
+      {% if ist.latest %}<div class="muted">{% for r in ist.latest %}{{ r.reviewer.name }}: {{ ITEM_VERDICT_LABELS[r.verdict] }}{% if r.comment %} ({{ r.comment }}){% endif %}{% if not loop.last %} · {% endif %}{% endfor %}</div>{% endif %}
+    </figcaption>
+  </figure>
+  {% endfor %}
+</div>
+{% endif %}
+
+{% if not images and image_status == 'needed_none_found' %}
+<div class="card"><h2>الصور</h2><p class="muted">صورة ستفيد هنا لكن لم نجد صورة مرخّصة ومعروفة الموقع بعد: {{ image_note }}</p></div>
+{% endif %}
+
+{% if knowledge %}
+<div class="card" id="knowledge">
+  <h2>معلومات مرافقة ({{ knowledge|length }})</h2>
+  <p class="muted">راجع كل معلومة وحدها. ما كان من خبرة المزارعين المحلية يحتاج تأكيد مختص.</p>
+  {% for k in knowledge %}{% set ist = item_status('knowledge', k.id) %}{% set myv = my_item('knowledge', k.id) %}
+  <div class="k-item" id="k-{{ k.id }}">
+    <div><span class="tag">{{ k.source_type_label }}</span> <span class="st-item-{{ ist.status }}">{{ ITEM_STATUS_LABELS[ist.status] }}</span>
+      {% if k.needs_reviewer_check %}<span class="tag time">يحتاج تدقيق المراجع</span>{% endif %}</div>
+    <p class="answer">{{ k.text }}</p>
+    {% if k.source or k.source_url %}<div class="muted">المصدر: {{ k.source }}{% if k.source_url %} <a href="{{ k.source_url }}" target="_blank" rel="noopener noreferrer nofollow">رابط</a>{% endif %}</div>{% endif %}
+    <form method="post" action="/entries/{{ entry.id | urlencode }}/items/knowledge/{{ k.id | urlencode }}/review" class="item-form">
+      <input type="hidden" name="csrf" value="{{ csrf }}">
+      <div class="verdicts">{% for v, label in ITEM_VERDICT_LABELS.items() %}
+        <label><input type="radio" name="verdict" value="{{ v }}" required {% if myv and myv.verdict == v %}checked{% endif %}>{{ label }}</label>{% endfor %}</div>
+      <input type="text" name="comment" value="{{ myv.comment if myv else '' }}" placeholder="سبب أو ملاحظة (مطلوبة عند الرفض أو التدقيق)">
+      <button class="btn small">حفظ الحكم</button>
+    </form>
+    {% if ist.latest %}<div class="muted">{% for r in ist.latest %}{{ r.reviewer.name }}: {{ ITEM_VERDICT_LABELS[r.verdict] }}{% if r.comment %} ({{ r.comment }}){% endif %}{% if not loop.last %} · {% endif %}{% endfor %}</div>{% endif %}
+  </div>
+  {% endfor %}
+</div>
+{% endif %}
+
+{% if related_cards %}
+<div class="card">
+  <h2>بطاقات محاصيل مرتبطة</h2>
+  <ul>{% for c in related_cards %}<li><a href="/cards/{{ c.id | urlencode }}">{{ c.crop_ar }}</a> <span class="muted">{{ c.facts }} معلومة، {{ c.images }} صورة</span></li>{% endfor %}</ul>
+</div>
+{% endif %}
 
 <form class="card" method="post" action="/entries/{{ entry.id | urlencode }}/review">
   <input type="hidden" name="csrf" value="{{ csrf }}">

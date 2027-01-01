@@ -12,6 +12,7 @@
   <a class="brand" href="/">🌾 مراجعة أسئلة الزراعة</a>
   {% if me %}
     <a href="/entries">الأسئلة</a>
+    <a href="/cards">بطاقات المحاصيل</a>
     <a href="/dashboard">لوحة المتابعة</a>
     {% if me.is_admin %}<a href="/admin">الإدارة</a>{% endif %}
     <form method="post" action="/logout"><input type="hidden" name="csrf" value="{{ csrf }}"><button>خروج</button></form>

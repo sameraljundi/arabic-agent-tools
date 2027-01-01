@@ -38,7 +38,9 @@ def extra_fields(raw_json: str) -> dict:
         record = json.loads(raw_json or "{}")
     except json.JSONDecodeError:
         return {}
-    known = {k for keys in ALIASES.values() for k in keys}
+    from .items import HANDLED_KEYS
+
+    known = {k for keys in ALIASES.values() for k in keys} | HANDLED_KEYS
     return {k: v for k, v in record.items() if str(k).lower().strip() not in known and v not in (None, "", [], {})}
 
 
@@ -87,6 +89,13 @@ def _to_sources(value) -> list[str]:
                 out.append(str(item))
         return out
     return [str(value)]
+
+
+def _same_json(text: str):
+    try:
+        return json.loads(text or "{}")
+    except json.JSONDecodeError:
+        return text
 
 
 def content_hash(question: str, answer: str) -> str:
@@ -164,7 +173,11 @@ def import_lines(db: Session, lines, source_file: str = "") -> ImportResult:
             result.created += 1
         else:
             changed = any(getattr(entry, k) != v for k, v in fields.items() if k not in ("raw_json", "source_file"))
-            if changed:
+            # A new dataset version can add images, knowledge items or reference links without
+            # touching the question or answer. Keep the record current, but the content hash (and so
+            # the answer reviews) stays as it is.
+            record_changed = _same_json(entry.raw_json) != _same_json(fields["raw_json"])
+            if changed or record_changed:
                 for k, v in fields.items():
                     setattr(entry, k, v)
                 entry.updated_at = now()

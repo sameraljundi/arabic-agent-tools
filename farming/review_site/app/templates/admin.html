@@ -60,6 +60,16 @@
 </div>
 
 <div class="card">
+  <h2>استيراد بطاقات المحاصيل (JSONL)</h2>
+  <p class="muted">ملف farming/crop_cards/syrian_crop_cards_v1.jsonl أو أحدث. بطاقة في كل سطر. تُراجع كل معلومة وكل صورة وحدها؛ المعلومة التي يتغيّر نصها تحتاج مراجعة جديدة.</p>
+  <form method="post" action="/admin/import-cards" enctype="multipart/form-data">
+    <input type="hidden" name="csrf" value="{{ csrf }}">
+    <input type="file" name="file" accept=".jsonl,.json,.txt" required>
+    <button class="btn">استيراد البطاقات</button>
+  </form>
+</div>
+
+<div class="card">
   <h2>تصدير</h2>
   <p>
     <a class="btn secondary small" href="/admin/export.jsonl?status=approved">المعتمدة JSONL</a>

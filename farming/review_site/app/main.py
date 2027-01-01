@@ -20,8 +20,10 @@ from . import status as st
 from .auth import (LoginRequired, check_csrf, csrf_token, current_admin, current_agent,
                    current_reviewer, find_reviewer_by_code, hash_secret, new_code)
 from .db import get_db, init_engine, SessionLocal
+from . import cards as cc
+from . import items as it
 from .importer import extra_fields, import_lines
-from .models import AgentKey, AgentNote, Entry, Review, Reviewer, now
+from .models import AgentKey, AgentNote, CardItemReview, CropCard, Entry, ItemReview, Review, Reviewer, now
 
 BASE_DIR = Path(__file__).resolve().parent
 PAGE_SIZE = 20
@@ -53,6 +55,9 @@ def create_app(database_url: str | None = None) -> FastAPI:
     templates = Jinja2Templates(directory=BASE_DIR / "templates")
     templates.env.globals.update(
         STATUS_LABELS=st.STATUS_LABELS_AR, VERDICT_LABELS=st.VERDICT_LABELS_AR,
+        ITEM_VERDICT_LABELS=it.ITEM_VERDICT_LABELS_AR, ITEM_STATUS_LABELS=it.ITEM_STATUS_LABELS_AR,
+        LOCATION_LABELS=it.LOCATION_LABELS_AR, SOURCE_TYPE_LABELS=it.SOURCE_TYPE_LABELS_AR,
+        CARD_SOURCE_TYPE_LABELS=cc.CARD_SOURCE_TYPE_LABELS_AR, CONF_LABELS=cc.CONF_LABELS_AR,
     )
     templates.env.filters["dt"] = lambda d: d.strftime("%Y-%m-%d %H:%M") if d else ""
 
@@ -98,8 +103,8 @@ def create_app(database_url: str | None = None) -> FastAPI:
     # ---------------------------------------------------------------- entries
     @app.get("/entries", response_class=HTMLResponse, include_in_schema=False)
     def entries(request: Request, topic: str = "", safety: str = "", status: str = "", mine: str = "",
-                q: str = "", page: int = 1, me: Reviewer = Depends(current_reviewer),
-                db: Session = Depends(get_db)):
+                q: str = "", source_type: str = "", images: str = "", page: int = 1,
+                me: Reviewer = Depends(current_reviewer), db: Session = Depends(get_db)):
         stmt = select(Entry)
         if topic:
             stmt = stmt.where(Entry.topic == topic)
@@ -119,14 +124,32 @@ def create_app(database_url: str | None = None) -> FastAPI:
             rows = [e for e in rows if statuses[e.id].status in ("unreviewed", "needs_second")]
         if mine == "todo":
             rows = [e for e in rows if e.id not in my_reviewed]
+        if source_type == "needs_check":
+            rows = [e for e in rows if it.needs_check(e)]
+        elif source_type:
+            rows = [e for e in rows if source_type in it.source_types_of(e)]
+        istat = it.item_statuses(db)
+        img_of = {e.id: it.images_of(e) for e in rows}
+        if images == "yes":
+            rows = [e for e in rows if img_of[e.id]]
+        elif images == "no":
+            rows = [e for e in rows if not img_of[e.id]]
+        elif images == "todo":  # has an image nobody has judged yet
+            rows = [e for e in rows if any(istat.get((e.id, "image", i["id"]), it.ItemStatus()).status == "unreviewed"
+                                           for i in img_of[e.id])]
+        elif images in it.LOCATION_LABELS_AR:
+            rows = [e for e in rows if any(i["location_status"] == images for i in img_of[e.id])]
         total = len(rows)
         pages = max(1, math.ceil(total / PAGE_SIZE))
         page = min(max(1, page), pages)
         shown = rows[(page - 1) * PAGE_SIZE: page * PAGE_SIZE]
         topics = sorted({t for (t,) in db.execute(select(Entry.topic).distinct()) if t})
-        filters = dict(topic=topic, safety=safety, status=status, mine=mine, q=q)
+        filters = dict(topic=topic, safety=safety, status=status, mine=mine, q=q, source_type=source_type,
+                       images=images)
+        all_types = sorted({t for e in db.scalars(select(Entry)) for t in it.source_types_of(e)})
         return render(request, "entries.html", dict(
             me=me, entries=shown, statuses=statuses, my_reviewed=my_reviewed, topics=topics,
+            source_types=all_types, img_count={e.id: len(img_of[e.id]) for e in shown},
             filters=filters, total=total, page=page, pages=pages,
             qs=lambda **kw: "&".join(f"{k}={v}" for k, v in {**filters, **kw}.items() if v not in ("", None)),
         ))
@@ -141,7 +164,17 @@ def create_app(database_url: str | None = None) -> FastAPI:
         mine = next((r for r in es.counted + es.stale if r.reviewer_id == me.id), None)
         history = sorted(entry.reviews, key=lambda r: (r.created_at, r.id), reverse=True)
         next_id = _next_todo(db, me, entry.id)
+        record = it.record_of(entry)
+        istat = it.item_statuses(db, [entry.id])
+        mine_items = {(r.item_type, r.item_id): r for (eid, t, i), s_ in istat.items()
+                      for r in s_.latest if r.reviewer_id == me.id}
         return render(request, "entry.html", dict(
+            images=it.images_of(record), knowledge=it.knowledge_items_of(record),
+            reference_links=it.reference_links_of(record), source_note=record.get("source_note", ""),
+            image_status=record.get("image_status", ""), image_note=record.get("image_note", ""),
+            item_status=lambda t, i: istat.get((entry.id, t, i), it.ItemStatus()),
+            related_cards=[cc.card_summary(c) for c in cc.cards_for_entry(db, entry.id)],
+            my_item=lambda t, i: mine_items.get((t, i)),
             me=me, entry=entry, es=es, mine=mine, history=history,
             sources=json.loads(entry.sources_json or "[]"),
             extras=extra_fields(entry.raw_json),
@@ -173,6 +206,96 @@ def create_app(database_url: str | None = None) -> FastAPI:
         db.commit()
         return RedirectResponse(f"/entries/{entry.id}?saved=1", status_code=303)
 
+    @app.post("/entries/{entry_id}/items/{item_type}/{item_id}/review", include_in_schema=False)
+    def submit_item_review(request: Request, entry_id: str, item_type: str, item_id: str,
+                           verdict: str = Form(...), comment: str = Form(""), csrf: str = Form(""),
+                           me: Reviewer = Depends(current_reviewer), db: Session = Depends(get_db)):
+        """Judge one image or knowledge item on its own, separately from the answer."""
+        check_csrf(request, csrf)
+        entry = db.get(Entry, entry_id)
+        if entry is None:
+            raise HTTPException(404, "لم يتم العثور على هذا السؤال")
+        if item_type not in it.ITEM_TYPES:
+            raise HTTPException(404, "نوع غير معروف")
+        present = it.images_of(entry) if item_type == "image" else it.knowledge_items_of(entry)
+        if item_id not in {x["id"] for x in present}:
+            raise HTTPException(404, "لم يتم العثور على هذا العنصر")
+        if verdict not in it.ITEM_VERDICTS:
+            raise HTTPException(400, "اختر: مناسبة أو غير مناسبة أو تحتاج تدقيق")
+        comment = comment.strip()[:MAX_TEXT]
+        if verdict in ("reject", "flag") and not comment:
+            raise HTTPException(400, "اكتب سبباً قصيراً عند الرفض أو طلب التدقيق")
+        db.add(ItemReview(entry_id=entry.id, item_type=item_type, item_id=item_id, reviewer_id=me.id,
+                          verdict=verdict, comment=comment))
+        db.commit()
+        anchor = ("img-" if item_type == "image" else "k-") + item_id
+        return RedirectResponse(f"/entries/{entry.id}?saved=1#{anchor}", status_code=303)
+
+    # ------------------------------------------------------------ crop cards
+    @app.get("/cards", response_class=HTMLResponse, include_in_schema=False)
+    def cards_list(request: Request, source_type: str = "", review: str = "", me: Reviewer = Depends(current_reviewer),
+                   db: Session = Depends(get_db)):
+        all_cards = db.scalars(select(CropCard).order_by(CropCard.category, CropCard.id)).all()
+        rows = [cc.card_summary(c) for c in all_cards]
+        types = sorted({t for r in rows for t in r["source_types"]})
+        if source_type:
+            rows = [r for r in rows if source_type in r["source_types"]]
+        if review == "flagged":
+            rows = [r for r in rows if r["flagged"] or r["needs_reviewer_check"]]
+        return render(request, "cards.html", dict(me=me, cards=rows, types=types,
+                                                  filters=dict(source_type=source_type, review=review)))
+
+    @app.get("/cards/{card_id}", response_class=HTMLResponse, include_in_schema=False)
+    def card_detail(request: Request, card_id: str, source_type: str = "", review: str = "", saved: int = 0,
+                    me: Reviewer = Depends(current_reviewer), db: Session = Depends(get_db)):
+        card = db.get(CropCard, card_id)
+        if card is None:
+            raise HTTPException(404, "لم يتم العثور على هذه البطاقة")
+        rec = cc.card_record(card)
+        facts = cc.facts_of(rec)
+        if source_type:
+            facts = [f for f in facts if source_type in f["source_types"]]
+        if review == "flagged":
+            facts = [f for f in facts if f["review"]]
+        cst = cc.card_item_statuses(db, [card.id])
+        mine = {(r.item_type, r.item_id): r for s_ in cst.values() for r in s_.latest if r.reviewer_id == me.id}
+        related = [db.get(Entry, q) for q in rec.get("related_qa_ids") or []]
+        sections: dict[str, list] = {}
+        for f in facts:
+            sections.setdefault(f["section_label"], []).append(f)
+        return render(request, "card.html", dict(
+            me=me, card=card, rec=rec, sections=sections, images=it.images_of(rec),
+            related=[e for e in related if e is not None], saved=bool(saved),
+            types=sorted(cc.source_types_of_card(rec)), filters=dict(source_type=source_type, review=review),
+            item_status=lambda t, i: cst.get((card.id, t, i), it.ItemStatus()),
+            my_item=lambda t, i: mine.get((t, i)),
+            sources=[x for x in rec.get("sources") or [] if isinstance(x, dict)],
+        ))
+
+    @app.post("/cards/{card_id}/items/{item_type}/{item_id}/review", include_in_schema=False)
+    def submit_card_item_review(request: Request, card_id: str, item_type: str, item_id: str,
+                                verdict: str = Form(...), comment: str = Form(""), csrf: str = Form(""),
+                                me: Reviewer = Depends(current_reviewer), db: Session = Depends(get_db)):
+        check_csrf(request, csrf)
+        card = db.get(CropCard, card_id)
+        if card is None:
+            raise HTTPException(404, "لم يتم العثور على هذه البطاقة")
+        rec = cc.card_record(card)
+        if item_type not in cc.CARD_ITEM_TYPES:
+            raise HTTPException(404, "نوع غير معروف")
+        present = cc.facts_of(rec) if item_type == "fact" else it.images_of(rec)
+        if item_id not in {x["id"] for x in present}:
+            raise HTTPException(404, "لم يتم العثور على هذا العنصر")
+        if verdict not in it.ITEM_VERDICTS:
+            raise HTTPException(400, "اختر: مناسبة أو غير مناسبة أو تحتاج تدقيق")
+        comment = comment.strip()[:MAX_TEXT]
+        if verdict in ("reject", "flag") and not comment:
+            raise HTTPException(400, "اكتب سبباً قصيراً عند الرفض أو طلب التدقيق")
+        db.add(CardItemReview(card_id=card.id, item_type=item_type, item_id=item_id, reviewer_id=me.id,
+                              verdict=verdict, comment=comment))
+        db.commit()
+        return RedirectResponse(f"/cards/{card.id}?saved=1#{item_type}-{item_id}", status_code=303)
+
     def _next_todo(db: Session, me: Reviewer, after_id: str) -> str | None:
         reviewed = {r.entry_id for r in db.scalars(select(Review).where(Review.reviewer_id == me.id))}
         ids = db.scalars(select(Entry.id).order_by(Entry.safety_critical.desc(), Entry.id)).all()
@@ -192,7 +315,16 @@ def create_app(database_url: str | None = None) -> FastAPI:
         reviewers = db.scalars(select(Reviewer).where(Reviewer.active.is_(True))).all()
         review_counts = Counter(r.reviewer_id for r in db.scalars(select(Review)))
         note_count = len(db.scalars(select(AgentNote.id)).all())
+        istat = it.item_statuses(db)
+        img_status, img_loc, with_img = Counter(), Counter(), 0
+        for e in entries_:
+            imgs = it.images_of(e)
+            with_img += bool(imgs)
+            for i in imgs:
+                img_status[istat.get((e.id, "image", i["id"]), it.ItemStatus()).status] += 1
+                img_loc[i["location_status"]] += 1
         return render(request, "dashboard.html", dict(
+            img_status=img_status, img_loc=img_loc, with_img=with_img,
             me=me, total=len(entries_), counts=counts, safety_total=sum(safety_counts.values()),
             safety_counts=safety_counts, by_topic=sorted(by_topic.items()), statuses=st.STATUSES,
             reviewers=reviewers, review_counts=review_counts, note_count=note_count,
@@ -280,6 +412,18 @@ def create_app(database_url: str | None = None) -> FastAPI:
         request.session["flash"] = msg
         return RedirectResponse("/admin", status_code=303)
 
+    @app.post("/admin/import-cards", include_in_schema=False)
+    async def admin_import_cards(request: Request, file: UploadFile = File(...), csrf: str = Form(""),
+                                 me: Reviewer = Depends(current_admin), db: Session = Depends(get_db)):
+        check_csrf(request, csrf)
+        data = await file.read()
+        result = cc.import_cards(db, data.decode("utf-8-sig").splitlines(), source_file=file.filename or "upload")
+        msg = "نتيجة استيراد البطاقات: " + result.summary()
+        if result.errors:
+            msg += " — أول الأخطاء: " + "؛ ".join(result.errors[:5])
+        request.session["flash"] = msg
+        return RedirectResponse("/admin", status_code=303)
+
     @app.get("/admin/export.{fmt}", include_in_schema=False)
     def admin_export(fmt: str, status: str = "", me: Reviewer = Depends(current_admin),
                      db: Session = Depends(get_db)):
@@ -293,7 +437,8 @@ def create_app(database_url: str | None = None) -> FastAPI:
             buf.write("\ufeff")  # so Excel opens Arabic correctly
             cols = ["id", "topic", "region", "audience", "safety_critical", "time_sensitive", "as_of",
                     "confidence", "status", "approvals", "required_approvals", "question", "answer",
-                    "final_answer", "suggested_answer", "source_urls", "reviews", "agent_notes"]
+                    "final_answer", "suggested_answer", "source_urls", "reviews", "agent_notes", "images",
+                    "knowledge_items"]
             w = csv.DictWriter(buf, fieldnames=cols)
             w.writeheader()
             for r in rows:
@@ -301,6 +446,8 @@ def create_app(database_url: str | None = None) -> FastAPI:
                 flat["source_urls"] = " ".join(r["source_urls"])
                 flat["reviews"] = json.dumps(r["reviews"], ensure_ascii=False)
                 flat["agent_notes"] = json.dumps(r["agent_notes"], ensure_ascii=False)
+                flat["images"] = json.dumps(r["images"], ensure_ascii=False)
+                flat["knowledge_items"] = json.dumps(r["knowledge_items"], ensure_ascii=False)
                 w.writerow(flat)
             return Response(buf.getvalue(), media_type="text/csv; charset=utf-8",
                             headers={"Content-Disposition": f'attachment; filename="reviewed_{status or "all"}.csv"'})
@@ -335,6 +482,25 @@ def create_app(database_url: str | None = None) -> FastAPI:
     def api_get_entry(entry_id: str, agent: AgentKey = Depends(current_agent), db: Session = Depends(get_db)):
         entry = db.get(Entry, entry_id) or _404()
         return _entry_json(entry, st.compute(entry))
+
+    @app.get("/api/cards", tags=["agents"])
+    def api_list_cards(agent: AgentKey = Depends(current_agent), db: Session = Depends(get_db)):
+        """Crop cards with counts of facts and images (read-only)."""
+        return {"items": [cc.card_summary(c) for c in db.scalars(select(CropCard).order_by(CropCard.id))]}
+
+    @app.get("/api/cards/{card_id}", tags=["agents"])
+    def api_get_card(card_id: str, agent: AgentKey = Depends(current_agent), db: Session = Depends(get_db)):
+        """One crop card with each fact's and image's human review status."""
+        card = db.get(CropCard, card_id) or _404()
+        rec = cc.card_record(card)
+        cst = cc.card_item_statuses(db, [card.id])
+        facts = cc.facts_of(rec)
+        for f in facts:
+            f["review_status"] = cst.get((card.id, "fact", f["id"]), it.ItemStatus()).status
+        imgs = it.images_of(rec)
+        for i in imgs:
+            i["review_status"] = cst.get((card.id, "image", i["id"]), it.ItemStatus()).status
+        return {**cc.card_summary(card), "card": rec, "facts": facts, "images": imgs}
 
     class NoteIn(BaseModel):
         note: str = Field(..., min_length=1, max_length=MAX_TEXT, description="Research finding, in any language")
@@ -379,6 +545,8 @@ def _entry_json(e: Entry, es: st.EntryStatus) -> dict:
         "source_urls": json.loads(e.sources_json or "[]"), "safety_critical": e.safety_critical,
         "time_sensitive": e.time_sensitive, "as_of": e.as_of, "confidence": e.confidence,
         "review_status": es.status, "approvals": es.approvals, "required_approvals": es.required,
+        "images": it.images_of(e), "knowledge_items": it.knowledge_items_of(e),
+        "reference_links": it.reference_links_of(e), "source_types": sorted(it.source_types_of(e)),
     }
 
 
@@ -394,6 +562,7 @@ def export_rows(db: Session, status: str = "") -> list[dict]:
     notes_by: dict[str, list] = {}
     for n in db.scalars(select(AgentNote).order_by(AgentNote.created_at)):
         notes_by.setdefault(n.entry_id, []).append(_note_json(n))
+    istat = it.item_statuses(db)
     out = []
     for e in db.scalars(select(Entry).order_by(Entry.id)):
         es = statuses[e.id]
@@ -416,6 +585,15 @@ def export_rows(db: Session, status: str = "") -> list[dict]:
             } for r in counted],
             "agent_notes": notes_by.get(e.id, []),
         })
+        for kind, lst in (("image", row["images"]), ("knowledge", row["knowledge_items"])):
+            for x in lst:
+                s_ = istat.get((e.id, kind, x["id"]), it.ItemStatus())
+                x["review_status"] = s_.status
+                x["reviews"] = [{
+                    "reviewer": reviewers[r.reviewer_id].name if r.reviewer_id in reviewers else str(r.reviewer_id),
+                    "verdict": r.verdict, "comment": r.comment,
+                    "at": r.created_at.isoformat() if r.created_at else None,
+                } for r in s_.latest]
         out.append(row)
     return out
 

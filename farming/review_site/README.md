@@ -37,6 +37,17 @@ marked "on an older version" and stop counting.
 | تحتاج موافقة ثانية (needs_second) | at least one approval, fewer than required |
 | بانتظار المراجعة (unreviewed) | no counted verdicts |
 
+## Pictures, knowledge items and crop cards (added 2027-01-01)
+
+- **Pictures on an entry.** An entry's `images` (Q&A v3, `../qa/v3/`) are shown under the answer with the credit, licence (and a warning when it is non-commercial or no-derivatives), a location badge (من سوريا / من الجولان السوري / ليست من سوريا / الموقع غير معروف), place, coordinates, date, how the location is known, links to the photo page and GBIF record, and any note for the reviewer. Pictures are linked from iNaturalist's open-data store, not copied, so the credit and licence stay with the source and nothing is stored on Render.
+- **Each picture is judged on its own**, separately from the answer: مناسبة (approve) / غير مناسبة (reject) / تحتاج تدقيق (flag), with a reason required for reject and flag. The newest verdict per reviewer counts; one reject makes the picture rejected. Stored in `item_reviews` (created automatically at start-up).
+- **Knowledge items** (`knowledge_items` in an entry, e.g. `source_type: local_farmer_knowledge` with `needs_reviewer_check`) are reviewed the same way.
+- **Reference material** beside each entry: its sources with the source note, `reference_links` (e.g. related crop cards) and the crop cards that list the entry in `related_qa_ids`.
+- **Filters** on the entries list: source type (including "needs reviewer check"), and pictures (has / none / not yet reviewed / by location). The dashboard counts pictures by review status and location.
+- **Crop cards** (`../crop_cards/*.jsonl`): the admin imports them from the admin page (or `python -m app.cli import-cards FILE`). `/cards` lists them, filterable by source type and review flag; each card page shows every fact with its source types, confidence and review flag, and reviewers confirm or reject single facts and pictures (`card_item_reviews`). A fact's id is its section plus a hash of its text, so an edited fact needs a fresh review. Related Q&A entries are linked both ways.
+- **Re-importing** a file whose questions and answers haven't changed but whose pictures or links have updates the record and keeps the answer reviews counting.
+- API: entries include `images`, `knowledge_items`, `reference_links` and `source_types`; `GET /api/cards` and `GET /api/cards/{id}` return cards with each fact's and picture's review status. Exports include each picture's verdicts.
+
 ## Admin
 
 The `/admin` page (admins only) lets you invite reviewers (the sign-in link is shown once),

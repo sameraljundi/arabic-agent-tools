@@ -16,6 +16,16 @@
   <tr>{% for s in statuses %}<td><a href="/entries?safety=yes&status={{ s }}">{{ safety_counts[s] }}</a></td>{% endfor %}</tr></table>
 </div>
 
+<div class="card">
+  <h2>الصور</h2>
+  <p class="muted">أسئلة فيها صور: {{ with_img }} من {{ total }}. يُحكم على كل صورة وحدها.</p>
+  <table><tr>{% for k, label in ITEM_STATUS_LABELS.items() %}<th>{{ label }}</th>{% endfor %}</tr>
+  <tr>{% for k, label in ITEM_STATUS_LABELS.items() %}<td>{{ img_status[k] }}</td>{% endfor %}</tr></table>
+  <table><tr>{% for k, label in LOCATION_LABELS.items() %}<th>{{ label }}</th>{% endfor %}</tr>
+  <tr>{% for k, label in LOCATION_LABELS.items() %}<td><a href="/entries?images={{ k }}">{{ img_loc[k] }}</a></td>{% endfor %}</tr></table>
+  <p><a href="/entries?images=todo">صور لم تُراجع بعد ←</a></p>
+</div>
+
 <div class="card" style="overflow-x:auto">
   <h2>حسب الموضوع</h2>
   <table>

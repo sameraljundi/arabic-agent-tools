@@ -3,6 +3,7 @@
   python -m app.cli create-admin "المشرف"
   python -m app.cli invite "د. أحمد" --specialty "طبيب بيطري"
   python -m app.cli import ../v2/*.jsonl
+  python -m app.cli import-cards ../../crop_cards/syrian_crop_cards_v1.jsonl
   python -m app.cli agent-key "research-agent-1"
   python -m app.cli export --status approved --out approved.jsonl
 
@@ -52,6 +53,16 @@ def cmd_import(args):
     return 1 if total_errors and args.strict else 0
 
 
+def cmd_import_cards(args):
+    from .cards import import_cards
+
+    with SessionLocal() as db:
+        for path in args.files:
+            with open(path, encoding="utf-8-sig") as fh:
+                print(f"{path}: {import_cards(db, fh, source_file=os.path.basename(path)).summary()}")
+    return 0
+
+
 def cmd_agent_key(args):
     key = "agk_" + new_code()
     with SessionLocal() as db:
@@ -85,6 +96,8 @@ def main(argv=None):
     im = sub.add_parser("import")
     im.add_argument("files", nargs="+")
     im.add_argument("--strict", action="store_true", help="exit non-zero if any line failed")
+    ic = sub.add_parser("import-cards")
+    ic.add_argument("files", nargs="+")
     k = sub.add_parser("agent-key")
     k.add_argument("name")
     e = sub.add_parser("export")
@@ -99,6 +112,8 @@ def main(argv=None):
         cmd_invite(args)
     elif args.cmd == "import":
         return cmd_import(args)
+    elif args.cmd == "import-cards":
+        return cmd_import_cards(args)
     elif args.cmd == "agent-key":
         cmd_agent_key(args)
     elif args.cmd == "export":

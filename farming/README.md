@@ -12,7 +12,9 @@ See "Syrian farming AI: its own content" in the [toolkit plan](../docs/shared-ag
 | --- | --- |
 | `qa/v2/` | Batch v2 of the Syrian farming Q&A: 71 entries in Syrian dialect with Modern Standard Arabic answers, each citing its source, as JSONL, CSV and Markdown. `README.md` explains the fields, sources and counts. |
 | `crop_cards/` | Planting cards for crops and trees grown in Syria (v1 draft, growing): where each grows best by governorate and stability zone, when and how to plant, water, pests and diseases linked to the Q&A ids, harvest, storage, and photos located in Syria. Every fact cites its source. `README.md` lists the sources and counts. Needs agronomist review. |
-| `review_site/` | The expert review site: a small FastAPI app where agronomists and vets approve, edit or reject each Q&A entry, with an API for agents. `README.md` explains how to run and deploy it. Not deployed yet. |
+| `qa/v3/` | The same 71 Q&A entries with located, openly licensed pictures where a picture helps (12 entries so far), why the others have none, and links to related crop cards. |
+| `images/` | Syria farming image bank: 7,853 located photos (Syria and the Syrian Golan) of 511 crops, pests and diseases from iNaturalist's open data, 11,114 from neighbouring countries, plus the datasets checked and leads that need permission. |
+| `review_site/` | The expert review site: a small FastAPI app where agronomists and vets approve, edit or reject each Q&A entry, with an API for agents. `README.md` explains how to run and deploy it. Live at https://farming-qa-review.onrender.com (reviewers need an invite code). Reviewers judge answers, each picture, and each crop-card fact separately. |
 
 **The v2 Q&A batch and the crop cards are drafts.** No agronomist or vet has reviewed it yet, so nobody should rely on it for farming or animal health decisions until it has been through the review site.
 

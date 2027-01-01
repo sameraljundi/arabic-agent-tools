@@ -1,0 +1,123 @@
+﻿group,taxon,photos_syria,research_grade_syria,photos_golan,research_grade_golan,photos_neighbours,research_grade_neighbours,photos_commercial_use_ok
+crops_field,Medicago sativa,23,12,46,40,0,0,4
+crops_field,Vicia sativa,21,16,84,80,0,0,0
+crops_field,Vicia ervilia,19,6,18,15,0,0,1
+crops_field,Hordeum vulgare,10,2,1,0,39,7,7
+crops_field,Beta vulgaris,7,2,18,17,0,0,0
+crops_field,Helianthus annuus,6,1,3,3,0,0,0
+crops_field,Cicer arietinum,3,3,0,0,21,17,0
+crops_field,Vicia faba,2,0,5,5,33,27,3
+crops_field,Triticum turgidum,2,2,0,0,0,0,0
+crops_field,Gossypium,2,0,0,0,29,4,5
+crops_field,Pisum sativum,1,1,127,119,0,0,95
+crops_field,Triticum,0,0,62,43,51,36,28
+crops_field,Vicia lens,0,0,28,26,3,3,0
+crops_field,Triticum aestivum,0,0,6,2,0,0,2
+crops_spice_medicinal,Origanum syriacum,50,26,22,19,0,0,0
+crops_spice_medicinal,Mentha,46,24,177,160,0,0,8
+crops_spice_medicinal,Foeniculum vulgare,28,22,96,96,506,440,26
+crops_spice_medicinal,Rhus coriaria,26,15,74,68,0,0,2
+crops_spice_medicinal,Thymbra spicata,9,3,11,11,0,0,0
+crops_spice_medicinal,Salvia fruticosa,8,2,2,2,0,0,0
+crops_spice_medicinal,Coriandrum sativum,6,3,11,11,32,19,1
+crops_spice_medicinal,Trigonella foenum-graecum,0,0,1,0,15,8,2
+crops_spice_medicinal,Crocus sativus,0,0,0,0,1,0,0
+crops_trees,Ceratonia siliqua,22,21,25,25,0,0,1
+crops_trees,Olea europaea,18,5,36,7,807,216,66
+crops_trees,Vitis vinifera,11,5,66,29,214,57,10
+crops_trees,Pyrus communis,10,0,0,0,0,0,0
+crops_trees,Cydonia oblonga,8,0,6,0,0,0,0
+crops_trees,Prunus avium,8,0,1,0,0,0,0
+crops_trees,Phoenix dactylifera,7,1,24,18,546,143,62
+crops_trees,Ficus carica,6,5,164,151,0,0,3
+crops_trees,Morus,6,3,35,2,0,0,1
+crops_trees,Punica granatum,5,4,52,30,461,107,26
+crops_trees,Pistacia vera,4,2,1,0,48,7,6
+crops_trees,Juglans regia,3,0,15,0,0,0,2
+crops_trees,Citrus,3,0,4,0,587,1,33
+crops_trees,Prunus persica,3,0,5,0,0,0,0
+crops_trees,Malus domestica,1,0,11,2,19,4,0
+crops_trees,Prunus armeniaca,1,0,4,2,0,0,0
+crops_trees,Eriobotrya japonica,1,0,0,0,0,0,0
+crops_trees,Ziziphus jujuba,0,0,1,0,0,0,0
+crops_vegetables,Daucus carota,53,34,218,203,0,0,3
+crops_vegetables,Solanum tuberosum,6,0,0,0,19,2,0
+crops_vegetables,Cucumis sativus,4,0,0,0,6,0,0
+crops_vegetables,Capsicum annuum,3,0,0,0,0,0,0
+crops_vegetables,Brassica oleracea,3,0,0,0,0,0,0
+crops_vegetables,Cucurbita,3,0,0,0,0,0,0
+crops_vegetables,Allium cepa,1,0,0,0,0,0,0
+crops_vegetables,Cucumis melo,0,0,8,8,0,0,0
+crops_vegetables,Solanum lycopersicum,0,0,4,4,221,164,10
+livestock,Camelus dromedarius,15,8,0,0,0,0,1
+livestock,Ovis aries,10,4,6,0,65,13,2
+livestock,Bos taurus,8,0,23,0,130,2,6
+livestock,Equus asinus,5,1,7,0,0,0,4
+livestock,Capra hircus,5,3,1,0,145,5,11
+livestock,Gallus gallus,0,0,6,0,0,0,0
+mushrooms_cultivated,Agaricus bisporus,3,0,0,0,0,0,0
+mushrooms_cultivated,Pleurotus ostreatus,3,0,0,0,24,11,0
+pests_insects,Aphididae,565,66,32,20,1694,421,100
+pests_insects,Coccinellidae,523,464,316,296,0,0,18
+pests_insects,Chrysomelidae,441,163,208,85,0,0,5
+pests_insects,Pentatomidae,358,317,280,234,0,0,17
+pests_insects,Coccoidea,140,12,18,4,0,0,0
+pests_insects,Cicadellidae,137,14,50,7,1631,125,167
+pests_insects,Capnodis,117,115,48,47,240,238,27
+pests_insects,Aleyrodidae,86,5,1,0,333,52,5
+pests_insects,Pieris rapae,73,28,130,130,0,0,1
+pests_insects,Zeuzera pyrina,69,50,10,10,122,118,14
+pests_insects,Dolycoris baccarum,54,53,74,69,0,0,3
+pests_insects,Pieris brassicae,45,35,37,37,0,0,0
+pests_insects,Spodoptera,41,8,21,10,0,0,2
+pests_insects,Bactrocera oleae,40,4,1,0,51,16,0
+pests_insects,Thysanoptera,40,1,3,0,0,0,0
+pests_insects,Helicoverpa armigera,38,6,9,6,143,77,17
+pests_insects,Eurygaster,35,35,61,54,228,194,42
+pests_insects,Rhynchophorus ferrugineus,35,32,17,17,108,106,4
+pests_insects,Cydia pomonella,34,5,1,1,0,0,0
+pests_insects,Ceratitis capitata,28,16,15,12,90,88,22
+pests_insects,Agrotis,27,7,39,21,0,0,7
+pests_insects,Anarsia lineatella,23,4,0,0,0,0,0
+pests_insects,Palpita vitrealis,19,17,1,1,0,0,0
+pests_insects,Diaspididae,17,4,0,0,0,0,0
+pests_insects,Gryllotalpa,11,0,20,0,0,0,0
+pests_insects,Lobesia botrana,9,1,1,1,0,0,0
+pests_insects,Tetranychidae,9,5,0,0,0,0,0
+pests_insects,Nezara viridula,8,8,28,28,0,0,1
+pests_insects,Sesamia,7,0,0,0,0,0,0
+pests_insects,Saissetia oleae,6,0,0,0,0,0,0
+pests_insects,Locusta migratoria,5,5,3,3,11,9,2
+pests_insects,Euphyllura,5,0,0,0,12,0,5
+pests_insects,Sitophilus,3,0,2,0,70,6,9
+pests_insects,Plodia interpunctella,3,3,0,0,133,131,19
+pests_insects,Bruchus,2,2,3,3,17,2,2
+pests_insects,Schistocerca gregaria,1,0,6,6,38,32,5
+pests_insects,Tribolium,1,0,0,0,25,6,0
+pests_insects,Aelia,0,0,3,1,17,16,0
+pests_insects,Callosobruchus,0,0,0,0,2,1,1
+pests_insects,Rhyzopertha dominica,0,0,0,0,14,14,0
+pests_insects,Prays oleae,0,0,0,0,1,0,0
+pests_other,Helix,51,28,37,35,0,0,3
+pests_other,Limacidae,29,5,29,29,0,0,0
+pests_other,Rattus,8,3,20,18,0,0,0
+pests_other,Tetranychus urticae,7,0,2,2,0,0,0
+pests_other,Meriones,6,6,19,19,0,0,8
+pests_other,Microtus,3,1,21,14,0,0,0
+pests_other,Cornu aspersum,2,1,69,66,0,0,0
+plant_diseases,Orobanche,44,20,57,50,576,391,55
+plant_diseases,Phelipanche,33,12,74,37,495,188,44
+plant_diseases,Cuscuta,26,10,144,86,483,299,40
+plant_diseases,Puccinia,19,9,1,0,135,37,9
+plant_diseases,Ustilago,8,5,0,0,0,0,0
+plant_diseases,Taphrina deformans,3,3,0,0,0,0,0
+plant_diseases,Botrytis,3,0,0,0,0,0,0
+plant_diseases,Plasmopara viticola,3,0,0,0,0,0,0
+plant_diseases,Pseudomonas savastanoi,2,0,0,0,15,14,0
+plant_diseases,Verticillium,2,0,0,0,0,0,0
+plant_diseases,Venturia oleaginea,1,1,0,0,16,3,0
+plant_diseases,Alternaria,0,0,0,0,2,0,0
+pollinators_beneficial,Apis mellifera,129,126,182,180,0,0,5
+pollinators_beneficial,Chrysoperla,93,0,16,1,0,0,0
+pollinators_beneficial,Bombus,65,64,121,121,0,0,7
+rangeland_fodder,Atriplex halimus,0,0,8,8,390,329,41

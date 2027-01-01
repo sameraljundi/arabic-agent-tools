@@ -1,0 +1,92 @@
+{% extends "base.html" %}
+{% block title %}{{ card.crop_ar }}{% endblock %}
+{% block content %}
+{% if saved %}<p class="notice">شكراً، تم حفظ حكمك.</p>{% endif %}
+<div class="card">
+  <div class="muted"><span class="ltr">{{ card.id }}</span> · {{ rec.status }}</div>
+  <h1>{{ card.crop_ar }} <span class="muted ltr">{{ card.crop_en }}{% if rec.scientific_name %} · <i>{{ rec.scientific_name }}</i>{% endif %}</span></h1>
+  {% if rec.summary_syrian %}<p class="q">{{ rec.summary_syrian }}</p>{% endif %}
+  {% if rec.safety_note_ar %}<p class="warn">{{ rec.safety_note_ar }}</p>{% endif %}
+  {% if rec.gaps %}<details><summary class="muted">ما لم يُتحقق منه ({{ rec.gaps|length }})</summary><ul>{% for g in rec.gaps %}<li>{{ g }}</li>{% endfor %}</ul></details>{% endif %}
+</div>
+
+<form class="card filters" method="get" action="/cards/{{ card.id | urlencode }}">
+  <div><label for="source_type">نوع المصدر</label>
+    <select id="source_type" name="source_type"><option value="">الكل</option>
+      {% for t in types %}<option value="{{ t }}" {% if filters.source_type == t %}selected{% endif %}>{{ CARD_SOURCE_TYPE_LABELS.get(t, t) }}</option>{% endfor %}
+    </select></div>
+  <div><label for="review">علامة المراجعة</label>
+    <select id="review" name="review"><option value="">كل المعلومات</option>
+      <option value="flagged" {% if filters.review == 'flagged' %}selected{% endif %}>التي تحتاج تدقيق فقط</option>
+    </select></div>
+  <div><button class="btn">تصفية</button></div>
+</form>
+
+{% for label, facts in sections.items() %}
+<div class="card">
+  <h2>{{ label }}</h2>
+  {% for f in facts %}{% set ist = item_status('fact', f.id) %}{% set myv = my_item('fact', f.id) %}
+  <div class="k-item" id="fact-{{ f.id }}">
+    <div>{% for t in f.source_types %}<span class="tag{% if t == 'local_farmer_knowledge' %} time{% endif %}">{{ CARD_SOURCE_TYPE_LABELS.get(t, t) }}</span>{% endfor %}
+      {% if f.conf %}<span class="tag">{{ CONF_LABELS.get(f.conf, f.conf) }}</span>{% endif %}
+      {% if f.review %}<span class="tag safety">تحتاج تدقيق</span>{% endif %}
+      <span class="st-item-{{ ist.status }}">{{ ITEM_STATUS_LABELS[ist.status] }}</span></div>
+    <p class="answer">{{ f.text }}</p>
+    {% if f.sources %}<div class="muted">المصدر: {% for s in f.sources %}{% if s.url %}<a href="{{ s.url }}" target="_blank" rel="noopener noreferrer nofollow">{{ s.title }}</a>{% else %}{{ s.title }}{% endif %}{% if not loop.last %} · {% endif %}{% endfor %}</div>{% endif %}
+    <form method="post" action="/cards/{{ card.id | urlencode }}/items/fact/{{ f.id | urlencode }}/review" class="item-form">
+      <input type="hidden" name="csrf" value="{{ csrf }}">
+      <div class="verdicts">{% for v, vl in ITEM_VERDICT_LABELS.items() %}
+        <label><input type="radio" name="verdict" value="{{ v }}" required {% if myv and myv.verdict == v %}checked{% endif %}>{{ vl }}</label>{% endfor %}</div>
+      <input type="text" name="comment" value="{{ myv.comment if myv else '' }}" placeholder="سبب أو تصحيح (مطلوب عند الرفض أو التدقيق)">
+      <button class="btn small">حفظ</button>
+    </form>
+    {% if ist.latest %}<div class="muted">{% for r in ist.latest %}{{ r.reviewer.name }}: {{ ITEM_VERDICT_LABELS[r.verdict] }}{% if r.comment %} ({{ r.comment }}){% endif %}{% if not loop.last %} · {% endif %}{% endfor %}</div>{% endif %}
+  </div>
+  {% endfor %}
+</div>
+{% else %}
+<p class="card">لا توجد معلومات تطابق هذا التصفية.</p>
+{% endfor %}
+
+{% if images %}
+<div class="card" id="images">
+  <h2>الصور ({{ images|length }})</h2>
+  {% for img in images %}{% set ist = item_status('image', img.id) %}{% set myv = my_item('image', img.id) %}
+  <figure class="img-item" id="image-{{ img.id }}">
+    <a href="{{ img.source_page_url or img.url }}" target="_blank" rel="noopener noreferrer nofollow"><img src="{{ img.url }}" alt="{{ img.shows_ar or card.crop_ar }}" loading="lazy" referrerpolicy="no-referrer"></a>
+    <figcaption>
+      <span class="tag loc-{{ img.location_status }}">{{ img.location_label }}</span>
+      {% if img.kind == 'herbarium_specimen' %}<span class="tag">عينة معشبة</span>{% endif %}
+      <span class="st-item-{{ ist.status }}">{{ ITEM_STATUS_LABELS[ist.status] }}</span>
+      {% if img.shows_ar %}<div>{{ img.shows_ar }}</div>{% endif %}
+      <div class="muted">الموقع: {{ img.locality or '—' }}{% if img.country_code %} <span class="ltr">({{ img.country_code }})</span>{% endif %}{% if img.lat is not none and img.lon is not none %} · <span class="ltr">{{ img.lat }}, {{ img.lon }}</span>{% endif %}{% if img.date_taken %} · <span class="ltr">{{ img.date_taken }}</span>{% endif %}</div>
+      <div class="muted credit">الصورة: {{ img.attribution or img.author }}{% if img.license %} · <span class="ltr">{{ img.license }}</span>{% endif %}{% if img.record_url %} · <a href="{{ img.record_url }}" target="_blank" rel="noopener noreferrer nofollow">السجل في GBIF</a>{% endif %}</div>
+      <form method="post" action="/cards/{{ card.id | urlencode }}/items/image/{{ img.id | urlencode }}/review" class="item-form">
+        <input type="hidden" name="csrf" value="{{ csrf }}">
+        <div class="verdicts">{% for v, vl in ITEM_VERDICT_LABELS.items() %}
+          <label><input type="radio" name="verdict" value="{{ v }}" required {% if myv and myv.verdict == v %}checked{% endif %}>{{ vl }}</label>{% endfor %}</div>
+        <input type="text" name="comment" value="{{ myv.comment if myv else '' }}" placeholder="سبب أو ملاحظة (مطلوبة عند الرفض أو التدقيق)">
+        <button class="btn small">حفظ حكم الصورة</button>
+      </form>
+    </figcaption>
+  </figure>
+  {% endfor %}
+</div>
+{% endif %}
+
+{% if related %}
+<div class="card">
+  <h2>الأسئلة المرتبطة ({{ related|length }})</h2>
+  <ul>{% for e in related %}<li><a href="/entries/{{ e.id | urlencode }}">{{ e.question }}</a> <span class="muted ltr">{{ e.id }}</span></li>{% endfor %}</ul>
+</div>
+{% endif %}
+
+{% if sources %}
+<div class="card">
+  <h2>مصادر البطاقة ({{ sources|length }})</h2>
+  <ul>{% for s in sources %}<li>{% if s.type %}<span class="tag">{{ CARD_SOURCE_TYPE_LABELS.get(s.type, s.type) }}</span>{% endif %}
+    {% if s.url and (s.url.startswith('http://') or s.url.startswith('https://')) %}<a href="{{ s.url }}" target="_blank" rel="noopener noreferrer nofollow">{{ s.title or s.url }}</a>{% else %}{{ s.title }}{% endif %}
+    <span class="muted">{{ s.publisher }}{% if s.date %}، {{ s.date }}{% endif %}</span></li>{% endfor %}</ul>
+</div>
+{% endif %}
+{% endblock %}

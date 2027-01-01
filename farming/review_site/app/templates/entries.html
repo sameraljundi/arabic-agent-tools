@@ -25,6 +25,18 @@
       <option value="">الكل</option>
       <option value="todo" {% if filters.mine == 'todo' %}selected{% endif %}>لم أراجعها بعد</option>
     </select></div>
+  <div><label for="source_type">نوع المصدر</label>
+    <select id="source_type" name="source_type"><option value="">الكل</option>
+      <option value="needs_check" {% if filters.source_type == 'needs_check' %}selected{% endif %}>فيها ما يحتاج تدقيق المراجع</option>
+      {% for t in source_types %}<option value="{{ t }}" {% if filters.source_type == t %}selected{% endif %}>{{ SOURCE_TYPE_LABELS.get(t, t) }}</option>{% endfor %}
+    </select></div>
+  <div><label for="images">الصور</label>
+    <select id="images" name="images"><option value="">الكل</option>
+      <option value="yes" {% if filters.images == 'yes' %}selected{% endif %}>فيها صور</option>
+      <option value="todo" {% if filters.images == 'todo' %}selected{% endif %}>صور لم تُراجع</option>
+      <option value="no" {% if filters.images == 'no' %}selected{% endif %}>بلا صور</option>
+      {% for k, label in LOCATION_LABELS.items() %}<option value="{{ k }}" {% if filters.images == k %}selected{% endif %}>صور {{ label }}</option>{% endfor %}
+    </select></div>
   <div><button class="btn">تصفية</button></div>
 </form>
 
@@ -37,6 +49,7 @@
     {% if e.time_sensitive %}<span class="tag time">مرتبط بالوقت</span>{% endif %}
     {% if e.topic %}<span class="tag">{{ e.topic }}</span>{% endif %}
     {% if e.id in my_reviewed %}<span class="tag">✓ راجعتها</span>{% endif %}
+    {% if img_count[e.id] %}<span class="tag">🖼 {{ img_count[e.id] }}</span>{% endif %}
   </div>
   <div class="q">{{ e.question }}</div>
   <div class="muted">{{ e.answer[:160] }}{% if e.answer|length > 160 %}…{% endif %}</div>

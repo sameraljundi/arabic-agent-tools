@@ -100,3 +100,57 @@ class AgentNote(Base):
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now)
 
     entry: Mapped[Entry] = relationship(back_populates="notes")
+
+
+class ItemReview(Base):
+    """A reviewer's verdict on one reviewable item attached to an entry, judged on its own,
+    separately from the answer: an image, or a knowledge item such as local farmer know-how.
+    Items live in the entry's source record (raw_json); they are addressed by (item_type, item_id).
+    Every submission is kept; the newest per reviewer and item counts."""
+
+    __tablename__ = "item_reviews"
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    entry_id: Mapped[str] = mapped_column(ForeignKey("entries.id", ondelete="CASCADE"), index=True)
+    item_type: Mapped[str] = mapped_column(String(30))  # image | knowledge
+    item_id: Mapped[str] = mapped_column(String(200))
+    reviewer_id: Mapped[int] = mapped_column(ForeignKey("reviewers.id"), index=True)
+    verdict: Mapped[str] = mapped_column(String(20))  # approve | reject | flag
+    comment: Mapped[str] = mapped_column(Text, default="")
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now)
+
+    reviewer: Mapped[Reviewer] = relationship()
+
+
+class CropCard(Base):
+    """A crop or tree planting card (farming/crop_cards/*.jsonl). The full card is kept as JSON;
+    its facts and images are reviewed one by one through CardItemReview."""
+
+    __tablename__ = "crop_cards"
+
+    id: Mapped[str] = mapped_column(String(120), primary_key=True)
+    crop_ar: Mapped[str] = mapped_column(String(200), default="")
+    crop_en: Mapped[str] = mapped_column(String(200), default="")
+    category: Mapped[str] = mapped_column(String(100), default="")
+    raw_json: Mapped[str] = mapped_column(Text, default="{}")
+    source_file: Mapped[str] = mapped_column(String(300), default="")
+    imported_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now)
+    updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now)
+
+
+class CardItemReview(Base):
+    """A reviewer's verdict on one fact or image of a crop card. Newest per reviewer counts.
+    A fact's id is its section plus a hash of its text, so an edited fact needs a fresh review."""
+
+    __tablename__ = "card_item_reviews"
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    card_id: Mapped[str] = mapped_column(ForeignKey("crop_cards.id", ondelete="CASCADE"), index=True)
+    item_type: Mapped[str] = mapped_column(String(30))  # fact | image
+    item_id: Mapped[str] = mapped_column(String(200))
+    reviewer_id: Mapped[int] = mapped_column(ForeignKey("reviewers.id"), index=True)
+    verdict: Mapped[str] = mapped_column(String(20))  # approve | reject | flag
+    comment: Mapped[str] = mapped_column(Text, default="")
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now)
+
+    reviewer: Mapped[Reviewer] = relationship()
