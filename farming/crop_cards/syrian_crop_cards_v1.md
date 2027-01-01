@@ -1588,6 +1588,88 @@ v2-066
 ### نواقص معروفة
 - لا معلومات مقروءة عن موعد الزراعة والأصناف والمسافات.
 
+## التبغ (الدخان) (Tobacco, *Nicotiana tabacum*)
+
+- المعرّف: `cc-tobacco` · النوع: field_crop · الفئة: industrial · حتى تاريخ: 2027-01-01
+- تنبيهات: health_note_tobacco_product
+- بالعامية: الدخان بيتزرع بالساحل والجبل، منعمل مشتل بالشتوية ومنشتل بالربيع، وشك البنت بينشر ع المناشر، والفرجينيا بتنشف بالأفران.
+
+### أين يُزرع في سوريا
+- يُزرع أساساً في المناطق الساحلية والجبلية، واللاذقية نحو 84% من مساحته في سوريا (5,842 هكتاراً في إحصاء 2018)، في مناطق اللاذقية وجبلة والقرداحة والحفة، ويُزرع أيضاً في درعا. [tishreen_tobacco_support_2020, tishreen_tobacco_efficiency_2009, enab_tobacco_prices_2024; ثقة: medium]
+
+### الأصناف
+- من الأنواع: شك البنت (نصف شرقي متوسط الورقة)، والبلدي، والفرجينيا، والبصما، والبيرلي، والتنباك، وتشتريه المؤسسة العامة للتبغ بأسعار تحددها الحكومة لكل نوع. [tishreen_tobacco_support_2020, tishreen_tobacco_efficiency_2009, enab_tobacco_prices_2024; ثقة: medium]
+
+### موعد الزراعة
+- شك البنت: تُجهز المشاتل في كانون الأول وكانون الثاني ويُشتل في آذار ونيسان. الفرجينيا: المشاتل في آذار والتشتيل في أيار. تصبح الشتول جاهزة بعد نحو 50–60 يوماً من البذر. [tishreen_tobacco_efficiency_2009; ثقة: medium]
+
+### طريقة الزراعة
+- في الفرجينيا نحو 2500–3000 شتلة للدونم. [tishreen_tobacco_efficiency_2009; ثقة: medium]
+
+### الري والتسميد بشكل عام
+- تُروى الفرجينيا نحو سبع ريات بفاصل أسبوع. أما شك البنت فلم تذكر الدراسة له رياً. [tishreen_tobacco_efficiency_2009; ثقة: low] ⚠️ يحتاج تأكيد
+
+### أهم الآفات والأمراض
+- من الأمراض البياض الزغبي والبياض الدقيقي، ومن الآفات المن. تكاليف المكافحة نحو 19% من تكاليف الإنتاج في اللاذقية. [tishreen_tobacco_support_2020, tishreen_tobacco_efficiency_2009; ثقة: medium]
+
+### الحصاد أو القطاف
+- يُقطف الورق على دفعات: شك البنت ثلاث قطفات من أوائل حزيران، والفرجينيا أربع قطفات من أواخر حزيران. [tishreen_tobacco_efficiency_2009; ثقة: medium]
+- متوسط الإنتاج في اللاذقية نحو 125 كغ للدونم (بين 50 و200 كغ) في مسح موسم 2018–2019. [tishreen_tobacco_support_2020; ثقة: medium]
+
+### التخزين
+- شك البنت يُشك ويُعلق على المناشر ثم يُخزن نحو 45 يوماً قبل الكبس. الفرجينيا تُشك على عصي وتُجفف في أفران مغلقة نحو 7 أيام. [tishreen_tobacco_efficiency_2009; ثقة: medium]
+
+### المصادر
+- `tishreen_tobacco_support_2020` Analytical study of the tobacco crop support policy in Lattakia — Tishreen University Journal, Biological Sciences 2020 (بحث علمي سوري) https://journal.latakia-univ.edu.sy/index.php/bioscnc/article/download/10145/9712/39373
+- `tishreen_tobacco_efficiency_2009` Economic efficiency of tobacco cultivation (Virginia and Shak el-Bint) in Lattakia — Tishreen University Journal, Biological Sciences 31(3) 2009 (بحث علمي سوري) https://journal.latakia-univ.edu.sy/index.php/bioscnc/article/download/6019/5769/23277
+- `enab_tobacco_prices_2024` حكومة النظام ترفع سعر شراء محصول التبغ من الفلاحين — Enab Baladi 2024-01-24 (خبر سوري) https://www.enabbaladi.net/684431/
+
+### نواقص معروفة
+- لا مسافات زراعة مقروءة.
+- أرقام الإنتاج في دراسة 2009 غير متسقة.
+
+## الفليفلة (الفلفل) (Pepper (sweet and hot), *Capsicum annuum*)
+
+- المعرّف: `cc-pepper` · النوع: field_crop · الفئة: vegetable · حتى تاريخ: 2027-01-01
+- تنبيهات: thin_card
+- بالعامية: الفليفلة بالبيوت البلاستيك بالساحل، وبتجربة بجبلة أحسن إنتاج كان على مسافة 50 بـ40 سم.
+
+### أين يُزرع في سوريا
+- تُزرع في البيوت البلاستيكية على الساحل، ومنها تجربة في جبلة في موسم 2012–2013. [tishreen_pepper_density_2016; ثقة: medium]
+
+### المسافات وحفرة الغرس
+- في تجربة جبلة أعطت المسافة 50×40 سم أعلى إنتاج للهجين الحلو Vigario (نحو 3.5 كغ في المتر المربع) وللهجين الحار Erad (نحو 9.5 كغ في المتر المربع) من بين ست مسافات. [tishreen_pepper_density_2016; ثقة: medium]
+
+### المصادر
+- `tishreen_pepper_density_2016` The effect of planting density on the production of some hot and sweet pepper hybrids in plastic greenhouses (abstract) — Tishreen University Journal, Biological Sciences 37(4), via AGRIS 2016 (بحث علمي سوري) https://agris.fao.org/search/en/records/6759c2c20ce2cede71cb3893
+
+### نواقص معروفة
+- لا معلومات مقروءة عن مواعيد الزراعة في الحقل المكشوف والآفات والتخزين.
+
+## دوار الشمس (عباد الشمس) (Sunflower, *Helianthus annuus*)
+
+- المعرّف: `cc-sunflower` · النوع: field_crop · الفئة: oilseed · حتى تاريخ: 2027-01-01
+- تنبيهات: thin_card
+- بالعامية: دوار الشمس بينزرع بالغاب بآذار، ستين سانتي بين الخطوط ونص متر بين الجور، تلات بذرات بالجورة ومنفرّد ع وحدة.
+
+### أين يُزرع في سوريا
+- جُربت هجن محلية منه في حقل مزارع في سهل الغاب (حماة) في مواسم 2020–2022. [tishreen_sunflower_2023; ثقة: medium]
+
+### الأصناف
+- لدى الهيئة العامة للبحوث العلمية الزراعية سلالات مرباة منه، إضافة إلى صنف بلدي، وأعطت بعض الهجن بينها وزن بذور للنبات أعلى بكثير من الآباء. نسبة الزيت في الآباء نحو 26–33%. [tishreen_sunflower_2023; ثقة: medium]
+
+### موعد الزراعة
+- زُرع في التجربة في آذار. [tishreen_sunflower_2023; ثقة: medium]
+
+### طريقة الزراعة
+- نحو 60 سم بين الخطوط و50 سم بين الجور، 3 بذور في الجورة ثم التفريد إلى نبات واحد. [tishreen_sunflower_2023; ثقة: medium]
+
+### المصادر
+- `tishreen_sunflower_2023` Determination of some genetic indicators of hybrids of sunflower — Tishreen University Journal, Biological Sciences 2023 (بحث علمي سوري) https://journal.latakia-univ.edu.sy/index.php/bioscnc/article/download/12106/12617/61395
+
+### نواقص معروفة
+- لا معلومات مقروءة عن المساحة والري والهالوك والحصاد.
+
 ## التحريج وإعادة زراعة الأشجار الحراجية (دليل عام) (Reforestation with native trees (general guide), *—*)
 
 - المعرّف: `cc-reforestation-guide` · النوع: forest_tree · الفئة: forest_general · حتى تاريخ: 2027-01-01

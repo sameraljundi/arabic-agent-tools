@@ -1,0 +1,107 @@
+{
+ "id": "cc-tobacco",
+ "crop_ar": "التبغ (الدخان)",
+ "crop_en": "Tobacco",
+ "scientific_name": "Nicotiana tabacum",
+ "category": "industrial",
+ "card_type": "field_crop",
+ "zones": [],
+ "as_of": "2027-01-01",
+ "summary_syrian": "الدخان بيتزرع بالساحل والجبل، منعمل مشتل بالشتوية ومنشتل بالربيع، وشك البنت بينشر ع المناشر، والفرجينيا بتنشف بالأفران.",
+ "sections": {
+  "where": [
+   {
+    "t": "يُزرع أساساً في المناطق الساحلية والجبلية، واللاذقية نحو 84% من مساحته في سوريا (5,842 هكتاراً في إحصاء 2018)، في مناطق اللاذقية وجبلة والقرداحة والحفة، ويُزرع أيضاً في درعا.",
+    "src": [
+     "tishreen_tobacco_support_2020",
+     "tishreen_tobacco_efficiency_2009",
+     "enab_tobacco_prices_2024"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "varieties": [
+   {
+    "t": "من الأنواع: شك البنت (نصف شرقي متوسط الورقة)، والبلدي، والفرجينيا، والبصما، والبيرلي، والتنباك، وتشتريه المؤسسة العامة للتبغ بأسعار تحددها الحكومة لكل نوع.",
+    "src": [
+     "tishreen_tobacco_support_2020",
+     "tishreen_tobacco_efficiency_2009",
+     "enab_tobacco_prices_2024"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "planting_time": [
+   {
+    "t": "شك البنت: تُجهز المشاتل في كانون الأول وكانون الثاني ويُشتل في آذار ونيسان. الفرجينيا: المشاتل في آذار والتشتيل في أيار. تصبح الشتول جاهزة بعد نحو 50–60 يوماً من البذر.",
+    "src": [
+     "tishreen_tobacco_efficiency_2009"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "planting_how": [
+   {
+    "t": "في الفرجينيا نحو 2500–3000 شتلة للدونم.",
+    "src": [
+     "tishreen_tobacco_efficiency_2009"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "water_fertiliser": [
+   {
+    "t": "تُروى الفرجينيا نحو سبع ريات بفاصل أسبوع. أما شك البنت فلم تذكر الدراسة له رياً.",
+    "src": [
+     "tishreen_tobacco_efficiency_2009"
+    ],
+    "conf": "low",
+    "review": true
+   }
+  ],
+  "pests_diseases": [
+   {
+    "t": "من الأمراض البياض الزغبي والبياض الدقيقي، ومن الآفات المن. تكاليف المكافحة نحو 19% من تكاليف الإنتاج في اللاذقية.",
+    "src": [
+     "tishreen_tobacco_support_2020",
+     "tishreen_tobacco_efficiency_2009"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "harvest": [
+   {
+    "t": "يُقطف الورق على دفعات: شك البنت ثلاث قطفات من أوائل حزيران، والفرجينيا أربع قطفات من أواخر حزيران.",
+    "src": [
+     "tishreen_tobacco_efficiency_2009"
+    ],
+    "conf": "medium"
+   },
+   {
+    "t": "متوسط الإنتاج في اللاذقية نحو 125 كغ للدونم (بين 50 و200 كغ) في مسح موسم 2018–2019.",
+    "src": [
+     "tishreen_tobacco_support_2020"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "storage": [
+   {
+    "t": "شك البنت يُشك ويُعلق على المناشر ثم يُخزن نحو 45 يوماً قبل الكبس. الفرجينيا تُشك على عصي وتُجفف في أفران مغلقة نحو 7 أيام.",
+    "src": [
+     "tishreen_tobacco_efficiency_2009"
+    ],
+    "conf": "medium"
+   }
+  ]
+ },
+ "related_qa_ids": [],
+ "images": [],
+ "flags": [
+  "health_note_tobacco_product"
+ ],
+ "gaps": [
+  "لا مسافات زراعة مقروءة.",
+  "أرقام الإنتاج في دراسة 2009 غير متسقة."
+ ]
+}

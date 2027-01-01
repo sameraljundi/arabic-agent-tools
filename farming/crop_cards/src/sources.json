@@ -990,5 +990,45 @@
   "date": "2026-06-01",
   "type": "syria_news",
   "country": "SY"
+ },
+ "tishreen_tobacco_support_2020": {
+  "url": "https://journal.latakia-univ.edu.sy/index.php/bioscnc/article/download/10145/9712/39373",
+  "title": "Analytical study of the tobacco crop support policy in Lattakia",
+  "publisher": "Tishreen University Journal, Biological Sciences",
+  "date": "2020",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "tishreen_tobacco_efficiency_2009": {
+  "url": "https://journal.latakia-univ.edu.sy/index.php/bioscnc/article/download/6019/5769/23277",
+  "title": "Economic efficiency of tobacco cultivation (Virginia and Shak el-Bint) in Lattakia",
+  "publisher": "Tishreen University Journal, Biological Sciences 31(3)",
+  "date": "2009",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "enab_tobacco_prices_2024": {
+  "url": "https://www.enabbaladi.net/684431/",
+  "title": "حكومة النظام ترفع سعر شراء محصول التبغ من الفلاحين",
+  "publisher": "Enab Baladi",
+  "date": "2024-01-24",
+  "type": "syria_news",
+  "country": "SY"
+ },
+ "tishreen_pepper_density_2016": {
+  "url": "https://agris.fao.org/search/en/records/6759c2c20ce2cede71cb3893",
+  "title": "The effect of planting density on the production of some hot and sweet pepper hybrids in plastic greenhouses (abstract)",
+  "publisher": "Tishreen University Journal, Biological Sciences 37(4), via AGRIS",
+  "date": "2016",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "tishreen_sunflower_2023": {
+  "url": "https://journal.latakia-univ.edu.sy/index.php/bioscnc/article/download/12106/12617/61395",
+  "title": "Determination of some genetic indicators of hybrids of sunflower",
+  "publisher": "Tishreen University Journal, Biological Sciences",
+  "date": "2023",
+  "type": "syria_research",
+  "country": "SY"
  }
 }

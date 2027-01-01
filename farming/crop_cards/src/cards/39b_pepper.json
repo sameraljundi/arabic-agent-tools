@@ -1,0 +1,39 @@
+{
+ "id": "cc-pepper",
+ "crop_ar": "الفليفلة (الفلفل)",
+ "crop_en": "Pepper (sweet and hot)",
+ "scientific_name": "Capsicum annuum",
+ "category": "vegetable",
+ "card_type": "field_crop",
+ "zones": [],
+ "as_of": "2027-01-01",
+ "summary_syrian": "الفليفلة بالبيوت البلاستيك بالساحل، وبتجربة بجبلة أحسن إنتاج كان على مسافة 50 بـ40 سم.",
+ "sections": {
+  "where": [
+   {
+    "t": "تُزرع في البيوت البلاستيكية على الساحل، ومنها تجربة في جبلة في موسم 2012–2013.",
+    "src": [
+     "tishreen_pepper_density_2016"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "spacing_pit": [
+   {
+    "t": "في تجربة جبلة أعطت المسافة 50×40 سم أعلى إنتاج للهجين الحلو Vigario (نحو 3.5 كغ في المتر المربع) وللهجين الحار Erad (نحو 9.5 كغ في المتر المربع) من بين ست مسافات.",
+    "src": [
+     "tishreen_pepper_density_2016"
+    ],
+    "conf": "medium"
+   }
+  ]
+ },
+ "related_qa_ids": [],
+ "images": [],
+ "flags": [
+  "thin_card"
+ ],
+ "gaps": [
+  "لا معلومات مقروءة عن مواعيد الزراعة في الحقل المكشوف والآفات والتخزين."
+ ]
+}
