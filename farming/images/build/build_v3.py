@@ -77,6 +77,14 @@ def image_record(r, extra=None):
     return rec
 
 
+def commons_record(s):
+    rec = {k: v for k, v in s.items() if k != "commons"}
+    rec.update({"observation_url": "", "gbif_id": "", "license_note": "Licence checked on the Wikimedia Commons file page.",
+                "coordinate_uncertainty_m": None, "location_note": "", "identification": "",
+                "dataset": "Wikimedia Commons", "visual_check": "done_by_claude", "taxon_rank": "", "inat_taxon_id": ""})
+    return rec
+
+
 # ------------------------------------------------------------------ Q&A v3
 sel = json.load(open("/tmp/work/build/selection.json"))
 NEEDED_NONE = {
@@ -99,7 +107,6 @@ NEEDED_NONE = {
     "v2-030": "Rooftop rainwater harvesting: no located open photo found.",
     "v2-033": "Stone check dams: same as v2-026.",
     "v2-034": "Underground cisterns: same as v2-026.",
-    "v2-036": "Ripe wheat: the Syrian photos found show green or wild wheat, not a field ready for harvest.",
     "v2-041": "Underground grain pits: no open photo found.",
     "v2-048": "Potato tuber rot in store: no located open photo found.",
     "v2-049": "Seasonal wadi storage: same as v2-026.",
@@ -126,7 +133,7 @@ for line in open(V2):
     spec = sel.get(d["id"], [])
     if spec and "same_as" in spec[0]:
         spec = sel[spec[0]["same_as"]]
-    d["images"] = [image_record(by_photo[s["photo"]], s) for s in spec]
+    d["images"] = [commons_record(s) if s.get("commons") else image_record(by_photo[s["photo"]], s) for s in spec]
     if d["images"]:
         d["image_status"] = "has_images"
         d["image_note"] = ""

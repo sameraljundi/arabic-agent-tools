@@ -11,4 +11,3 @@ Nothing here is used. Each needs the owner's permission (or a licence check) bef
 | Wheat stem and stripe rust close-ups | CIMMYT Flickr (e.g. "Levels of stem rust damage in wheat grain") | Rust entries | CC BY-NC-SA 2.0, open but from Kenya and Mexico, so not used under the Syria rule |
 | Plant disease photos in the local syria-agri-ai folder | Mentioned in `farming/README.md` | May already cover the disease gaps | Check where those photos came from and their licence |
 | Syrian Ministry of Agriculture and GCSAR extension leaflets (rust, olive fly, sunn pest) | moaar.gov.sy, gcsar.gov.sy | Syrian-made pictures of the exact symptoms | Government copyright; the ministry site was unreachable from here |
-| Wikimedia Commons "Agriculture in Syria" and crop categories | commons.wikimedia.org | Openly licensed, some with GPS | Couldn't be reached from this environment; allow commons.wikimedia.org and upload.wikimedia.org to search it |

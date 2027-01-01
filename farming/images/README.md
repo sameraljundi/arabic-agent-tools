@@ -8,6 +8,8 @@ Built 2027-01-01 from the iNaturalist open-data export of 2026-12-27 (the full w
 - `neighbours_image_bank_v1.jsonl` — 11,114 photos from neighbouring countries, only for the crops, pests and diseases the Q&A and crop cards cover: IL 8,221, PS 1,238, TR 606, JO 436, LB 268, CY 224, IQ 115, EG 5, SA 1. Marked `not_from_syria`.
 - `image_bank_summary_v1.csv` — photo counts per taxon and place, and how many allow commercial use.
 - `datasets_checked.md` — every dataset and library looked at, with coverage, licence, quality and label reliability.
+- `commons_syria_agriculture_v1.jsonl` — 62 Wikimedia Commons photos of farming in Syria (fields, ripe wheat in the Hauran, olive groves, orchards, irrigation, sheep and goats, a Nigella field in Rastan). Licences are read from each file page: CC BY-SA, CC BY, CC0 or public domain, so commercial use is allowed (share-alike for CC BY-SA). 8 have coordinates; the rest are placed in Syria by their title or category. Not yet checked photo by photo.
+- `commons_candidates_outside_region.md` — openly licensed Commons photos for the gaps (wheat rusts, bunt, potato blight, saffron, cumin, anise, check dams, rainwater harvesting). They are from Europe, the US, Iran or northern Turkey, so none is attached; listed in case you decide a picture from elsewhere is acceptable.
 - `leads_need_permission.md` — useful pictures that are not openly licensed (FAO, ICARDA and others), to ask permission for later.
 
 Each row uses the same image fields as the Q&A v3 and the crop cards (see `../qa/v3/README.md`), plus `group` and `interest` (the crop, pest or disease it was selected for).

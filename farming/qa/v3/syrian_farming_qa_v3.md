@@ -298,7 +298,17 @@ Draft: not yet reviewed by an agronomist or vet.
 
 **ج:** يصل القمح إلى النضج الفسيولوجي عندما تتوقف الحبوب عن زيادة وزنها الجاف وتصفر السيقان وتكون رطوبة الحبة نحو 35–40%. ثم يحتاج 10–14 يوماً تقريباً ليجف في الحقل حتى تنخفض الرطوبة عن 20% ويمكن الحصاد الآلي. كثير من المزارعين ينتظرون حتى نحو 12.5%. تأخير الحصاد كثيراً يسبب الإنبات في السنبلة وانفراط الحبوب ونقص الجودة.
 
-*No picture yet:* Ripe wheat: the Syrian photos found show green or wild wheat, not a field ready for harvest.
+![حقول قمح ناضجة ذهبية اللون في حوران قرب إنخل](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Inkhil_%28%D8%A3%D9%86%D8%AE%D9%84%29%2C_Syria_-_Wheat_fields_in_the_Hauran_near_Inkhil_-_PHBZ024_2016_1601_-_Dumbarton_Oaks.jpg/960px-Inkhil_%28%D8%A3%D9%86%D8%AE%D9%84%29%2C_Syria_-_Wheat_fields_in_the_Hauran_near_Inkhil_-_PHBZ024_2016_1601_-_Dumbarton_Oaks.jpg)
+
+*حقول قمح ناضجة ذهبية اللون في حوران قرب إنخل* — Frank Kidner, CC BY-SA 4.0, Dumbarton Oaks collection, via Wikimedia Commons. Location: Inkhil (أنخل), Daraa (Hauran) (SY, syria), None, None, 1995. [Photo page](https://commons.wikimedia.org/wiki/File:Inkhil_(%D8%A3%D9%86%D8%AE%D9%84),_Syria_-_Wheat_fields_in_the_Hauran_near_Inkhil_-_PHBZ024_2016_1601_-_Dumbarton_Oaks.jpg)
+
+> Reviewer note: Shows a field at harvest colour. Ripeness is judged by grain moisture, which a photo can't show.
+
+![حقول قمح خضراء في نيسان، لم تنضج بعد](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Wheat_fields_in_Al-Bukeia_plain_west_of_Umm_Haratayn_al-Gharbiya%2C_Syria_-_April_2023.jpg/960px-Wheat_fields_in_Al-Bukeia_plain_west_of_Umm_Haratayn_al-Gharbiya%2C_Syria_-_April_2023.jpg)
+
+*حقول قمح خضراء في نيسان، لم تنضج بعد* — Hayan Alhasan, CC BY-SA 4.0, via Wikimedia Commons. Location: Al-Bukeia plain, west of Umm Haratayn al-Gharbiyah, Homs (SY, syria), None, None, 2023-04-01. [Photo page](https://commons.wikimedia.org/wiki/File:Wheat_fields_in_Al-Bukeia_plain_west_of_Umm_Haratayn_al-Gharbiya,_Syria_-_April_2023.jpg)
+
+> Reviewer note: For contrast with the ripe field: green wheat is not ready.
 
 ## v2-037 · ما بعد الحصاد والتخزين
 

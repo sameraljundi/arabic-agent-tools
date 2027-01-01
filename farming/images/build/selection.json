@@ -1,47 +1,202 @@
 {
- "v2-007": [{"photo": "355043149", "gbif_id": "4535741763", "obs_id": "201158450",
-   "shows": "Adult Sunn pest (Eurygaster integriceps) on the ground", "shows_ar": "حشرة السونة البالغة",
-   "match_confidence": "medium", "needs_reviewer_check": true,
-   "reviewer_note": "Research-grade on iNaturalist, but Eurygaster species look alike in photos. Shows the adult insect, not the grain damage the question describes."}],
- "v2-008": [{"same_as": "v2-007"}],
- "v2-009": [{"photo": "213271375",
-   "shows": "Aphid colony (identified on iNaturalist as Aphis gossypii) on a curled leaf", "shows_ar": "مستعمرة منّ على ورقة ملتفة",
-   "match_confidence": "medium", "needs_reviewer_check": true,
-   "reviewer_note": "Species not yet confirmed by the iNaturalist community (needs ID), and the host plant is not potato. Use it to recognise aphids in general."}],
- "v2-014": [{"photo": "197171822", "gbif_id": "3784680463", "obs_id": "116787988",
-   "shows": "Adult olive fruit fly (Bactrocera oleae)", "shows_ar": "ذبابة ثمار الزيتون البالغة",
-   "match_confidence": "high", "needs_reviewer_check": false,
-   "reviewer_note": "Shows the adult fly. The question describes damaged fruit; no located photo of infested olives was found."}],
- "v2-016": [{"same_as": "v2-014"}],
- "v2-018": [{"photo": "530461395", "gbif_id": "5215905421", "obs_id": "294699376",
-   "shows": "Adult leopard moth (Zeuzera pyrina), the olive stem borer", "shows_ar": "فراشة حفار ساق الزيتون البالغة (بيضاء مرقطة بالأسود)",
-   "match_confidence": "high", "needs_reviewer_check": true,
-   "reviewer_note": "Check that Zeuzera pyrina is the borer the Hama directorate means. Shows the adult moth, not the sawdust at the trunk base."}],
- "v2-019": [{"same_as": "v2-018"}],
- "v2-040": [{"photo": "324470317",
-   "shows": "Rice weevil (Sitophilus oryzae) under a magnifier", "shows_ar": "سوسة الأرز (من حشرات الحبوب المخزنة) مكبّرة",
-   "match_confidence": "medium", "needs_reviewer_check": true,
-   "reviewer_note": "Species not yet confirmed by the iNaturalist community (needs ID). Shows one stored-grain insect to look for when checking samples."}],
- "v2-065": [{"photo": "740473487", "gbif_id": "6870760601", "obs_id": "403304602",
-   "shows": "Fennel (Foeniculum vulgare) in flower", "shows_ar": "نبات الشمرة مزهراً",
-   "match_confidence": "high", "needs_reviewer_check": false,
-   "reviewer_note": "Probably a wild plant, not a cultivated field; same species."}],
- "v2-066": [{"photo": "361053089", "gbif_id": "4606724027", "obs_id": "204279047",
-   "shows": "Coriander (Coriandrum sativum) in flower", "shows_ar": "نبات الكزبرة مزهراً",
-   "match_confidence": "high", "needs_reviewer_check": false, "reviewer_note": ""}],
- "v2-067": [{"photo": "65188836", "gbif_id": "2596154878", "obs_id": "41111192", "country_override": "PS",
-   "shows": "Fenugreek (Trigonella foenum-graecum) leaves and flower", "shows_ar": "أوراق الحلبة وزهرتها",
-   "match_confidence": "high", "needs_reviewer_check": false, "reviewer_note": "Not from Syria (West Bank)."},
-  {"photo": "751242938",
-   "shows": "Fenugreek (Trigonella foenum-graecum) seedling among stones", "shows_ar": "نبتة حلبة صغيرة",
-   "match_confidence": "low", "needs_reviewer_check": true,
-   "reviewer_note": "Species not yet confirmed on iNaturalist (needs ID); location accurate to about 3 km; small plant, hard to see."}],
- "v2-069": [{"photo": "586394330",
-   "shows": "Mediterranean saltbush (Atriplex halimus) shrub", "shows_ar": "شجيرة القطف (الأتريبلكس)",
-   "match_confidence": "high", "needs_reviewer_check": false,
-   "reviewer_note": "A wild shrub. The answer may mean planted saltbush species in general (A. halimus or A. nummularia)."},
-  {"photo": "615731502", "gbif_id": "6353265371", "obs_id": "338561422", "country_override": "JO", "region_override": "Balqa",
-   "shows": "Mediterranean saltbush (Atriplex halimus) leaves", "shows_ar": "أوراق القطف عن قرب",
-   "match_confidence": "high", "needs_reviewer_check": false,
-   "reviewer_note": "Not from Syria. GBIF places it in Jordan (Balqa); the point is next to the Jordan–West Bank border."}]
+ "v2-007": [
+  {
+   "photo": "355043149",
+   "gbif_id": "4535741763",
+   "obs_id": "201158450",
+   "shows": "Adult Sunn pest (Eurygaster integriceps) on the ground",
+   "shows_ar": "حشرة السونة البالغة",
+   "match_confidence": "medium",
+   "needs_reviewer_check": true,
+   "reviewer_note": "Research-grade on iNaturalist, but Eurygaster species look alike in photos. Shows the adult insect, not the grain damage the question describes."
+  }
+ ],
+ "v2-008": [
+  {
+   "same_as": "v2-007"
+  }
+ ],
+ "v2-009": [
+  {
+   "photo": "213271375",
+   "shows": "Aphid colony (identified on iNaturalist as Aphis gossypii) on a curled leaf",
+   "shows_ar": "مستعمرة منّ على ورقة ملتفة",
+   "match_confidence": "medium",
+   "needs_reviewer_check": true,
+   "reviewer_note": "Species not yet confirmed by the iNaturalist community (needs ID), and the host plant is not potato. Use it to recognise aphids in general."
+  }
+ ],
+ "v2-014": [
+  {
+   "photo": "197171822",
+   "gbif_id": "3784680463",
+   "obs_id": "116787988",
+   "shows": "Adult olive fruit fly (Bactrocera oleae)",
+   "shows_ar": "ذبابة ثمار الزيتون البالغة",
+   "match_confidence": "high",
+   "needs_reviewer_check": false,
+   "reviewer_note": "Shows the adult fly. The question describes damaged fruit; no located photo of infested olives was found."
+  }
+ ],
+ "v2-016": [
+  {
+   "same_as": "v2-014"
+  }
+ ],
+ "v2-018": [
+  {
+   "photo": "530461395",
+   "gbif_id": "5215905421",
+   "obs_id": "294699376",
+   "shows": "Adult leopard moth (Zeuzera pyrina), the olive stem borer",
+   "shows_ar": "فراشة حفار ساق الزيتون البالغة (بيضاء مرقطة بالأسود)",
+   "match_confidence": "high",
+   "needs_reviewer_check": true,
+   "reviewer_note": "Check that Zeuzera pyrina is the borer the Hama directorate means. Shows the adult moth, not the sawdust at the trunk base."
+  }
+ ],
+ "v2-019": [
+  {
+   "same_as": "v2-018"
+  }
+ ],
+ "v2-040": [
+  {
+   "photo": "324470317",
+   "shows": "Rice weevil (Sitophilus oryzae) under a magnifier",
+   "shows_ar": "سوسة الأرز (من حشرات الحبوب المخزنة) مكبّرة",
+   "match_confidence": "medium",
+   "needs_reviewer_check": true,
+   "reviewer_note": "Species not yet confirmed by the iNaturalist community (needs ID). Shows one stored-grain insect to look for when checking samples."
+  }
+ ],
+ "v2-065": [
+  {
+   "photo": "740473487",
+   "gbif_id": "6870760601",
+   "obs_id": "403304602",
+   "shows": "Fennel (Foeniculum vulgare) in flower",
+   "shows_ar": "نبات الشمرة مزهراً",
+   "match_confidence": "high",
+   "needs_reviewer_check": false,
+   "reviewer_note": "Probably a wild plant, not a cultivated field; same species."
+  }
+ ],
+ "v2-066": [
+  {
+   "photo": "361053089",
+   "gbif_id": "4606724027",
+   "obs_id": "204279047",
+   "shows": "Coriander (Coriandrum sativum) in flower",
+   "shows_ar": "نبات الكزبرة مزهراً",
+   "match_confidence": "high",
+   "needs_reviewer_check": false,
+   "reviewer_note": ""
+  }
+ ],
+ "v2-067": [
+  {
+   "photo": "65188836",
+   "gbif_id": "2596154878",
+   "obs_id": "41111192",
+   "country_override": "PS",
+   "shows": "Fenugreek (Trigonella foenum-graecum) leaves and flower",
+   "shows_ar": "أوراق الحلبة وزهرتها",
+   "match_confidence": "high",
+   "needs_reviewer_check": false,
+   "reviewer_note": "Not from Syria (West Bank)."
+  },
+  {
+   "photo": "751242938",
+   "shows": "Fenugreek (Trigonella foenum-graecum) seedling among stones",
+   "shows_ar": "نبتة حلبة صغيرة",
+   "match_confidence": "low",
+   "needs_reviewer_check": true,
+   "reviewer_note": "Species not yet confirmed on iNaturalist (needs ID); location accurate to about 3 km; small plant, hard to see."
+  }
+ ],
+ "v2-069": [
+  {
+   "photo": "586394330",
+   "shows": "Mediterranean saltbush (Atriplex halimus) shrub",
+   "shows_ar": "شجيرة القطف (الأتريبلكس)",
+   "match_confidence": "high",
+   "needs_reviewer_check": false,
+   "reviewer_note": "A wild shrub. The answer may mean planted saltbush species in general (A. halimus or A. nummularia)."
+  },
+  {
+   "photo": "615731502",
+   "gbif_id": "6353265371",
+   "obs_id": "338561422",
+   "country_override": "JO",
+   "region_override": "Balqa",
+   "shows": "Mediterranean saltbush (Atriplex halimus) leaves",
+   "shows_ar": "أوراق القطف عن قرب",
+   "match_confidence": "high",
+   "needs_reviewer_check": false,
+   "reviewer_note": "Not from Syria. GBIF places it in Jordan (Balqa); the point is next to the Jordan–West Bank border."
+  }
+ ],
+ "v2-036": [
+  {
+   "commons": true,
+   "image_id": "commons-Inkhil_(أنخل),_Syria_-_Wheat_fields_in_the_Hauran_near_Inkhil_-_PHBZ024_2016_160",
+   "kind": "field_photo",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Inkhil_%28%D8%A3%D9%86%D8%AE%D9%84%29%2C_Syria_-_Wheat_fields_in_the_Hauran_near_Inkhil_-_PHBZ024_2016_1601_-_Dumbarton_Oaks.jpg/960px-Inkhil_%28%D8%A3%D9%86%D8%AE%D9%84%29%2C_Syria_-_Wheat_fields_in_the_Hauran_near_Inkhil_-_PHBZ024_2016_1601_-_Dumbarton_Oaks.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Inkhil_%28%D8%A3%D9%86%D8%AE%D9%84%29%2C_Syria_-_Wheat_fields_in_the_Hauran_near_Inkhil_-_PHBZ024_2016_1601_-_Dumbarton_Oaks.jpg",
+   "image_page_url": "https://commons.wikimedia.org/wiki/File:Inkhil_(%D8%A3%D9%86%D8%AE%D9%84),_Syria_-_Wheat_fields_in_the_Hauran_near_Inkhil_-_PHBZ024_2016_1601_-_Dumbarton_Oaks.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "creator": "Frank Kidner",
+   "commercial_use_allowed": true,
+   "derivatives_allowed": true,
+   "attribution": "Frank Kidner, CC BY-SA 4.0, Dumbarton Oaks collection, via Wikimedia Commons",
+   "scientific_name": "Triticum",
+   "place_name": "Inkhil (أنخل)",
+   "region": "Daraa (Hauran)",
+   "country": "SY",
+   "lat": null,
+   "lon": null,
+   "location_status": "syria",
+   "location_badge": "from_syria",
+   "location_confidence": "medium",
+   "location_source": "Place named in the file title and category on Wikimedia Commons (no coordinates)",
+   "date_taken": "1995",
+   "shows": "Ripe, golden wheat fields in the Hauran near Inkhil",
+   "shows_ar": "حقول قمح ناضجة ذهبية اللون في حوران قرب إنخل",
+   "match_confidence": "high",
+   "needs_reviewer_check": false,
+   "reviewer_note": "Shows a field at harvest colour. Ripeness is judged by grain moisture, which a photo can't show."
+  },
+  {
+   "commons": true,
+   "image_id": "commons-Wheat_fields_in_Al-Bukeia_plain_west_of_Umm_Haratayn_al-Gharbiya,_Syria_-_April_",
+   "kind": "field_photo",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Wheat_fields_in_Al-Bukeia_plain_west_of_Umm_Haratayn_al-Gharbiya%2C_Syria_-_April_2023.jpg/960px-Wheat_fields_in_Al-Bukeia_plain_west_of_Umm_Haratayn_al-Gharbiya%2C_Syria_-_April_2023.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Wheat_fields_in_Al-Bukeia_plain_west_of_Umm_Haratayn_al-Gharbiya%2C_Syria_-_April_2023.jpg",
+   "image_page_url": "https://commons.wikimedia.org/wiki/File:Wheat_fields_in_Al-Bukeia_plain_west_of_Umm_Haratayn_al-Gharbiya,_Syria_-_April_2023.jpg",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "creator": "Hayan Alhasan",
+   "commercial_use_allowed": true,
+   "derivatives_allowed": true,
+   "attribution": "Hayan Alhasan, CC BY-SA 4.0, via Wikimedia Commons",
+   "scientific_name": "Triticum",
+   "place_name": "Al-Bukeia plain, west of Umm Haratayn al-Gharbiyah",
+   "region": "Homs",
+   "country": "SY",
+   "lat": null,
+   "lon": null,
+   "location_status": "syria",
+   "location_badge": "from_syria",
+   "location_confidence": "medium",
+   "location_source": "Place named in the file title on Wikimedia Commons (no coordinates)",
+   "date_taken": "2023-04-01",
+   "shows": "Green wheat fields in April, not yet ready for harvest",
+   "shows_ar": "حقول قمح خضراء في نيسان، لم تنضج بعد",
+   "match_confidence": "medium",
+   "needs_reviewer_check": false,
+   "reviewer_note": "For contrast with the ripe field: green wheat is not ready."
+  }
+ ]
 }
