@@ -1,0 +1,250 @@
+# Places in Syria. match_tokens are matched as whole words (Latin) or whole Arabic tokens with common prefixes (و ب ل ف ال).
+# ambiguous: true means the name also exists elsewhere; records mentioning the listed exclude words are not linked.
+- id: damascus
+  en: Damascus
+  ar: دمشق
+  type: city
+  aliases: [Dimashq, Sham, Damas, Damasco, Damaskus, Şam, Дамаск, الشام]
+  ambiguous: true
+  exclude: [virginia, maryland, oregon, arkansas, "damascus va", "damascus md"]
+- id: old_damascus
+  en: Old City of Damascus
+  ar: دمشق القديمة
+  type: heritage
+  aliases: [Old Damascus, Straight Street, Souq al-Hamidiyah, Hamidiyah, الحميدية, سوق الحميدية, الشارع المستقيم, باب توما, Bab Touma, Bab Tuma]
+- id: umayyad_mosque
+  en: Umayyad Mosque
+  ar: الجامع الأموي
+  type: heritage
+  aliases: [Umayyad, Omayyad, الأموي, Mosquée des Omeyyades, Mezquita de los Omeyas, Emevi Camii]
+- id: qasioun
+  en: Mount Qasioun
+  ar: جبل قاسيون
+  type: nature
+  aliases: [Qasioun, Qassioun, Kassioun, قاسيون]
+- id: aleppo
+  en: Aleppo
+  ar: حلب
+  type: city
+  aliases: [Halab, Alep, Alepo, Halep, Алеппо, Халеб]
+- id: aleppo_citadel
+  en: Citadel of Aleppo
+  ar: قلعة حلب
+  type: heritage
+  aliases: [Aleppo Citadel, Citadelle d'Alep]
+- id: homs
+  en: Homs
+  ar: حمص
+  type: city
+  aliases: [Hims, Humus, Хомс]
+- id: hama
+  en: Hama
+  ar: حماة
+  type: city
+  aliases: [Hamah, Хама, Norias, noria, النواعير, نواعير]
+- id: latakia
+  en: Latakia
+  ar: اللاذقية
+  type: city
+  aliases: [Lattakia, Lattaquié, Laodicea, Lazkiye, Латакия, لاذقية]
+- id: tartus
+  en: Tartus
+  ar: طرطوس
+  type: city
+  aliases: [Tartous, Tartouss, Tartús, Тартус]
+- id: arwad
+  en: Arwad Island
+  ar: جزيرة أرواد
+  type: island
+  aliases: [Arwad, Rouad, Ruad, أرواد]
+- id: palmyra
+  en: Palmyra
+  ar: تدمر
+  type: heritage
+  aliases: [Tadmur, Tadmor, Palmyre, Palmira, Пальмира]
+  ambiguous: true
+  exclude: [new jersey, "palmyra nj", pennsylvania, "palmyra pa", "palmyra ny", new york, wisconsin, missouri, virginia, indiana, illinois, nebraska, tennessee, maine, atoll, "palmyra atoll"]
+- id: krak_des_chevaliers
+  en: Krak des Chevaliers
+  ar: قلعة الحصن
+  type: heritage
+  aliases: [Krak, Crac des Chevaliers, Qalaat al-Hosn, Qal'at al-Hisn, Hosn, الحصن, Crac]
+- id: saladin_castle
+  en: Citadel of Saladin
+  ar: قلعة صلاح الدين
+  type: heritage
+  aliases: [Saladin Castle, Qalat Salah ed-Din, Saone, Sahyun, صهيون]
+- id: bosra
+  en: Bosra
+  ar: بصرى
+  type: heritage
+  aliases: [Bostra, Busra, Bosra al-Sham, بصرى الشام]
+- id: maaloula
+  en: Maaloula
+  ar: معلولا
+  type: town
+  aliases: [Ma'loula, Maalula, Malula, Маалюля]
+- id: saydnaya
+  en: Saydnaya
+  ar: صيدنايا
+  type: town
+  aliases: [Sednaya, Seidnaya, Saidnaya]
+- id: apamea
+  en: Apamea
+  ar: أفاميا
+  type: heritage
+  aliases: [Afamia, Apamée, Apamea, Qalaat al-Madiq, أفاميا, افاميا]
+- id: dead_cities
+  en: Dead Cities
+  ar: المدن المنسية
+  type: heritage
+  aliases: [Ancient Villages of Northern Syria, Villes mortes, Serjilla, Al-Bara, المدن الميتة]
+- id: st_simeon
+  en: Church of Saint Simeon
+  ar: قلعة سمعان
+  type: heritage
+  aliases: [Saint Simeon, St Simeon, Qalaat Seman, Simeon Stylites, Saint-Siméon, سمعان]
+- id: ugarit
+  en: Ugarit
+  ar: أوغاريت
+  type: heritage
+  aliases: [Ras Shamra, رأس شمرا, اوغاريت]
+- id: mari
+  en: Mari
+  ar: ماري
+  type: heritage
+  aliases: [Tell Hariri, Tell Hariri]
+  ambiguous: true
+  exclude_unless: [tell hariri, "mari (", ancient mari, euphrates]
+- id: dura_europos
+  en: Dura-Europos
+  ar: دورا أوروبوس
+  type: heritage
+  aliases: [Dura Europos, Doura Europos, الصالحية]
+- id: raqqa
+  en: Raqqa
+  ar: الرقة
+  type: city
+  aliases: [Rakka, Raqqah, رقة]
+- id: deir_ez_zor
+  en: Deir ez-Zor
+  ar: دير الزور
+  type: city
+  aliases: [Deir ezzor, Deir Ezzor, Deir al-Zor, Deir el-Zor, Dayr az-Zawr]
+- id: idlib
+  en: Idlib
+  ar: إدلب
+  type: city
+  aliases: [Idleb, ادلب]
+- id: daraa
+  en: Daraa
+  ar: درعا
+  type: city
+  aliases: [Deraa, Dar'a, Deraa]
+- id: suwayda
+  en: As-Suwayda
+  ar: السويداء
+  type: city
+  aliases: [Suwayda, Sweida, Sweida, Soueida, سويداء]
+- id: qamishli
+  en: Qamishli
+  ar: القامشلي
+  type: city
+  aliases: [Qamishlo, Kamishli, Kamechliye, قامشلي]
+- id: hasakah
+  en: Al-Hasakah
+  ar: الحسكة
+  type: city
+  aliases: [Hasakah, Hassakeh, Hasake, حسكة]
+- id: kassab
+  en: Kassab
+  ar: كسب
+  type: town
+  aliases: [Kessab, Keseb]
+- id: mashta_al_helou
+  en: Mashta al-Helou
+  ar: مشتى الحلو
+  type: town
+  aliases: [Mashta al Helou, Mashta Helu]
+- id: bloudan
+  en: Bloudan
+  ar: بلودان
+  type: town
+  aliases: [Bludan]
+- id: zabadani
+  en: Zabadani
+  ar: الزبداني
+  type: town
+  aliases: [Al-Zabadani, زبداني]
+- id: slenfeh
+  en: Slenfeh
+  ar: صلنفة
+  type: town
+  aliases: [Slanfeh, Slunfeh]
+- id: wadi_al_nasara
+  en: Valley of the Christians
+  ar: وادي النصارى
+  type: area
+  aliases: [Wadi al-Nasara, Wadi Nasara]
+- id: shahba
+  en: Shahba
+  ar: شهبا
+  type: heritage
+  aliases: [Philippopolis]
+- id: masyaf
+  en: Masyaf Castle
+  ar: قلعة مصياف
+  type: heritage
+  aliases: [Masyaf, Misyaf, مصياف]
+- id: euphrates_lake
+  en: Lake Assad / Euphrates
+  ar: بحيرة الأسد
+  type: nature
+  aliases: [Lake Assad, Euphrates, الفرات, Qalaat Jaabar, قلعة جعبر]
+- id: jableh
+  en: Jableh
+  ar: جبلة
+  type: city
+  aliases: [Jablah, Jebleh]
+- id: baniyas
+  en: Baniyas
+  ar: بانياس
+  type: city
+  aliases: [Banias]
+  ambiguous: true
+  exclude: [golan, israel, hermon]
+- id: golan
+  en: Golan Heights
+  ar: الجولان
+  type: area
+  aliases: [Golan, Quneitra, القنيطرة, جولان]
+- id: masnaa_jdeidet
+  en: Masnaa / Jdeidet Yabous border
+  ar: معبر المصنع / جديدة يابوس
+  type: border
+  aliases: [Masnaa, Masna'a, Jdeidet Yabous, Jdeideh, المصنع, جديدة يابوس]
+- id: nasib_jaber
+  en: Nasib / Jaber border
+  ar: معبر نصيب / جابر
+  type: border
+  aliases: [Nasib, Naseeb, Jaber, نصيب, جابر]
+- id: bab_al_hawa
+  en: Bab al-Hawa / Cilvegözü border
+  ar: معبر باب الهوى
+  type: border
+  aliases: [Bab al-Hawa, Bab al Hawa, Cilvegözü, Cilvegozu, باب الهوى]
+- id: bab_al_salama
+  en: Bab al-Salama / Öncüpınar border
+  ar: معبر باب السلامة
+  type: border
+  aliases: [Bab al-Salama, Bab al Salam, Öncüpınar, Oncupinar, باب السلامة]
+- id: damascus_airport
+  en: Damascus International Airport
+  ar: مطار دمشق الدولي
+  type: airport
+  aliases: [Damascus airport, DAM airport, مطار دمشق]
+- id: aleppo_airport
+  en: Aleppo International Airport
+  ar: مطار حلب الدولي
+  type: airport
+  aliases: [Aleppo airport, مطار حلب]
