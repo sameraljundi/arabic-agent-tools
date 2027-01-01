@@ -614,5 +614,117 @@
   "date": "2021",
   "type": "intl_org",
   "country": "SY"
+ },
+ "enab_maize_2026": {
+  "url": "https://www.enabbaladi.net/832172/?amp=1",
+  "title": "إنتاج سوريا من الذرة الصفراء يغطي نصف احتياجاتها",
+  "publisher": "Enab Baladi, quoting the Ministry of Agriculture via SANA",
+  "date": "2026-11-05",
+  "type": "syria_news",
+  "country": "SY"
+ },
+ "furat_maize_2025": {
+  "url": "https://journal.alfuratuniv.edu.sy/downloads/files/1758528973_72-18.pdf",
+  "title": "تأثير مواعيد الزراعة في صفات النمو والإنتاجية لبعض التراكيب الوراثية المدخلة من الذرة الصفراء تحت ظروف محافظة دير الزور",
+  "publisher": "Al-Furat University Journal 72",
+  "date": "2025",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "latakia_faba_2011": {
+  "url": "https://journal.latakia-univ.edu.sy/index.php/bioscnc/ar/article/view/6146",
+  "title": "تأثير موعد الزراعة والكثافة النباتية في ديناميكية نمو الساق والمساحة الورقية وإنتاجية البذور لصنف الفول رينا مورا",
+  "publisher": "Latakia (Tishreen) University Journal, Biological Sciences 33(1) (abstract)",
+  "date": "2011",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "du_anise_2019": {
+  "url": "https://journal.damascusuniversity.edu.sy/index.php/agrj/article/view/329/273",
+  "title": "تأثير موعد الزراعة في إنتاجية ثلاثة طرز بيئية لنبات اليانسون",
+  "publisher": "Damascus University Journal of Agricultural Sciences 35(1)",
+  "date": "2019",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "sana_peanut_2026": {
+  "url": "https://sana.sy/reports/2636109/",
+  "title": "الفول السوداني يسجل 18 ألف طن بسوريا.. 4 فوائد وتحديات تعيق تحوله لمحصول استراتيجي",
+  "publisher": "SANA, quoting the Ministry of Agriculture, agronomists and farmers",
+  "date": "2026-11-15",
+  "type": "syria_official",
+  "country": "SY"
+ },
+ "acsad_sugarbeet_homs_2012": {
+  "url": "https://acsad.org/wp-content/uploads/2024/06/J135.pdf",
+  "title": "Genotype by Environment Interaction and Stability Analysis of Some Quantity and Quality Traits for Four Sugar Beet Genotypes (Homs)",
+  "publisher": "Arab Journal for Arid Environments 5(1), ACSAD; GCSAR Homs",
+  "date": "2012",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "enab_onion_rasalain_2024": {
+  "url": "https://www.enabbaladi.net/696207/لتعويض-خسائر-القمح-والقطن-زراعة-البصل/",
+  "title": "لتعويض خسائر القمح والقطن.. زراعة البصل تتوسع في رأس العين",
+  "publisher": "Enab Baladi",
+  "date": "2024-04-21",
+  "type": "syria_news",
+  "country": "SY"
+ },
+ "sana_onion_seedlings_2025": {
+  "url": "https://sana.sy/economy/2337971/",
+  "title": "إكثار البذار تطلق المشروع الوطني لإنتاج شتول البصل",
+  "publisher": "SANA, quoting the General Establishment for Seed Multiplication",
+  "date": "2025-11-27",
+  "type": "syria_official",
+  "country": "SY"
+ },
+ "acsad_cedar_regen_2023": {
+  "url": "https://acsad.org/wp-content/uploads/2024/05/J387.pdf",
+  "title": "Evaluation of the Current Status of Cedrus libani Regeneration in its Natural Distribution Area in Syria",
+  "publisher": "Arab Journal for Arid Environments 16(1), ACSAD",
+  "date": "2023",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "tishreen_cedar_dieback_2023": {
+  "url": "https://agris.fao.org/search/zh/records/66e96518cd53c72de2cad7d7",
+  "title": "Studying the causes of Lebanese cedar dieback in the cedar-fir protected area in Slunfeh",
+  "publisher": "Tishreen University thesis (AGRIS record)",
+  "date": "2023",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "tishreen_sumac_2022": {
+  "url": "https://journal.latakia-univ.edu.sy/index.php/bioscnc/ar/article/download/11709/11673/62023",
+  "title": "First report of Alternaria alternata causing leaf spot on Rhus coriaria (sumac) in Syria",
+  "publisher": "Tishreen University Journal, Biological Sciences 44",
+  "date": "2022",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "enab_cumin_hasaka_2026": {
+  "url": "https://english.enabbaladi.net/archives/2026/04/cumin-season-revives-in-al-hasakah-after-abundant-rainfall/?noamp=mobile",
+  "title": "Cumin Season Revives in al-Hasakah Following Abundant Rainfall",
+  "publisher": "Enab Baladi English, quoting farmers and an agricultural engineer",
+  "date": "2026-04-02",
+  "type": "local_farmer_knowledge",
+  "country": "SY"
+ },
+ "sana_watermelon_daraa_2026": {
+  "url": "https://sana.sy/economy/syrian-economy/2502580/",
+  "title": "زراعة درعا تتوقع موسماً جيداً للبطيخ الأحمر والأصفر مع توسع في المساحات المزروعة",
+  "publisher": "SANA, quoting the Daraa Agriculture Directorate",
+  "date": "2026-06-15",
+  "type": "syria_official",
+  "country": "SY"
+ },
+ "furat_soybean_2024": {
+  "url": "https://journal.alfuratuniv.edu.sy/downloads/files/1746689165_69-9.pdf",
+  "title": "تأثير مواعيد الزراعة والكثافة النباتية في بعض الصفات الإنتاجية والنوعية لبذور فول الصويا تحت ظروف محافظة الحسكة",
+  "publisher": "Al-Furat University Journal 69",
+  "date": "2024",
+  "type": "syria_research",
+  "country": "SY"
  }
 }

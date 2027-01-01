@@ -1,21 +1,78 @@
 {
- "id": "cc-apricot", "crop_ar": "المشمش", "crop_en": "Apricot", "scientific_name": "Prunus armeniaca",
- "category": "fruit_tree", "card_type": "fruit_tree", "zones": [1], "as_of": "2027-01-01",
+ "id": "cc-apricot",
+ "crop_ar": "المشمش",
+ "crop_en": "Apricot",
+ "scientific_name": "Prunus armeniaca",
+ "category": "fruit_tree",
+ "card_type": "fruit_tree",
+ "zones": [
+  1
+ ],
+ "as_of": "2027-01-01",
  "summary_syrian": "المشمش أشهر شي بالغوطة، الكلابي البذري بينعمل منه قمر الدين، والحموي نواته حلوة.",
  "sections": {
   "where": [
-   {"t": "ينتشر المشمش في سوريا بأصناف مختلفة، وكان إنتاجه نحو 96 ألف طن عام 2009 حسب FAO. من مناطقه المعروفة غوطة دمشق (الكلابي) وحماة (الحموي).", "src": ["du_apricot_seeds_2021"], "conf": "medium"}
+   {
+    "t": "ينتشر المشمش في سوريا بأصناف مختلفة، وكان إنتاجه نحو 96 ألف طن عام 2009 حسب FAO. من مناطقه المعروفة غوطة دمشق (الكلابي) وحماة (الحموي).",
+    "src": [
+     "du_apricot_seeds_2021"
+    ],
+    "conf": "medium"
+   }
   ],
   "varieties": [
-   {"t": "من الأصناف: الكلابي (نواة مرة)، والعجمي، والبلدي، والحموي، وشكر بكر (نواة حلوة)، والتدمري (نواة مرة).", "src": ["du_apricot_seeds_2021"], "conf": "high"},
-   {"t": "حُصرت 50 سلالة من المشمش البذري الكلابي في بساتين الغوطة، وانتُخبت 11 سلالة بمواعيد نضج مختلفة لتسهيل القطاف والتسويق والتصنيع، وقُيمت لإنتاج قمر الدين.", "src": ["du_apricot_ghouta_2002"], "conf": "medium"}
+   {
+    "t": "من الأصناف: الكلابي (نواة مرة)، والعجمي، والبلدي، والحموي، وشكر بكر (نواة حلوة)، والتدمري (نواة مرة).",
+    "src": [
+     "du_apricot_seeds_2021"
+    ],
+    "conf": "high"
+   },
+   {
+    "t": "حُصرت 50 سلالة من المشمش البذري الكلابي في بساتين الغوطة، وانتُخبت 11 سلالة بمواعيد نضج مختلفة لتسهيل القطاف والتسويق والتصنيع، وقُيمت لإنتاج قمر الدين.",
+    "src": [
+     "du_apricot_ghouta_2002"
+    ],
+    "conf": "medium"
+   }
   ],
   "harvest": [
-   {"t": "حسب الإحصاءات الزراعية (2010) يذهب نحو 85% من الثمار للمربيات، ونحو 5% للتجفيف، ونحو 10% لقمر الدين.", "src": ["du_apricot_seeds_2021"], "conf": "low", "review": true}
+   {
+    "t": "حسب الإحصاءات الزراعية (2010) يذهب نحو 85% من الثمار للمربيات، ونحو 5% للتجفيف، ونحو 10% لقمر الدين.",
+    "src": [
+     "du_apricot_seeds_2021"
+    ],
+    "conf": "low",
+    "review": true
+   }
   ]
  },
  "related_qa_ids": [],
- "images": [],
- "flags": ["thin_card"],
- "gaps": ["لا توجد معلومات مقروءة عن الأصول والتطعيم والمسافات وساعات البرودة والآفات والقطاف.", "دليل وزارة الزراعة غير متاح من بيئة العمل."]
+ "images": [
+  {
+   "kind": "field_photo",
+   "image_url": "https://bs.plantnet.org/image/o/5420004f7adea36ae7863427e733791bf766d2bb",
+   "image_page_url": "https://identify.plantnet.org/k-caucasus/observations/1018744148",
+   "license": "CC BY-SA",
+   "creator": "Pl@ntNet user (name in record)",
+   "lat": 33.667645,
+   "lon": 36.350407,
+   "place_name": "التل، ريف دمشق",
+   "country": "SY",
+   "location_source": "gbif_plantnet_record",
+   "date_taken": "2023-06-30",
+   "location_confidence": "medium",
+   "location_badge": "from_syria",
+   "gbif_id": "5109612069",
+   "visual_check": "not_done",
+   "note": "صورة ثمار حسب السجل"
+  }
+ ],
+ "flags": [
+  "thin_card"
+ ],
+ "gaps": [
+  "لا توجد معلومات مقروءة عن الأصول والتطعيم والمسافات وساعات البرودة والآفات والقطاف.",
+  "دليل وزارة الزراعة غير متاح من بيئة العمل."
+ ]
 }

@@ -1,0 +1,26 @@
+{
+ "id": "cc-sumac", "crop_ar": "السماق", "crop_en": "Sumac", "scientific_name": "Rhus coriaria",
+ "category": "forest_tree", "card_type": "forest_tree", "zones": [1, 2], "as_of": "2027-01-01",
+ "summary_syrian": "السماق شجيرة بلدية بتطلع لحالها على أطراف الأراضي والطرقات، بتمسك التربة من الانجراف، وبتفيد بهار ودباغة.",
+ "sections": {
+  "where": [
+   {"t": "ينمو السماق برياً على أطراف الأراضي والطرقات والغابات. سُجلت شجيراته في مسوح عام 2022 في جبلة ومصياف ومشقيتا وبانياس والقدموس والشيخ بدر ووادي العيون.", "src": ["tishreen_sumac_2022"], "conf": "high"},
+   {"t": "اختارته مديرية الحراج مع الخروب والغار من الأنواع متعددة الفوائد لتحريج المواقع المحروقة في اللاذقية.", "src": ["enab_latakia_fires_2025"], "conf": "high"}
+  ],
+  "drought_tolerance": [
+   {"t": "يساهم في منع انجراف التربة.", "src": ["tishreen_sumac_2022"], "conf": "high"}
+  ],
+  "pests_diseases": [
+   {"t": "سُجل لأول مرة في سوريا تبقع أوراق السماق الذي يسببه فطر Alternaria alternata.", "src": ["tishreen_sumac_2022"], "conf": "medium"}
+  ],
+  "harvest": [
+   {"t": "ثماره بهار وحمض للطعام، ويُستعمل في الطب الشعبي، ويعطي مادة دباغة جيدة.", "src": ["tishreen_sumac_2022"], "conf": "high"}
+  ]
+ },
+ "related_qa_ids": [],
+ "images": [
+  {"kind": "field_photo", "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/81056638/original.jpg", "image_page_url": "https://www.inaturalist.org/observations/51029992", "license": "CC BY-NC 4.0", "creator": "Safwan Dawod (iNaturalist)", "lat": 35.808676, "lon": 35.919558, "place_name": "اللاذقية", "country": "SY", "location_source": "gbif_inaturalist_record", "date_taken": "2020-06-26", "location_confidence": "high", "location_badge": "from_syria", "gbif_id": "2814206773", "visual_check": "not_done"}
+ ],
+ "flags": ["thin_card"],
+ "gaps": ["لا معلومات مقروءة عن الإكثار والغرس والقطاف."]
+}

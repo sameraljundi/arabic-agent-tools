@@ -1,21 +1,77 @@
 {
- "id": "cc-saltbush", "crop_ar": "الرغل (القطف)", "crop_en": "Mediterranean saltbush", "scientific_name": "Atriplex halimus (and other Atriplex spp.)",
- "category": "fodder_shrub", "card_type": "forest_tree", "zones": [4, 5], "as_of": "2027-01-01",
+ "id": "cc-saltbush",
+ "crop_ar": "الرغل (القطف)",
+ "crop_en": "Mediterranean saltbush",
+ "scientific_name": "Atriplex halimus (and other Atriplex spp.)",
+ "category": "fodder_shrub",
+ "card_type": "forest_tree",
+ "zones": [
+  4,
+  5
+ ],
+ "as_of": "2027-01-01",
  "summary_syrian": "الرغل شجيرة علف للبادية، الدولة زرعتها من السبعينات بالمناطق اللي مطرها قليل، بس كتير من المزارع الخاصة ما استمرت.",
  "sections": {
   "where": [
-   {"t": "بدأ مشروع حكومي تجريبي منذ عام 1972 في منطقة أمطار 120–180 ملم لدراسة نمو الشجيرات العلفية وبقائها، مع مزارع تجريبية لدى المربين.", "src": ["icarda_fodder_shrubs_1995"], "conf": "high"},
-   {"t": "جرّبت إيكاردا زراعة الرغل بنظام الممرات (شرائط من الشجيرات بينها محاصيل) في خناصر، مع رعي الأغنام لإعادة تأهيل المراعي.", "src": ["icarda_atriplex_khanasra_photo"], "conf": "medium"}
+   {
+    "t": "بدأ مشروع حكومي تجريبي منذ عام 1972 في منطقة أمطار 120–180 ملم لدراسة نمو الشجيرات العلفية وبقائها، مع مزارع تجريبية لدى المربين.",
+    "src": [
+     "icarda_fodder_shrubs_1995"
+    ],
+    "conf": "high"
+   },
+   {
+    "t": "جرّبت إيكاردا زراعة الرغل بنظام الممرات (شرائط من الشجيرات بينها محاصيل) في خناصر، مع رعي الأغنام لإعادة تأهيل المراعي.",
+    "src": [
+     "icarda_atriplex_khanasra_photo"
+    ],
+    "conf": "medium"
+   },
+   {
+    "t": "قانون 1993 حدد زراعة الحبوب بـ 45 هكتاراً للعائلة في البادية، مع زراعة 30% منها بالشجيرات العلفية. لكن قليلاً من المزارع الخاصة بقي في شمال سوريا، وأسباب الفشل كانت موضوع مسح ميداني. ينصح بسؤال مربي المنطقة ومراكز البحوث عما نجح محلياً قبل الزراعة.",
+    "src": [
+     "icarda_fodder_shrubs_1995"
+    ],
+    "conf": "medium",
+    "review": true
+   }
   ],
   "propagation": [
-   {"t": "كانت الحكومة توزع الغراس وتشرف أحياناً على الزراعة.", "src": ["icarda_fodder_shrubs_1995"], "conf": "high"}
-  ],
-  "local_knowledge": [
-   {"t": "قانون 1993 حدد زراعة الحبوب بـ 45 هكتاراً للعائلة في البادية، مع زراعة 30% منها بالشجيرات العلفية. لكن قليلاً من المزارع الخاصة بقي في شمال سوريا، وأسباب الفشل كانت موضوع مسح ميداني. ينصح بسؤال مربي المنطقة ومراكز البحوث عما نجح محلياً قبل الزراعة.", "src": ["icarda_fodder_shrubs_1995"], "conf": "medium", "review": true}
+   {
+    "t": "كانت الحكومة توزع الغراس وتشرف أحياناً على الزراعة.",
+    "src": [
+     "icarda_fodder_shrubs_1995"
+    ],
+    "conf": "high"
+   }
   ]
  },
- "related_qa_ids": ["v2-069"],
- "images": [],
- "flags": ["thin_card"],
- "gaps": ["لا توجد مواعيد غرس ومسافات وطريقة رعي مقروءة من المصدر الكامل.", "لم نبحث بعد عن صورة للرغل في سوريا."]
+ "related_qa_ids": [
+  "v2-069"
+ ],
+ "images": [
+  {
+   "kind": "herbarium_specimen",
+   "image_url": "https://image.bgbm.org/images/internal/HerbarThumbs/B101277198_1700",
+   "image_page_url": "https://herbarium.bgbm.org/object/B101277198",
+   "license": "CC BY-SA 3.0",
+   "creator": "Botanic Garden and Botanical Museum Berlin (collector A. Khatib)",
+   "lat": 36.065,
+   "lon": 37.4525,
+   "place_name": "الشاطئ الغربي لسبخة الجبول، جنوب شرق حلب",
+   "country": "SY",
+   "location_source": "gbif_specimen_record",
+   "date_taken": "2007-05-12",
+   "location_confidence": "high",
+   "location_badge": "from_syria",
+   "gbif_id": "5029326170",
+   "visual_check": "not_done"
+  }
+ ],
+ "flags": [
+  "thin_card"
+ ],
+ "gaps": [
+  "لا توجد مواعيد غرس ومسافات وطريقة رعي مقروءة من المصدر الكامل."
+ ]
 }
