@@ -1,0 +1,4 @@
+# Dataset files the live site re-imports at start-up: a path relative to review_site/, then "|" and the
+# same file on GitHub (used if the host only has the review_site folder). Unchanged records are left alone.
+../qa/v3/syrian_farming_qa_v3.jsonl | https://raw.githubusercontent.com/sameraljundi/arabic-agent-tools/main/farming/qa/v3/syrian_farming_qa_v3.jsonl
+../crop_cards/syrian_crop_cards_v1.jsonl | https://raw.githubusercontent.com/sameraljundi/arabic-agent-tools/main/farming/crop_cards/syrian_crop_cards_v1.jsonl

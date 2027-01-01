@@ -36,6 +36,8 @@ def create_app(database_url: str | None = None) -> FastAPI:
         raise RuntimeError("DATABASE_URL must be set when APP_ENV=production")
     init_engine(database_url)
     _bootstrap_admin()
+    if production or os.environ.get("AUTO_IMPORT") == "1":
+        _auto_import()
 
     app = FastAPI(title="مراجعة أسئلة وأجوبة الزراعة", docs_url="/api/docs", redoc_url=None)
     secret = os.environ.get("SECRET_KEY")
@@ -596,6 +598,52 @@ def export_rows(db: Session, status: str = "") -> list[dict]:
                 } for r in s_.latest]
         out.append(row)
     return out
+
+
+AUTO_IMPORT_LIST = BASE_DIR.parent / "data" / "auto_import.txt"
+
+
+def _read_source(list_file: Path, spec: str) -> tuple[str, list[str]] | None:
+    """A line is a path relative to review_site/, optionally followed by "|" and a fallback
+    https URL on raw.githubusercontent.com (used when the host only has the review_site folder)."""
+    parts = [p.strip() for p in spec.split("|")]
+    path = (list_file.parent.parent / parts[0]).resolve()
+    if path.exists():
+        return path.name, path.read_text(encoding="utf-8-sig").splitlines()
+    for url in parts[1:]:
+        if not url.startswith("https://raw.githubusercontent.com/"):
+            continue
+        try:
+            import urllib.request
+
+            with urllib.request.urlopen(url, timeout=20) as resp:  # noqa: S310 (fixed https host)
+                return url.rsplit("/", 1)[-1], resp.read().decode("utf-8-sig").splitlines()
+        except Exception as exc:  # network trouble must not stop the site starting
+            print(f"auto-import: could not fetch {url}: {exc}", flush=True)
+    return None
+
+
+def _auto_import(list_file: Path = AUTO_IMPORT_LIST):
+    """Keep the live database in step with the dataset files in the repo. Each line of
+    data/auto_import.txt names a Q&A or crop-card JSONL file. Imports are idempotent: unchanged
+    records are left alone, and answer reviews keep counting unless a question or answer changed."""
+    from .cards import import_cards
+
+    if not list_file.exists():
+        return
+    for raw in list_file.read_text(encoding="utf-8").splitlines():
+        spec = raw.split("#", 1)[0].strip()
+        if not spec:
+            continue
+        got = _read_source(list_file, spec)
+        if got is None:
+            print(f"auto-import: {spec} not found, skipped", flush=True)
+            continue
+        name, lines = got
+        is_cards = "crop_cards" in spec or '"sections"' in (lines[0] if lines else "")
+        with SessionLocal() as db:
+            result = import_cards(db, lines, name) if is_cards else import_lines(db, lines, name)
+        print(f"auto-import {name}: {result.summary()}", flush=True)
 
 
 def _bootstrap_admin():

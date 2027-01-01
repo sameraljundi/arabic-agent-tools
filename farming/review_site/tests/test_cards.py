@@ -94,3 +94,21 @@ def test_admin_upload_and_api(client):
     assert client.get("/api/cards", headers=h).json()["items"][0]["id"] == "cc-test"
     data = client.get("/api/cards/cc-test", headers=h).json()
     assert {f["review_status"] for f in data["facts"]} == {"unreviewed"} and data["images"][0]["id"] == "123"
+
+
+def test_auto_import_list(app, tmp_path):
+    from app.main import _auto_import
+    from app.models import CropCard, Entry
+
+    root = tmp_path / "site"
+    (root / "data").mkdir(parents=True)
+    (tmp_path / "cards").mkdir()
+    (tmp_path / "cards" / "crop_cards_x.jsonl").write_text(json.dumps(CARD, ensure_ascii=False) + "\n", encoding="utf-8")
+    qa = {"id": "auto-1", "question_syrian_dialect": "س", "answer_msa": "ج"}
+    (tmp_path / "qa.jsonl").write_text(json.dumps(qa, ensure_ascii=False) + "\n", encoding="utf-8")
+    lst = root / "data" / "auto_import.txt"
+    lst.write_text("# comment\n../qa.jsonl\n../cards/crop_cards_x.jsonl\n../missing.jsonl\n", encoding="utf-8")
+    _auto_import(lst)
+    _auto_import(lst)  # idempotent
+    with SessionLocal() as db:
+        assert db.get(Entry, "auto-1") is not None and db.get(CropCard, "cc-test") is not None
