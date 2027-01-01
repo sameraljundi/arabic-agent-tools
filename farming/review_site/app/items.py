@@ -27,7 +27,8 @@ ITEM_STATUS_LABELS_AR = {
 LOCATION_LABELS_AR = {
     "syria": "من سوريا",
     "syria_golan": "من الجولان السوري",
-    "neighbouring": "ليست من سوريا",
+    "neighbouring": "ليست من سوريا (بلد مجاور)",
+    "elsewhere": "ليست من سوريا (خارج المنطقة)",
     "unknown": "الموقع غير معروف",
 }
 SOURCE_TYPE_LABELS_AR = {

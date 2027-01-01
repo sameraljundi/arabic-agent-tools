@@ -55,7 +55,7 @@ code{background:#eef0e8;padding:0 .3rem;border-radius:4px}
 .item-form input[type=text]{margin:.3rem 0}
 .item-form .verdicts label{flex:1 1 6rem;padding:.3rem .5rem}
 .tag.loc-syria,.tag.loc-syria_golan{background:#e8f5e9;border-color:#b5dcb8;color:var(--green);font-weight:bold}
-.tag.loc-neighbouring{background:#fff4e0;border-color:#f0cf95;color:var(--amber);font-weight:bold}
+.tag.loc-neighbouring,.tag.loc-elsewhere{background:#fff4e0;border-color:#f0cf95;color:var(--amber);font-weight:bold}
 .tag.loc-unknown{background:#fdecea;border-color:#f3b6b0;color:var(--red)}
 .st-item-approved{color:var(--green);font-weight:bold}
 .st-item-rejected{color:var(--red);font-weight:bold}

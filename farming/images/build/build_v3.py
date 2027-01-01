@@ -88,13 +88,6 @@ def commons_record(s):
 # ------------------------------------------------------------------ Q&A v3
 sel = json.load(open("/tmp/work/build/selection.json"))
 NEEDED_NONE = {
-    "v2-001": "No openly licensed, located photo of wheat stripe rust from Syria or a neighbouring country was found (iNaturalist, GBIF, Pl@ntNet). Open sets exist from Ethiopia and elsewhere.",
-    "v2-002": "Same gap as v2-001: no located photos of stripe or leaf rust on wheat in the region.",
-    "v2-003": "No located open photo of wheat stem rust in the region; CIMMYT's Flickr photos (CC BY-NC-SA) are from Kenya and Mexico.",
-    "v2-006": "No located open photo of common bunt (Tilletia) in the region.",
-    "v2-010": "Potato virus symptoms: no located open photo in the region.",
-    "v2-011": "Potato late blight: no located open photo in the region. PlantVillage has lab photos (CC BY-SA 3.0) with no location.",
-    "v2-012": "Same gap as v2-011.",
     "v2-013": "Potato early blight: no located open photo in the region; PlantVillage lab photos only.",
     "v2-021": "Dubas bug on date palm: no open photo in Syria or neighbours (the entry borrows an Iraqi guide).",
     "v2-022": "Lesser date moth: no open photo in the region.",
@@ -108,7 +101,6 @@ NEEDED_NONE = {
     "v2-033": "Stone check dams: same as v2-026.",
     "v2-034": "Underground cisterns: same as v2-026.",
     "v2-041": "Underground grain pits: no open photo found.",
-    "v2-048": "Potato tuber rot in store: no located open photo found.",
     "v2-049": "Seasonal wadi storage: same as v2-026.",
     "v2-055": "Peste des petits ruminants: no open, located photo of sick animals; a photo of healthy goats would not help diagnosis.",
     "v2-059": "Saffron: only one located photo in the region (south-east Turkey, Pl@ntNet, CC BY-SA) and its host could not be opened here to check it.",
@@ -214,6 +206,7 @@ stats = {
     "qa_with_images": sum(1 for d in out_rows if d["images"]),
     "qa_needed_none": sum(1 for d in out_rows if d["image_status"] == "needed_none_found"),
     "qa_not_needed": sum(1 for d in out_rows if d["image_status"] == "not_needed"),
+    "qa_location_any": Counter(i["location_status"] for d in out_rows for i in d["images"]),
     "qa_primary_location": Counter(d["images"][0]["location_status"] for d in out_rows if d["images"]),
     "qa_images_total": sum(len(d["images"]) for d in out_rows),
     "qa_images_unique": len({i["image_id"] for d in out_rows for i in d["images"]}),

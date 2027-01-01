@@ -8,7 +8,11 @@ Draft: not yet reviewed by an agronomist or vet.
 
 **ج:** هذه الأعراض تشبه مرض الصدأ الأصفر (المخطط)، وهو أخطر أنواع صدأ القمح. يظهر مبكراً في الموسم، نحو شهر آذار، على شكل بثرات صغيرة صفراء برتقالية مرتبة في خطوط بين عروق الورقة، وتسودّ مع تقدم عمر النبات. ينتشر بالرياح ويفضّله الجو البارد (نحو 10–15 درجة) والرطوبة العالية والندى. افحص الحقل بانتظام من آذار، وأبلغ الوحدة الإرشادية القريبة للتأكد من التشخيص قبل أي رش.
 
-*No picture yet:* No openly licensed, located photo of wheat stripe rust from Syria or a neighbouring country was found (iNaturalist, GBIF, Pl@ntNet). Open sets exist from Ethiopia and elsewhere.
+![الصدأ الأصفر (المخطط) على ورقة قمح: بثرات صفراء برتقالية في خطوط بين العروق](https://upload.wikimedia.org/wikipedia/commons/d/dd/Stripe_rust_on_wheat.jpg)
+
+*الصدأ الأصفر (المخطط) على ورقة قمح: بثرات صفراء برتقالية في خطوط بين العروق* — Photo by Yue Jin, USDA Agricultural Research Service (public domain), via Wikimedia Commons. Location: ,  (, unknown), None, None, . [Photo page](https://commons.wikimedia.org/wiki/File:Stripe_rust_on_wheat.jpg)
+
+> Reviewer note: Not from Syria. Chosen because no open photo from Syria or a neighbouring country exists; check the symptom matches what Syrian farmers see.
 
 ## v2-002 · أمراض القمح
 
@@ -16,7 +20,17 @@ Draft: not yet reviewed by an agronomist or vet.
 
 **ج:** الصدأ الأصفر بثراته صفراء برتقالية مرتبة في خطوط بين العروق ويظهر مبكراً في الجو البارد. أما صدأ الأوراق (البني) فبثراته برتقالية بنية متفرقة غير مصطفة، وتظهر غالباً على الأوراق، ويفضّل حرارة أعلى (18–22 درجة) مع ندى. خسائر الصدأ البني عادة خفيفة إلى متوسطة، لكنها قد تتجاوز 30% في الإصابات الشديدة.
 
-*No picture yet:* Same gap as v2-001: no located photos of stripe or leaf rust on wheat in the region.
+![الصدأ الأصفر (المخطط) على ورقة قمح: بثرات صفراء برتقالية في خطوط بين العروق](https://upload.wikimedia.org/wikipedia/commons/d/dd/Stripe_rust_on_wheat.jpg)
+
+*الصدأ الأصفر (المخطط) على ورقة قمح: بثرات صفراء برتقالية في خطوط بين العروق* — Photo by Yue Jin, USDA Agricultural Research Service (public domain), via Wikimedia Commons. Location: ,  (, unknown), None, None, . [Photo page](https://commons.wikimedia.org/wiki/File:Stripe_rust_on_wheat.jpg)
+
+> Reviewer note: Not from Syria. Chosen because no open photo from Syria or a neighbouring country exists; check the symptom matches what Syrian farmers see.
+
+![صدأ الأوراق (البني) على أوراق القمح: بثرات برتقالية بنية متفرقة غير مصطفة](https://upload.wikimedia.org/wikipedia/commons/d/d4/Wheat_leaf_rust_on_wheat.jpg)
+
+*صدأ الأوراق (البني) على أوراق القمح: بثرات برتقالية بنية متفرقة غير مصطفة* — Photo by James Kolmer, USDA Agricultural Research Service (public domain), via Wikimedia Commons. Location: ,  (, unknown), None, None, 2006-05-22. [Photo page](https://commons.wikimedia.org/wiki/File:Wheat_leaf_rust_on_wheat.jpg)
+
+> Reviewer note: Not from Syria. Shown next to the stripe rust photo so the difference is visible.
 
 ## v2-003 · أمراض القمح
 
@@ -24,7 +38,11 @@ Draft: not yet reviewed by an agronomist or vet.
 
 **ج:** هذه أعراض صدأ الساق (الصدأ الأسود). بثراته كبيرة حمراء بنية على الساق وأغماد الأوراق والسنابل ثم تسودّ. يفضّل الحرارة المرتفعة (25–35 درجة) مع رطوبة عالية، وقد يسبب خسائر تصل إلى 50% في بعض السنوات. اطلب من الإرشاد الزراعي تأكيد التشخيص فوراً.
 
-*No picture yet:* No located open photo of wheat stem rust in the region; CIMMYT's Flickr photos (CC BY-NC-SA) are from Kenya and Mexico.
+![صدأ الساق على القمح: بثرات كبيرة حمراء بنية على الساق وغمد الورقة](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Stem_rust_close_up.jpg/960px-Stem_rust_close_up.jpg)
+
+*صدأ الساق على القمح: بثرات كبيرة حمراء بنية على الساق وغمد الورقة* — Photo by Yue Jin, USDA Agricultural Research Service (public domain), via Wikimedia Commons. Location: ,  (, unknown), None, None, . [Photo page](https://commons.wikimedia.org/wiki/File:Stem_rust_close_up.jpg)
+
+> Reviewer note: Not from Syria. Check the symptom matches what Syrian farmers see.
 
 ## v2-004 · أمراض القمح
 
@@ -44,7 +62,11 @@ Draft: not yet reviewed by an agronomist or vet.
 
 **ج:** هذه علامات مرض التفحم المغطى (السناج). تكون السنابل خضراء داكنة غير ناضجة، والحبوب منتفخة بنية أقصر من السليمة، وعند سحقها يخرج مسحوق أسود برائحة تشبه السمك. ينتقل المرض بجراثيم على البذار أو في التربة. الوقاية: استخدام بذار نظيف معتمد، ومعاملة البذار بمطهر فطري مسجل وفق التعليمات، والدورة الزراعية، والأصناف المقاومة. لا تستخدم هذه الحبوب بذاراً.
 
-*No picture yet:* No located open photo of common bunt (Tilletia) in the region.
+![حبوب قمح مصابة بالتفحم المغطى (السوس الأسود): كرات داكنة مملوءة بجراثيم سوداء](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Tilletia_caries_%28DC.%29_Tul._%26_C._Tul_symptoms_of_grain_destruction.JPG/960px-Tilletia_caries_%28DC.%29_Tul._%26_C._Tul_symptoms_of_grain_destruction.JPG)
+
+*حبوب قمح مصابة بالتفحم المغطى (السوس الأسود): كرات داكنة مملوءة بجراثيم سوداء* — Agronom, CC BY-SA 3.0, via Wikimedia Commons. Location: ,  (, unknown), None, None, 2012-09-28. [Photo page](https://commons.wikimedia.org/wiki/File:Tilletia_caries_(DC.)_Tul._%26_C._Tul_symptoms_of_grain_destruction.JPG)
+
+> Reviewer note: Not from Syria. Check it matches the black powder and fishy smell the question describes.
 
 ## v2-007 · آفات القمح
 
@@ -88,7 +110,11 @@ Draft: not yet reviewed by an agronomist or vet.
 
 **ج:** هذه أعراض أمراض فيروسية مثل فيروس Y وفيروس X وفيروس التفاف الأوراق. الدرنات المصابة قد تبدو سليمة، لذلك ينتقل الفيروس مع البذار المأخوذ من المحصول السابق، ثم تنشره الحشرات داخل الحقل. العلاج غير ممكن بالرش؛ الوقاية باستخدام بذار معتمد خالٍ من الفيروسات، وقلع النباتات المصابة وإتلافها، ومكافحة الأعشاب والحشرات الناقلة، والزراعة المبكرة.
 
-*No picture yet:* Potato virus symptoms: no located open photo in the region.
+![نبات بطاطا مصاب بفيروس التفاف الأوراق: أوراق ملتفة شاحبة وقاسية](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Potato_Leaf_Roll_Virus_UGA5356842.jpg/960px-Potato_Leaf_Roll_Virus_UGA5356842.jpg)
+
+*نبات بطاطا مصاب بفيروس التفاف الأوراق: أوراق ملتفة شاحبة وقاسية* — William M. Brown Jr., Bugwood.org, CC BY 3.0, via Wikimedia Commons. Location: Peru and Bolivia,  (PE/BO, elsewhere), None, None, 2008-04-21. [Photo page](https://commons.wikimedia.org/wiki/File:Potato_Leaf_Roll_Virus_UGA5356842.jpg)
+
+> Reviewer note: Not from Syria. Only one of the viruses the answer names; symptoms of potato virus Y and X look different.
 
 ## v2-011 · أمراض البطاطا
 
@@ -96,7 +122,11 @@ Draft: not yet reviewed by an agronomist or vet.
 
 **ج:** هذه أعراض اللفحة المتأخرة، وهي من أخطر أمراض البطاطا. تبدأ بقعاً مائية على أطراف الأوراق وحوافها ثم تصبح بنية سوداء مع هالة صفراء في الجو البارد الرطب، ويظهر نمو فطري رمادي على السطح السفلي. قد تموت السيقان والنبات كله، وتتعفن الدرنات في المخزن. تنتقل من الدرنات المصابة وبقايا المحصول، ويساعدها المطر والندى.
 
-*No picture yet:* Potato late blight: no located open photo in the region. PlantVillage has lab photos (CC BY-SA 3.0) with no location.
+![ورقة بطاطا مصابة باللفحة المتأخرة: بقعة داكنة منقوعة بالماء تمتد من طرف الورقة](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Late_blight_on_potato_leaf_2.jpg/960px-Late_blight_on_potato_leaf_2.jpg)
+
+*ورقة بطاطا مصابة باللفحة المتأخرة: بقعة داكنة منقوعة بالماء تمتد من طرف الورقة* — Howard F. Schwartz, Colorado State University, Bugwood.org, CC BY 3.0 US, via Wikimedia Commons. Location: Peckham, Colorado (US, elsewhere), None, None, . [Photo page](https://commons.wikimedia.org/wiki/File:Late_blight_on_potato_leaf_2.jpg)
+
+> Reviewer note: Not from Syria (United States).
 
 ## v2-012 · أمراض البطاطا
 
@@ -104,7 +134,11 @@ Draft: not yet reviewed by an agronomist or vet.
 
 **ج:** اقلع النباتات المصابة وأتلفها بعيداً عن الحقل، وتجنب الري بالرش العلوي، وغطِّ الدرنات المكشوفة بالتراب، واترك الدرنات في الأرض أسبوعين على الأقل بعد النضج قبل القلع لتقليل تعفنها في المخزن. استخدم أصنافاً مقاومة وبذاراً نظيفاً في الموسم القادم. أما المبيدات الوقائية فاخترها مع مهندس الوقاية والتزم بالجرعة وفترة الأمان على العبوة.
 
-*No picture yet:* Same gap as v2-011.
+![ورقة بطاطا مصابة باللفحة المتأخرة: بقعة داكنة منقوعة بالماء تمتد من طرف الورقة](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Late_blight_on_potato_leaf_2.jpg/960px-Late_blight_on_potato_leaf_2.jpg)
+
+*ورقة بطاطا مصابة باللفحة المتأخرة: بقعة داكنة منقوعة بالماء تمتد من طرف الورقة* — Howard F. Schwartz, Colorado State University, Bugwood.org, CC BY 3.0 US, via Wikimedia Commons. Location: Peckham, Colorado (US, elsewhere), None, None, . [Photo page](https://commons.wikimedia.org/wiki/File:Late_blight_on_potato_leaf_2.jpg)
+
+> Reviewer note: Not from Syria (United States).
 
 ## v2-013 · أمراض البطاطا
 
@@ -390,7 +424,11 @@ Draft: not yet reviewed by an agronomist or vet.
 
 **ج:** من الأسباب الشائعة الإصابة باللفحة المتأخرة في الحقل، فتنتقل إلى الدرنات وتتعفن في المخزن. للوقاية: غطِّ الدرنات بالتراب أثناء النمو، واترك الدرنات في الأرض أسبوعين على الأقل بعد النضج قبل القلع لتتصلب قشرتها، وافرز الدرنات المصابة أو المجروحة قبل التخزين.
 
-*No picture yet:* Potato tuber rot in store: no located open photo found.
+![درنة بطاطا مقطوعة يظهر فيها العفن البني الناتج عن اللفحة المتأخرة](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Phytophthora_infestans_5610.JPG/960px-Phytophthora_infestans_5610.JPG)
+
+*درنة بطاطا مقطوعة يظهر فيها العفن البني الناتج عن اللفحة المتأخرة* — I. Sáček, senior, CC0, via Wikimedia Commons. Location: ,  (, unknown), None, None, 2014-03-05. [Photo page](https://commons.wikimedia.org/wiki/File:Phytophthora_infestans_5610.JPG)
+
+> Reviewer note: Not from Syria. Check it matches the storage rot the question describes.
 
 ## v2-049 · حصاد المياه والجفاف
 

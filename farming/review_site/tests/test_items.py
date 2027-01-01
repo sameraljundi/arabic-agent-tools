@@ -111,6 +111,7 @@ def test_filters_by_images_location_and_source_type(client):
     assert "img-001" in client.get("/entries?images=syria").text
     assert "img-001" in client.get("/entries?images=todo").text
     assert "img-001" not in client.get("/entries?images=neighbouring").text
+    assert "img-001" not in client.get("/entries?images=elsewhere").text
     assert "img-001" not in client.get("/entries?images=no").text
     assert "img-001" in client.get("/entries?source_type=local_farmer_knowledge").text
     assert "img-001" in client.get("/entries?source_type=needs_check").text
