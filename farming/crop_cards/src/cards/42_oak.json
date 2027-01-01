@@ -1,0 +1,30 @@
+{
+ "id": "cc-oak", "crop_ar": "السنديان والبلوط", "crop_en": "Oaks (Palestine oak, Aleppo oak, Turkey/Valonia oak)", "scientific_name": "Quercus calliprinos (Q. coccifera), Q. infectoria, Q. aegilops (ithaburensis) and others",
+ "category": "forest_tree", "card_type": "forest_tree", "zones": [1], "as_of": "2027-01-01",
+ "summary_syrian": "السنديان أكتر شجر حراجي عنا، بينزرع بالبلوط (الجوز) مباشرة بالخريف، والبلوط لازم ينحفظ رطب وبارد لأنه بيموت إذا نشف.",
+ "sections": {
+  "where": [
+   {"t": "في سوريا ثمانية أنواع من السنديان، والسنديان العادي (Q. calliprinos) أوسعها انتشاراً. في جبال حلب يغطي السنديان نحو 11,090 هكتاراً من أصل 12,101 هكتار من الغابات الطبيعية.", "src": ["acsad_oak_fodder_2011"], "conf": "high"},
+   {"t": "السنديان أهم عريضات الأوراق، وعريضات الأوراق نحو 58% من الغطاء الحراجي في سوريا.", "src": ["sana_forests_2026"], "conf": "high"}
+  ],
+  "soil_water": [
+   {"t": "في مواقع دراسة بعفرين وأريحا كان متوسط المطر نحو 524–551 ملم (بين 439 و648 ملم حسب المحطة)، وهي مناطق شبه جافة إلى شبه رطبة معتدلة تُعد موطناً نموذجياً للسنديان.", "src": ["acsad_oak_fodder_2011"], "conf": "high"}
+  ],
+  "propagation": [
+   {"t": "إرشاد من لبنان: بذور السنديان لا تتحمل الجفاف، تُفرز بالتعويم في الماء (السليمة تغطس) وتُخزن رطبة باردة على 2–3 درجات، وتُبذر في الشتاء مع حمايتها من القوارض والصقيع.", "src": ["iucn_nurseries_lebanon_2011", "coello_reforleb_2019"], "conf": "high"},
+   {"t": "في تجربة على سنديان (Q. aegilops) من كنفو بحماة تراوحت نسبة الإنبات بين 75 و97%، والبذور الأكبر أعطت بادرات أقوى.", "src": ["tishreen_oak_masyaf_2023"], "conf": "medium"}
+  ],
+  "planting_time": [
+   {"t": "البذر المباشر للبلوط في الخريف يستفيد من موسم الأمطار، والبادرات المزروعة هكذا تكوّن جذراً وتدياً عميقاً وتتحمل أكثر من غراس المشتل.", "src": ["coello_reforleb_2019"], "conf": "high"}
+  ],
+  "local_knowledge": [
+   {"t": "يمكن الاستفادة من أوراق وأفرع السنديان الرومي والبلوطي علفاً: حشة صغيرة عالية الجودة أواخر نيسان (بإزالة الخلفات عند قاعدة الشجرة)، وحشة أكبر أواخر تشرين الأول قبل تساقط الأوراق. الرعي المنظم أفضل للغابة من المنع الكامل أو الاستغلال الجائر.", "src": ["acsad_oak_fodder_2011"], "conf": "medium", "review": true}
+  ]
+ },
+ "related_qa_ids": [],
+ "images": [
+  {"kind": "field_photo", "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442940914/original.jpg", "image_page_url": "https://www.inaturalist.org/observations/247949822", "license": "CC BY-NC 4.0", "creator": "Zuheir Shater (iNaturalist)", "lat": 35.070011, "lon": 36.168178, "place_name": "بانياس، طرطوس", "country": "SY", "location_source": "gbif_inaturalist_record", "date_taken": "2024-10-18", "location_confidence": "high", "location_badge": "from_syria", "gbif_id": "4974001770", "visual_check": "not_done", "note": "معرّف في iNaturalist كـ Quercus coccifera subsp. calliprinos"}
+ ],
+ "flags": [],
+ "gaps": ["لا توجد أرقام مقروءة عن الارتفاعات المناسبة لكل نوع من السنديان في سوريا."]
+}

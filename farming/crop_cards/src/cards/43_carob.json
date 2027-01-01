@@ -1,0 +1,28 @@
+{
+ "id": "cc-carob", "crop_ar": "الخروب (الخرنوب)", "crop_en": "Carob", "scientific_name": "Ceratonia siliqua",
+ "category": "forest_tree", "card_type": "forest_tree", "zones": [1], "as_of": "2027-01-01",
+ "summary_syrian": "الخروب بيتحمل العطش وبينفع للتحريج بالساحل تحت 300 متر، بذرته قاسية فبدها معاملة قبل الزراعة لتنبت.",
+ "sections": {
+  "where": [
+   {"t": "ينتشر الخرنوب طبيعياً على السفوح الغربية للجبال الساحلية تحت ارتفاع نحو 300 م، وتجمعاته متدهورة وبقيت منه بقايا متفرقة.", "src": ["tishreen_carob_germination_2011"], "conf": "high"},
+   {"t": "اختارت مديرية الحراج الخروب مع الغار والسماق من الأنواع متعددة الفوائد لتحريج المواقع المحروقة في اللاذقية.", "src": ["enab_latakia_fires_2025"], "conf": "high"}
+  ],
+  "drought_tolerance": [
+   {"t": "متحمل للجفاف، ويُقترح للتحريج وخاصة لإعادة تشجير مواقع الصنوبر الجافة.", "src": ["tishreen_carob_germination_2011"], "conf": "high"}
+  ],
+  "propagation": [
+   {"t": "البذور قاسية الغلاف وفيها سكون ميكانيكي. في تجربة بمشتل اليانادي الحراجي في اللاذقية كان الإنبات بدون معاملة نحو 30%، وارتفع بالمعاملة بحمض الكبريت ساعة واحدة إلى نحو 43% في تربة المشتل و50% في تربة الغابة. معاملة الأحماض خطرة وتتم في المشتل فقط بإشراف مختص.", "src": ["tishreen_carob_germination_2011"], "conf": "medium"},
+   {"t": "إرشاد من لبنان: تُنقع البذور بماء ساخن 65–70 درجة ثم تُترك لتبرد 12–24 ساعة. الأكياس البلاستيكية تناسب جذور الخروب المتشعبة.", "src": ["iucn_nurseries_lebanon_2011"], "conf": "medium"},
+   {"t": "البادرات في تربة الغابة كوّنت جذوراً أطول وأكثر تفرعاً بسبب الفطريات الجذرية النافعة، لذلك يفيد خلط تربة من الغابة في خلطة المشتل.", "src": ["tishreen_carob_germination_2011"], "conf": "medium"}
+  ],
+  "young_tree_care": [
+   {"t": "نجاح غراس الخرنوب المزروعة بالأكياس في الحقل كان منخفضاً في تجارب سابقة (النص المصدر مشوش جزئياً)، لذلك يحتاج الغرس عناية وري تأسيس وحماية من الرعي.", "src": ["tishreen_carob_germination_2011", "coello_reforleb_2019"], "conf": "low", "review": true}
+  ]
+ },
+ "related_qa_ids": [],
+ "images": [
+  {"kind": "field_photo", "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444026597/original.jpg", "image_page_url": "https://www.inaturalist.org/observations/248498851", "license": "CC BY-NC 4.0", "creator": "Zuheir Shater (iNaturalist)", "lat": 35.764897, "lon": 35.861803, "place_name": "اللاذقية", "country": "SY", "location_source": "gbif_inaturalist_record", "date_taken": "2024-10-21", "location_confidence": "high", "location_badge": "from_syria", "gbif_id": "4974245345", "visual_check": "not_done"}
+ ],
+ "flags": ["chemical_safety_acid_treatment"],
+ "gaps": ["لا معلومات مقروءة عن عمر الإثمار والتطعيم والمسافات في البساتين."]
+}

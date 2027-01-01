@@ -1,0 +1,35 @@
+{
+ "id": "cc-fig", "crop_ar": "التين", "crop_en": "Fig", "scientific_name": "Ficus carica",
+ "category": "fruit_tree", "card_type": "fruit_tree", "zones": [1, 2], "as_of": "2027-01-01",
+ "summary_syrian": "التين بيتحمل العطش وشوي ملوحة، أكترو بإدلب وحماة وريف دمشق، بيتكاثر بالعقل بالشتوية، وبيستوي من أول أيلول لنص تشرين الأول.",
+ "sections": {
+  "where": [
+   {"t": "مساحة التين في سوريا نحو 9,491 هكتاراً وإنتاجه نحو 46,502 طن (2020). إدلب الأولى مساحةً وإنتاجاً، ثم حماة، ثم دمشق وريفها (ريف دمشق نحو 1,746 هكتاراً).", "src": ["du_fig_2025"], "conf": "high"}
+  ],
+  "soil_water": [
+   {"t": "يفضّل التربة المزيجية العميقة الدافئة جيدة الصرف، ويتحمل الجفاف والملوحة المتوسطة. بساتين جبل الشيخ المدروسة بعلية.", "src": ["du_fig_2025"], "conf": "high"}
+  ],
+  "varieties": [
+   {"t": "في سوريا أكثر من 150 مدخلاً محلياً تجمع في نحو 90 صنفاً. من الطرز في جبل الشيخ: الصيداوي الكبير والصغير، والملكي، والخضيري، والحلبلوب، والأسود.", "src": ["du_fig_2025"], "conf": "high"}
+  ],
+  "propagation": [
+   {"t": "بحث من العراق: تؤخذ العقل الساقية عادة في فترة السكون (كانون الثاني)، بطول نحو 45 سم. رفعت هرمونات التجذير نسبة التجذير من نحو 57% إلى أكثر من 90%.", "src": ["mosul_fig_cuttings_2014"], "conf": "medium"}
+  ],
+  "spacing_pit": [
+   {"t": "المسافة في البستان المدروس بجبل الشيخ 6×6 م.", "src": ["du_fig_2025"], "conf": "medium"}
+  ],
+  "drought_tolerance": [
+   {"t": "متحمل للجفاف نسبياً ويصلح للزراعة البعلية.", "src": ["du_fig_2025"], "conf": "high"}
+  ],
+  "harvest": [
+   {"t": "في جبل الشيخ نضج المحصول الرئيسي من أوائل أيلول حتى منتصف تشرين الأول، وبعض الطرز تعطي محصولاً ثانوياً أبكر. يؤكل التين طازجاً أو مجففاً.", "src": ["du_fig_2025"], "conf": "high"}
+  ]
+ },
+ "related_qa_ids": [],
+ "images": [
+  {"kind": "field_photo", "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255285109/original.jpeg", "image_page_url": "https://www.inaturalist.org/photos/255285109", "license": "CC BY-NC 4.0", "creator": "Ali Ali (iNaturalist)", "lat": 34.839463, "lon": 36.057508, "place_name": "صافيتا، طرطوس", "country": "SY", "location_source": "gbif_inaturalist_record", "date_taken": "2023-02-07", "location_confidence": "high", "location_badge": "from_syria", "gbif_id": "4126710157", "visual_check": "not_done", "note": "صورة شتوية (شباط) قد تكون لشجرة بلا أوراق"},
+  {"kind": "field_photo", "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753771286/original.jpg", "image_page_url": "https://www.inaturalist.org/photos/753771286", "license": "CC BY-NC 4.0", "creator": "AssAD Shakoof (iNaturalist)", "lat": 34.956578, "lon": 36.014625, "place_name": "طرطوس", "country": "SY", "location_source": "gbif_inaturalist_record", "date_taken": "2026-05-22", "location_confidence": "high", "location_badge": "from_syria", "gbif_id": "6869145878", "visual_check": "not_done"}
+ ],
+ "flags": [],
+ "gaps": ["الآفات (حفار التين، ذبابة التين) غير موثقة من مصدر مقروء.", "موعد الغرس غير موثق."]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "cc-walnut", "crop_ar": "الجوز", "crop_en": "Walnut", "scientific_name": "Juglans regia",
+ "category": "nut_tree", "card_type": "fruit_tree", "zones": [1], "as_of": "2027-01-01",
+ "summary_syrian": "الجوز شجرة كبيرة وعمرها طويل، أغلبو عنا من بذر فالشجر مختلف، بدو مي كتير، وبينقطف بأيلول لما تفلق القشرة الخضرا.",
+ "sections": {
+  "where": [
+   {"t": "يُزرع الجوز في معظم المناطق، وخاصة غوطة دمشق وسهل العاصي ودركوش في ريف إدلب الغربي. قدّرت مديرية الإنتاج النباتي نحو 800 ألف شجرة منها نحو 635 ألفاً مثمرة، وإنتاجاً نحو 12 ألف طن (تقدير 2021).", "src": ["enab_walnut_darkush_2022"], "conf": "medium"},
+   {"t": "سوريا الأولى عربياً في إنتاج الجوز، لكن الإنتاج لا يكفي السوق فيُستورد.", "src": ["tishreen_walnut_latakia_2024"], "conf": "medium"}
+  ],
+  "soil_water": [
+   {"t": "ينمو في المناخ المعتدل، وهو حساس للبرد والصقيع. يحتاج رياً مستمراً في دركوش، وتكاليف ضخ المياه مرتفعة.", "src": ["tishreen_walnut_latakia_2024", "enab_walnut_darkush_2022"], "conf": "medium"}
+  ],
+  "varieties": [
+   {"t": "في سوريا طرز كثيرة بلا تصنيف رسمي وتُعرف بأسماء محلية مثل الشاموطي والعادي والمخصب والبخيل، وتُقيّم حسب حجم الثمرة وصلابة القشرة ونسبة اللب.", "src": ["tishreen_walnut_latakia_2024"], "conf": "high"}
+  ],
+  "propagation": [
+   {"t": "معظم أشجار الجوز في سوريا من البذور المنتخبة من أفضل الأشجار المحلية، لذلك تختلف الأشجار الناتجة في صفاتها.", "src": ["tishreen_walnut_latakia_2024"], "conf": "high"}
+  ],
+  "years_to_bearing": [
+   {"t": "الشجرة قد تعمّر 100–300 سنة وتصل إلى نحو 25 م.", "src": ["enab_walnut_darkush_2022"], "conf": "medium"}
+  ],
+  "pests_diseases": [
+   {"t": "يذكر المزارعون في دركوش أن الأشجار تحتاج عدة رشات في السنة لتبقى سليمة. المكافحة حسب الوحدة الإرشادية والملصق.", "src": ["enab_walnut_darkush_2022"], "conf": "low", "review": true}
+  ],
+  "harvest": [
+   {"t": "تُجمع الثمار في أيلول في اللاذقية. عند النضج الكامل تتشقق القشرة الخضراء وقد تسقط وحدها.", "src": ["tishreen_walnut_latakia_2024"], "conf": "medium"},
+   {"t": "لأن الشجرة عالية، يصعد عمال مختصون ويُسقطون الثمار بعصي طويلة (الروط)، وهذا العمل خطر على العمال.", "src": ["enab_walnut_darkush_2022"], "conf": "medium"}
+  ]
+ },
+ "related_qa_ids": [],
+ "images": [
+  {"kind": "field_photo", "image_url": "https://bs.plantnet.org/image/o/1bbf04c735a17585072efa66353f28d33c9825d6", "image_page_url": "https://identify.plantnet.org/the-plant-list/observations/1007036340", "license": "CC BY-SA", "creator": "wm william (Pl@ntNet)", "lat": 35.006809, "lon": 36.411661, "place_name": "حماة", "country": "SY", "location_source": "gbif_plantnet_record", "date_taken": "2020-06-06", "location_confidence": "high", "location_badge": "from_syria", "gbif_id": "3949011305", "visual_check": "not_done", "note": "صورة ورقة"}
+ ],
+ "flags": ["worker_safety_climbing"],
+ "gaps": ["لا معلومات مقروءة عن التطعيم والمسافات وموعد الغرس."]
+}

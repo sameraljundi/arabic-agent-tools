@@ -1,0 +1,25 @@
+{
+ "id": "cc-pistacia-atlantica", "crop_ar": "البطم الأطلسي", "crop_en": "Atlas pistachio / terebinth (butm)", "scientific_name": "Pistacia atlantica",
+ "category": "forest_tree", "card_type": "forest_tree", "zones": [3, 4, 5], "as_of": "2027-01-01",
+ "summary_syrian": "البطم شجرة البادية والجبال الجافة، بيتحمل الحر والعطش والأرض الفقيرة، وبينفع أصل للفستق الحلبي بالمناطق الجافة.",
+ "sections": {
+  "where": [
+   {"t": "ينتشر البطم في البادية السورية وجبال سمعان والقلمون وجبل عبد العزيز في الحسكة، وعلى السفوح الشرقية للجبال الساحلية. في محمية البلعاس أكثر من 140 ألف شجرة بطم (رقم عن الجنس كله).", "src": ["tishreen_pistacia_germination_2022"], "conf": "medium"},
+   {"t": "البطم الأطلسي واسع الانتشار في جنوب سوريا في محافظة السويداء، وأشجاره الأنثوية متنوعة جداً في شكلها.", "src": ["jjas_pistacia_sweida_2011"], "conf": "high"}
+  ],
+  "drought_tolerance": [
+   {"t": "أشجار البطم متأقلمة مع المناخ الجاف وشبه الجاف بصيف طويل حار، وتتحمل الظروف القاسية والتربة الفقيرة، وتناسب التحريج في المواقع الجافة والمنخفضة إلى متوسطة الارتفاع.", "src": ["tishreen_pistacia_germination_2022"], "conf": "medium"}
+  ],
+  "propagation": [
+   {"t": "يُنتج البطم الأطلسي في المشاتل الحراجية السورية ضمن خطة التحريج.", "src": ["sana_reforestation_2025"], "conf": "high"},
+   {"t": "حسب دراسات مذكورة في بحث سوري: معاملة البذور بحمض الكبريت نحو ساعتين حسّنت إنباتها كثيراً، ونقع بذور البطم في حمض الجبريليك لعدة أيام أعطى إنباتاً فوق 95% في دراسة أخرى. هذه معاملات مشاتل تحتاج مختصاً.", "src": ["tishreen_pistacia_germination_2022"], "conf": "low", "review": true},
+   {"t": "البطم الأطلسي أعطى أصولاً أقوى من الفستق الحلبي نفسه لتطعيم الفستق في المناطق الجافة حسب دراسة مذكورة في البحث.", "src": ["tishreen_pistacia_germination_2022"], "conf": "low", "review": true}
+  ]
+ },
+ "related_qa_ids": [],
+ "images": [
+  {"kind": "field_photo", "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163413550/original.jpg", "image_page_url": "https://www.inaturalist.org/photos/163413550", "license": "CC BY-NC 4.0", "creator": "Angham daiyoub (iNaturalist)", "lat": 35.749612, "lon": 35.844678, "place_name": "أم الطيور، اللاذقية", "country": "SY", "location_source": "gbif_inaturalist_record", "date_taken": "2017-10-20", "location_confidence": "medium", "location_badge": "from_syria", "gbif_id": "3455869851", "visual_check": "not_done"}
+ ],
+ "flags": ["chemical_safety_acid_treatment"],
+ "gaps": ["لا توجد توصيات غرس ومسافات مقروءة.", "معظم أرقام الإنبات مذكورة في مراجعة أدبيات وليست من تجربة سورية."]
+}

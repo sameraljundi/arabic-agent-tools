@@ -358,5 +358,261 @@
   "date": "2018",
   "type": "neighbour_country",
   "country": "JO"
+ },
+ "latakia_almond_climate": {
+  "url": "https://journal.latakia-univ.edu.sy/index.php/bioscnc/ar/article/view/5818",
+  "title": "تأثير بعض العناصر المناخية في إنتاجية اللوز في حلب وحماة وحمص",
+  "publisher": "Latakia (Tishreen) University Journal, Biological Sciences",
+  "date": "2007/2018",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "wikifarmer_almond_planting": {
+  "url": "https://wikifarmer.com/library/ar/article/%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D8%A3%D8%B4%D8%AC%D8%A7%D8%B1-%D8%A7%D9%84%D9%84%D9%88%D8%B2",
+  "title": "زراعة أشجار اللوز",
+  "publisher": "Wikifarmer",
+  "date": "",
+  "type": "general_guide",
+  "country": ""
+ },
+ "wikifarmer_almond_propagation": {
+  "url": "https://wikifarmer.com/library/ar/article/%D8%AA%D9%83%D8%A7%D8%AB%D8%B1-%D8%B4%D8%AC%D8%B1%D8%A9-%D8%A7%D9%84%D9%84%D9%88%D8%B2",
+  "title": "تكاثر شجرة اللوز",
+  "publisher": "Wikifarmer",
+  "date": "",
+  "type": "general_guide",
+  "country": ""
+ },
+ "wikifarmer_almond_climate": {
+  "url": "https://wikifarmer.com/library/ar/article/المناخ-اللازم-لزراعة-شجرة-اللوز",
+  "title": "المناخ اللازم لزراعة شجرة اللوز",
+  "publisher": "Wikifarmer",
+  "date": "",
+  "type": "general_guide",
+  "country": ""
+ },
+ "du_fig_2025": {
+  "url": "https://journal.damascusuniversity.edu.sy/index.php/agrj/article/download/9607/4118/194385",
+  "title": "التوصيف الشكلي لبعض طرز التين في منطقة جبل الشيخ في ريف دمشق",
+  "publisher": "Damascus University Journal of Agricultural Sciences 40(4)",
+  "date": "2025",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "mosul_fig_cuttings_2014": {
+  "url": "https://rjps.uomosul.edu.iq/index.php/magrj/article/download/8322/8250/8250",
+  "title": "Relationship of Cutting Kind and Auxins Concentrations on Rooting of Stem Cuttings of Two Fig Cultivars",
+  "publisher": "Mesopotamia Journal of Agriculture 22(1), Mosul University (Iraq)",
+  "date": "2014",
+  "type": "neighbour_country",
+  "country": "IQ"
+ },
+ "du_apricot_ghouta_2002": {
+  "url": "https://shamra-academia.com/en/show/599d83f58f32e",
+  "title": "دراسة فيزيائية وكيميائية لثمار بعض سلالات المشمش البذري في غوطة دمشق",
+  "publisher": "Damascus University (via Shamra Academia)",
+  "date": "2002",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "du_apricot_seeds_2021": {
+  "url": "https://journal.damascusuniversity.edu.sy/index.php/agrj/article/view/544/471",
+  "title": "التركيب الكيميائي والمواد الفعالة في صنفي بذور المشمش الكلابي والحموي",
+  "publisher": "Damascus University Journal of Agricultural Sciences 37(2)",
+  "date": "2021",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "latakia_cherry_2025": {
+  "url": "https://journal.latakia-univ.edu.sy/index.php/biosc/article/download/20978/14733/94765",
+  "title": "دراسة صنف الكرز رينر من النواحي الشكلية والتشريحية والكيميائية (عين الوادي، اللاذقية)",
+  "publisher": "Latakia University Journal, Biological Sciences 47(4)",
+  "date": "2025",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "enab_cherry_2025": {
+  "url": "https://www.enabbaladi.net/762385/",
+  "title": "الكرز السوري في خطر.. ضحية الجفاف والتصدير",
+  "publisher": "Enab Baladi",
+  "date": "2025-07-04",
+  "type": "syria_news",
+  "country": "SY"
+ },
+ "sana_dates_2026": {
+  "url": "https://sana.sy/locals/2408844/",
+  "title": "رمضان ينعش أسواق التمور المستوردة في دمشق… والزراعة المحلية تواجه تحديات كبيرة",
+  "publisher": "SANA, quoting Ministry of Agriculture statistics and the Deir ez-Zor research centre",
+  "date": "2026-02-20",
+  "type": "syria_official",
+  "country": "SY"
+ },
+ "enab_dates_deirezzor_2026": {
+  "url": "https://english.enabbaladi.net/archives/2026/10/deir-ezzor-plans-to-revive-date-palm-cultivation-after-losing-8000-trees/",
+  "title": "Deir Ezzor Plans to Revive Date Palm Cultivation After Losing 8,000 Trees",
+  "publisher": "Enab Baladi English",
+  "date": "2026-10-12",
+  "type": "syria_news",
+  "country": "SY"
+ },
+ "jordan_datepalm_book": {
+  "url": "https://iraqi-datepalms.net/wp-content/uploads/2018/11/زراعة-وانتاج-النخيل-بالاردن.pdf",
+  "title": "زراعة وإنتاج النخيل بالأردن",
+  "publisher": "Jordanian date palm guide (hosted by iraqi-datepalms.net)",
+  "date": "",
+  "type": "neighbour_country",
+  "country": "JO"
+ },
+ "enab_walnut_darkush_2022": {
+  "url": "https://www.enabbaladi.net/605090/%D8%A7%D9%84%D8%AC%D9%88%D8%B2-%D9%81%D9%8A-%D8%AF%D8%B1%D9%83%D9%88%D8%B4-%D9%85%D9%88%D8%B3%D9%85-%D8%AB%D8%A7%D9%86%D9%88%D9%8A-%D9%88%D8%AA%D9%83%D8%A7%D9%84%D9%8A%D9%81-%D8%B9%D8%A7/?amp=1",
+  "title": "الجوز في دركوش.. موسم ثانوي وتكاليف عالية",
+  "publisher": "Enab Baladi, citing the Directorate of Plant Production",
+  "date": "2022-09-18",
+  "type": "syria_news",
+  "country": "SY"
+ },
+ "tishreen_walnut_latakia_2024": {
+  "url": "https://journal.latakia-univ.edu.sy/index.php/bioscnc/ar/article/download/16359/13825/75846",
+  "title": "دراسة الصفات الفيزيائية لثمار بعض طرز الجوز المنتشرة في مواقع مختلفة في اللاذقية",
+  "publisher": "Tishreen University Journal, Biological Sciences",
+  "date": "2024",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "narc_sage_2018": {
+  "url": "https://portal.jordan.gov.jo/OD/files/7276.pdf",
+  "title": "الدليل الفني لإنتاج الميرمية في الأردن",
+  "publisher": "NCARE (Jordan), REGEP project",
+  "date": "2018",
+  "type": "neighbour_country",
+  "country": "JO"
+ },
+ "narc_oregano_2018": {
+  "url": "https://portal.jordan.gov.jo/OD/files/7272.pdf",
+  "title": "الدليل الفني لإنتاج الزعتر في الأردن",
+  "publisher": "NCARE (Jordan), REGEP project",
+  "date": "2018",
+  "type": "neighbour_country",
+  "country": "JO"
+ },
+ "sana_forests_2026": {
+  "url": "https://sana.sy/locals/2628014/",
+  "title": "وزارة الزراعة لـ سانا: نحو 528 ألف هكتار من الأراضي الحراجية وجهود لحمايتها وتنميتها",
+  "publisher": "SANA, quoting the Ministry of Agriculture",
+  "date": "2026-11-06",
+  "type": "syria_official",
+  "country": "SY"
+ },
+ "sana_reforestation_2025": {
+  "url": "https://sana.sy/locals/2336852/",
+  "title": "استعادة الغطاء النباتي وزيادة التشجير في سوريا… أولوية عمل بعد خسائر حرائق الغابات",
+  "publisher": "SANA, quoting the Forestry Directorate",
+  "date": "2025-11-25",
+  "type": "syria_official",
+  "country": "SY"
+ },
+ "enab_latakia_fires_2025": {
+  "url": "https://www.enabbaladi.net/764940/%D8%A8%D8%B9%D8%AF-%D8%AD%D8%B1%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D9%84%D8%A7%D8%B0%D9%82%D9%8A%D8%A9-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D8%AA%D8%AE%D8%B7%D8%B7-%D9%84%D8%AA%D8%AD%D8%B1/?amp=1",
+  "title": "بعد حرائق اللاذقية.. الزراعة تخطط لتحريج ألف هكتار",
+  "publisher": "Enab Baladi, quoting the Forestry Directorate",
+  "date": "2025-07-17",
+  "type": "syria_news",
+  "country": "SY"
+ },
+ "fao_fra2005_syria": {
+  "url": "https://www.fao.org/docrep/fao/010/ai970E/ai970E00.pdf",
+  "title": "Global Forest Resources Assessment 2005: Country Report Syrian Arab Republic",
+  "publisher": "FAO Forestry Department",
+  "date": "2005",
+  "type": "intl_org",
+  "country": "SY"
+ },
+ "fao_unasylva_levant": {
+  "url": "https://www.fao.org/4/x5343e/x5343e06.htm",
+  "title": "Forest conditions in Syria and Lebanon (Unasylva 2(2))",
+  "publisher": "FAO",
+  "date": "c. 1948",
+  "type": "intl_org",
+  "country": "SY"
+ },
+ "iucn_nurseries_lebanon_2011": {
+  "url": "https://portals.iucn.org/library/efiles/documents/2011-038.pdf",
+  "title": "Forest nurseries in Lebanon for native species production",
+  "publisher": "IUCN",
+  "date": "2011",
+  "type": "neighbour_country",
+  "country": "LB"
+ },
+ "coello_reforleb_2019": {
+  "url": "https://reforleb.ctfc.cat/docs/Guide_Forest_Restoration_Mgt_Lebanon-Coello_2019.pdf",
+  "title": "Forest Restoration Management Plans in West Bekaa, Lebanon: Technical guide",
+  "publisher": "CTFC / REFORLEB project with the Lebanese Ministry of Agriculture",
+  "date": "2019",
+  "type": "neighbour_country",
+  "country": "LB"
+ },
+ "latakia_brutia_regen_2017": {
+  "url": "https://journal.latakia-univ.edu.sy/index.php/bioscnc/article/view/3424",
+  "title": "دراسة بعض العوامل المؤثرة في التجدد الطبيعي للصنوبر البروتي في بعض المواقع المحروقة في محافظة اللاذقية (القرداحة)",
+  "publisher": "Latakia (Tishreen) University Journal, Biological Sciences 39(1) (abstract)",
+  "date": "2017",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "acsad_oak_fodder_2011": {
+  "url": "https://acsad.org/wp-content/uploads/2024/06/J155.pdf",
+  "title": "التغيرات الفصلية في المحتوى الغذائي لعلف أنواع السنديان المنتشرة في شمال غربي سورية",
+  "publisher": "Arab Journal for Arid Environments 4(1), ACSAD",
+  "date": "2011",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "tishreen_oak_masyaf_2023": {
+  "url": "https://agris.fao.org/search/fr/records/66e96518cd53c72de2cad7ce",
+  "title": "Studying the environment, productivity and propagation of turkey oak in Masyaf and Al-Ghab regions",
+  "publisher": "Tishreen University thesis (AGRIS record)",
+  "date": "2023",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "tishreen_carob_germination_2011": {
+  "url": "https://journal.latakia-univ.edu.sy/index.php/bioscnc/article/download/6173/5923/23893",
+  "title": "تأثير بعض المعاملات والأوساط في تحسين نسبة الإنتاش وتطور البادرات عند نبات الخرنوب",
+  "publisher": "Tishreen University Journal, Biological Sciences 33(3)",
+  "date": "2011",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "tishreen_pistacia_germination_2022": {
+  "url": "https://journal.latakia-univ.edu.sy/index.php/bioscnc/ar/article/download/13267/11674/62024",
+  "title": "تأثير بعض المعاملات الفيزيوكيميائية في إنتاش بذور البطم الفلسطيني",
+  "publisher": "Tishreen University Journal, Biological Sciences",
+  "date": "2022",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "jjas_pistacia_sweida_2011": {
+  "url": "https://search.emarefa.net/en/detail/BIM-297194-morphological-and-molecular-characterization-of-pistacia-atl",
+  "title": "Morphological and molecular characterization of Pistacia atlantica in Swaida province",
+  "publisher": "Jordan Journal of Agricultural Sciences 7(3) (abstract)",
+  "date": "2011",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "icarda_fodder_shrubs_1995": {
+  "url": "https://agris.fao.org/search/en/records/6471fa9477fd37171a72683d",
+  "title": "The utilization of fodder shrubs (Atriplex spp., Salsola vermiculata) by agro-pastoralists in the northern Syrian steppe",
+  "publisher": "ICARDA symposium abstract (AGRIS record)",
+  "date": "1995",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "icarda_atriplex_khanasra_photo": {
+  "url": "https://repo.mel.cgiar.org/items/80252ff1-231f-4d72-b5d3-59e1e0423702/full",
+  "title": "Grazing Atriplex halimus planted in alley cropping in Khanasra, Syria (photo record)",
+  "publisher": "ICARDA MEL repository",
+  "date": "2021",
+  "type": "intl_org",
+  "country": "SY"
  }
 }
