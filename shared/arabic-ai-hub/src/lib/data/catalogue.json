@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "sourceDoc": "https://claude.ai/artifact/XgoL8A5Y5vgxuspUbT7QcN",
   "version": 2
  },
@@ -6162,6 +6162,21 @@
    ],
    "overall": 2.5,
    "url": "https://labs.scale.com/leaderboard/arabic"
+  },
+  {
+   "name": "Local Models Lab (مختبر النماذج المحلية)",
+   "op": "Ali Asiri (individual)",
+   "ind": "yes",
+   "what": "Speed, peak VRAM and Arabic quality of open-weight models run locally with llama.cpp, at different context lengths",
+   "facts": "20 models, 77 runs, 10 suites on an RTX 5070 12GB, plus an archived RTX 4060 Ti 8GB and CPU profile; includes Jais 3, Falcon-H1, SAWWAH and ASL; exact flags per run; data CC-BY-4.0 as JSON and CSV (generated 2026-12-26)",
+   "s": [
+    3,
+    3,
+    5,
+    2
+   ],
+   "overall": 3.25,
+   "url": "https://lab.3li.si/"
   }
  ],
  "countries": [
