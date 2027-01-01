@@ -1,0 +1,12 @@
+{
+ "cards": 15,
+ "by_type": {
+  "field_crop": 9,
+  "fruit_tree": 6
+ },
+ "with_image": 8,
+ "image_from_syria": 8,
+ "facts": 185,
+ "facts_need_review": 10,
+ "sources": 42
+}

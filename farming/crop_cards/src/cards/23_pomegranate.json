@@ -1,0 +1,44 @@
+{
+ "id": "cc-pomegranate", "crop_ar": "الرمان", "crop_en": "Pomegranate", "scientific_name": "Punica granatum",
+ "category": "fruit_tree", "card_type": "fruit_tree", "zones": [1, 2], "as_of": "2027-01-01",
+ "summary_syrian": "الرمان بينزرع بالعقل بشباط وآذار، بيتحمل الملوحة أكتر من غيره، وبيبلش يحمل بعد سنتين لخمس سنين، وما بيكمل استواه بعد القطف.",
+ "sections": {
+  "soil_water": [
+   {"t": "إرشاد أردني: يناسبه شتاء بارد وصيف حار جاف، ويتحمل الصقيع حتى نحو 11 تحت الصفر، ويحتاج نحو 150–180 ساعة برودة. أفضل تربة مزيجية عميقة جيدة الصرف، ويتحمل الملوحة أكثر من معظم أشجار الفاكهة.", "src": ["narc_pomegranate_2018"], "conf": "high"}
+  ],
+  "propagation": [
+   {"t": "الإكثار المفضل بالعقل الخشبية مع هرمون تجذير. لا يُنصح بالبذور لأن النباتات الناتجة تختلف عن الأم.", "src": ["narc_pomegranate_2018"], "conf": "high"}
+  ],
+  "planting_time": [
+   {"t": "أفضل وقت لإنشاء البستان شباط وآذار، وآخر موعد مقترح منتصف أيار.", "src": ["narc_pomegranate_2018"], "conf": "high"}
+  ],
+  "spacing_pit": [
+   {"t": "الحفرة نحو 60×60×60 سم وتُترك للشمس 10–15 يوماً قبل الغرس. المسافات الشائعة 4×4 أو 4×5 أو 4×6 م، ولا يُنصح بالتكثيف لأنه يسبب تشابك الأغصان والرطوبة والأمراض.", "src": ["narc_pomegranate_2018"], "conf": "high"}
+  ],
+  "young_tree_care": [
+   {"t": "ري فوري بعد الغرس وكبس التراب حول الساق، ودعامة عند الحاجة. التربية: قطع الغرسة على 60–80 سم وترك 3–5 أفرع رئيسية، وإزالة السرطانات باستمرار.", "src": ["narc_pomegranate_2018"], "conf": "high"}
+  ],
+  "years_to_bearing": [
+   {"t": "يبدأ الإثمار بعد 2–5 سنوات من الغرس، ويتراجع الإنتاج بعد نحو 25–30 سنة.", "src": ["narc_pomegranate_2018"], "conf": "high"}
+  ],
+  "water_fertiliser": [
+   {"t": "الري منتظم وقت الإزهار ونمو الثمار، لأن العطش يسبب تساقط الأزهار والثمار، والري الغزير غير المنتظم وقت النضج يزيد تشقق الثمار. يبدأ التسميد من السنة الثانية حسب تحليل التربة.", "src": ["narc_pomegranate_2018"], "conf": "high"}
+  ],
+  "pests_diseases": [
+   {"t": "أهم الآفات دودة ثمار الرمان وذبابة الفاكهة والمن، وأهم المشاكل تشقق الثمار ولفحة الشمس.", "src": ["narc_pomegranate_2018"], "conf": "medium"}
+  ],
+  "harvest": [
+   {"t": "تنضج الثمار بعد 5–7 أشهر من الإزهار، وتُقطف ناضجة تماماً لأنها لا تكمل نضجها بعد القطف. من علامات النضج الصوت المعدني عند النقر، واكتمال اللون، وتسطح قاعدة الثمرة.", "src": ["narc_pomegranate_2018"], "conf": "high"}
+  ],
+  "storage": [
+   {"t": "يُخزن على نحو 5–7 درجات ورطوبة 90–95% حتى نحو شهرين.", "src": ["narc_pomegranate_2018"], "conf": "medium"}
+  ]
+ },
+ "related_qa_ids": [],
+ "images": [
+  {"kind": "field_photo", "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298011508/original.jpeg", "image_page_url": "https://www.inaturalist.org/observations/171719756", "license": "CC BY-NC-ND 4.0", "creator": "Wa'el Almatni (iNaturalist)", "lat": 32.63465, "lon": 36.744209, "place_name": "السويداء", "country": "SY", "location_source": "gbif_inaturalist_record", "date_taken": "2023-07-08", "location_confidence": "high", "location_badge": "from_syria", "gbif_id": "4153690028", "visual_check": "not_done"},
+  {"kind": "herbarium_specimen", "image_url": "http://mediaphoto.mnhn.fr/media/1441412167264Lruxx5Xf9QImTCBn", "image_page_url": "http://coldb.mnhn.fr/catalognumber/mnhn/p/p05114613", "license": "CC BY 4.0", "creator": "MNHN Paris (collector R. Gombault)", "lat": 36.21168, "lon": 37.1473, "place_name": "بساتين حلب", "country": "SY", "location_source": "gbif_specimen_record", "date_taken": "1928-05-20", "location_confidence": "medium", "location_badge": "from_syria", "gbif_id": "694504247", "visual_check": "not_done"}
+ ],
+ "flags": ["neighbour_country_guidance_only"],
+ "gaps": ["كل المعلومات الزراعية من الإرشاد الأردني: لا يوجد مصدر سوري مقروء عن مناطق زراعة الرمان وأصنافه في سوريا."]
+}

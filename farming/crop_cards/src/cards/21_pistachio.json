@@ -1,0 +1,52 @@
+{
+ "id": "cc-pistachio", "crop_ar": "الفستق الحلبي", "crop_en": "Pistachio", "scientific_name": "Pistacia vera",
+ "category": "nut_tree", "card_type": "fruit_tree", "zones": [2, 3], "as_of": "2027-01-01",
+ "summary_syrian": "الفستق الحلبي شجرة بعلية بتتحمل العطش والأرض الكلسية، أكترها بحلب وحماة وإدلب، بدها ذكر لكل كم أنثى، والتقليم والتهوية بيخففوا عفن العناقيد.",
+ "sections": {
+  "where": [
+   {"t": "المساحة نحو 60,500 هكتار وفيها نحو 9.7 مليون شجرة منها 7.7 مليون مثمرة. أكبر المساحات في حلب (23,516 هكتار) ثم حماة (21,364) ثم إدلب (10,475).", "src": ["aljazeera_pistachio_2026"], "conf": "high"},
+   {"t": "نحو 90% من إنتاج الفستق في سوريا بعلي، وحلب وحماة وإدلب أهم المحافظات المنتجة.", "src": ["acsad_pistachio_varieties_2022"], "conf": "high"},
+   {"t": "بلغ الإنتاج في موسم 2025 نحو 41,069 طناً بمتوسط 0.84 طن للهكتار.", "src": ["aljazeera_pistachio_2026"], "conf": "medium"}
+  ],
+  "soil_water": [
+   {"t": "يتحمل الفستق الأراضي القلوية والمالحة والصخرية، ويفضل الأراضي الخفيفة الجافة التي فيها 20–25% كربونات كالسيوم. البساتين التي يقل مطرها عن 200 ملم تحتاج رياً تكميلياً.", "src": ["acsad_pistachio_compost_2021"], "conf": "high"},
+   {"t": "بستان الأبحاث في حماة تربته طينية (62–64% طين) قلوية وكلسية، ومطره بين نحو 232 و318 ملم في سنوات الدراسة.", "src": ["du_pistachio_hama_2026"], "conf": "high"}
+  ],
+  "varieties": [
+   {"t": "أهم الأصناف المحلية: العاشوري، والباطوري، والجلابي (الجل)، والبندقي، والعليمي، والمرعاوي، والعجمي، واللازوردي، وناب الجمل، والبياضي. أعطى طراز عاشوري M142 أعلى إنتاج للشجرة في تجربة حماة.", "src": ["du_pistachio_hama_2026"], "conf": "high"},
+   {"t": "العاشوري وناب الجمل أكثر مقاومة لعفن الثمار من البندقي والبياضي حسب مكتب الفستق في وزارة الزراعة.", "src": ["syriatv_pistachio_rot_2024"], "conf": "medium"},
+   {"t": "العاشوري والباطوري من الأصناف المبكرة النضج.", "src": ["acsad_pistachio_varieties_2022"], "conf": "medium"}
+  ],
+  "propagation": [
+   {"t": "في بستان أبحاث حماة الأشجار مطعّمة بالعين على أصل بذري من الصنف العاشوري نفسه. الأنواع البرية مثل البطم الأطلسي من الموارد الوراثية في المنطقة.", "src": ["acsad_pistachio_compost_2021", "du_pistachio_hama_2026"], "conf": "medium"}
+  ],
+  "planting_time": [
+   {"t": "دليل عام: تُغرس الغراس الصغيرة من أواخر الخريف (بعد تساقط الأوراق) حتى أوائل الربيع.", "src": ["wikifarmer_pistachio_planting"], "conf": "medium"}
+  ],
+  "spacing_pit": [
+   {"t": "المسافة في بساتين الأبحاث السورية 6×6 م، مع أشجار ذكور ملقِّحة بنسبة 10 إناث إلى 2 ذكور.", "src": ["acsad_pistachio_compost_2021", "du_pistachio_hama_2026"], "conf": "high"},
+   {"t": "دليل عام: الحفرة نحو 45×45 سم وعمق 60 سم، وتُغرس الشجرة على نفس عمقها في المشتل وتُدعم بوتد. وفي البساتين الصغيرة ذكر واحد لكل 7–9 إناث في وسط المجموعة.", "src": ["wikifarmer_pistachio_planting"], "conf": "medium"}
+  ],
+  "drought_tolerance": [
+   {"t": "عالي التحمل للجفاف وفقر التربة، ومتأقلم مع المناطق الجافة وشبه الجافة.", "src": ["acsad_pistachio_varieties_2022"], "conf": "high"}
+  ],
+  "water_fertiliser": [
+   {"t": "يجب أن يراعي برنامج التسميد كمية المطر. وتظهر ظاهرة تبادل الحمل (المعاومة) في العاشوري والعجمي والباطوري.", "src": ["acsad_pistachio_compost_2021", "du_pistachio_hama_2026"], "conf": "medium"}
+  ],
+  "pests_diseases": [
+   {"t": "عفن الثمار يسقط العناقيد المصابة، وتراوحت الإصابة بين 5 و20% في حمص وإدلب وحماة وحلب عام 2024. أسبابه الرطوبة العالية والأمطار والزراعة المتزاحمة وغياب التقليم والأعشاب.", "src": ["syriatv_pistachio_rot_2024"], "conf": "medium"},
+   {"t": "حشرة الكابنودس (حفار الجذور) من أهم الآفات، وطلبت مديرية زراعة حماة جمع الحشرات وتسليمها.", "src": ["syriatv_pistachio_rot_2024"], "conf": "medium"},
+   {"t": "الوقاية: مسافات مناسبة، وتقليم صحيح لتهوية الشجرة، ومكافحة الأعشاب لتقليل الرطوبة. في بساتين الأبحاث يُرش زيت شتوي مع مركب نحاسي في شباط، ويُقلّم الخشب المصاب في أيار.", "src": ["syriatv_pistachio_rot_2024", "acsad_pistachio_compost_2021"], "conf": "medium"}
+  ],
+  "harvest": [
+   {"t": "ذروة الإزهار في حماة بين نحو 28 آذار و15 نيسان. نسبة تفتح القشرة في العاشوري نحو 90–95%.", "src": ["du_pistachio_hama_2026", "acsad_pistachio_varieties_2022"], "conf": "medium"}
+  ]
+ },
+ "related_qa_ids": [],
+ "images": [
+  {"kind": "field_photo", "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/189982492/original.jpg", "image_page_url": "https://www.inaturalist.org/observations/112476740", "license": "CC BY-NC-ND 4.0", "creator": "Wa'el Almatni (iNaturalist)", "lat": 34.961677, "lon": 37.062605, "place_name": "السلمية، حماة", "country": "SY", "location_source": "gbif_inaturalist_record", "date_taken": "2022-04-21", "location_confidence": "high", "location_badge": "from_syria", "gbif_id": "3902643147", "visual_check": "not_done", "note": "رخصة لا تسمح بالتعديل ولا بالاستخدام التجاري"},
+  {"kind": "herbarium_specimen", "image_url": "http://mediaphoto.mnhn.fr/media/1441392640422TcWbMcVCCMJHNZeN", "image_page_url": "http://coldb.mnhn.fr/catalognumber/mnhn/p/p06635271", "license": "CC BY 4.0", "creator": "MNHN Paris (collector R. Gombault)", "lat": 36.21168, "lon": 37.1473, "place_name": "حلب", "country": "SY", "location_source": "gbif_specimen_record", "date_taken": "1929-05-10", "location_confidence": "medium", "location_badge": "from_syria", "gbif_id": "694345480", "visual_check": "not_done"}
+ ],
+ "flags": ["time_sensitive_disease_outbreak"],
+ "gaps": ["لا توجد في المجموعة أسئلة عن الفستق الحلبي بعد.", "طريقة التطعيم وموعده وعمر الإثمار غير موثقة من مصدر سوري مقروء.", "موعد القطاف بالأشهر غير موثق."]
+}

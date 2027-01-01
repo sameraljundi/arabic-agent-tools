@@ -1,0 +1,362 @@
+{
+ "gcsar_zones": {
+  "url": "https://gcsar.gov.sy/en/?p=876",
+  "title": "Agro-ecological zones of Syria",
+  "publisher": "GCSAR (General Commission for Scientific Agricultural Research), Syria",
+  "date": "",
+  "type": "syria_official",
+  "country": "SY"
+ },
+ "fao_y4732e": {
+  "url": "https://www.fao.org/4/Y4732E/y4732e06.htm",
+  "title": "Fertilizer use by crop in the Syrian Arab Republic, Chapter 2: Agro-ecological zones and farming systems",
+  "publisher": "FAO",
+  "date": "2003",
+  "type": "intl_org",
+  "country": "SY"
+ },
+ "enab_2026_production": {
+  "url": "https://english.enabbaladi.net/archives/2026/12/syrias-wheat-production-rises-292-in-2026/",
+  "title": "Syria's Wheat Production Rises 292% in 2026 (Ministry of Agriculture figures via SANA)",
+  "publisher": "Enab Baladi English",
+  "date": "2026-12-07",
+  "type": "syria_news",
+  "country": "SY"
+ },
+ "sana_wheat_2025": {
+  "url": "https://sana.sy/locals/2343963/",
+  "title": "وزارة الزراعة تصدر توصيات فنية لزراعة القمح",
+  "publisher": "SANA, quoting the Ministry of Agriculture Directorate of Extension",
+  "date": "2025-12-04",
+  "type": "syria_official",
+  "country": "SY"
+ },
+ "icarda_wheat_1998": {
+  "url": "https://mel.cgiar.org/reporting/download/hash/79whTY2T",
+  "title": "أثر التقنيات الزراعية الحديثة على محصول القمح في سورية",
+  "publisher": "Syrian Directorate of Agricultural Scientific Research with ICARDA",
+  "date": "1998-05",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "wikifarmer_wheat_harvest": {
+  "url": "https://wikifarmer.com/library/ar/article/%D9%85%D8%AD%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D9%82%D9%85%D8%AD-%D8%AD%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D9%82%D9%85%D8%AD-%D8%AA%D8%AE%D8%B2%D9%8A%D9%86-%D8%A7%D9%84%D9%82%D9%85%D8%AD",
+  "title": "محصول القمح: حصاد القمح وتخزينه",
+  "publisher": "Wikifarmer",
+  "date": "",
+  "type": "general_guide",
+  "country": ""
+ },
+ "du_barley_2017": {
+  "url": "https://journal.damascusuniversity.edu.sy/index.php/agrj/article/view/109/78",
+  "title": "Effect of sowing dates and seeding rates on yield components of some barley genotypes under rainfed conditions (Abu Jarash, Damascus)",
+  "publisher": "Damascus University Journal of Agricultural Sciences 33(1)",
+  "date": "2017",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "du_olive_2005": {
+  "url": "https://www.damascusuniversity.edu.sy/mag/human/FCKBIH/file/%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9%20%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86.pdf",
+  "title": "أهمية زراعة الزيتون وتطور زراعته في سورية بين عامي 1990 و2000",
+  "publisher": "Damascus University Journal 21(3+4)",
+  "date": "2005",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "narc_olive_2018": {
+  "url": "https://portal.jordan.gov.jo/OD/files/7233.pdf",
+  "title": "الدليل الفني لإنتاج الزيتون وزيت الزيتون في الأردن",
+  "publisher": "NCARE (Jordan) with FAO and Ministry of Agriculture",
+  "date": "2018",
+  "type": "neighbour_country",
+  "country": "JO"
+ },
+ "narc_olive_2024": {
+  "url": "https://www.narc.gov.jo/ebv4.0/root_storage/ar/eb_list_page/olive.pdf",
+  "title": "الدليل الفني لإنتاج الزيتون وزيت الزيتون في الأردن، الطبعة الثانية",
+  "publisher": "NARC (Jordan), REGEP project",
+  "date": "2024",
+  "type": "neighbour_country",
+  "country": "JO"
+ },
+ "aljazeera_pistachio_2026": {
+  "url": "https://www.aljazeera.net/misc/2026/8/3/60-ألف-هكتار-وملايين-الأشجار-كيف-يرسم",
+  "title": "60 ألف هكتار وملايين الأشجار.. كيف يرسم الفستق الحلبي معالم موسمه في سوريا؟",
+  "publisher": "Al Jazeera Net, quoting the Ministry of Agriculture pistachio office",
+  "date": "2026-08-03",
+  "type": "syria_news",
+  "country": "SY"
+ },
+ "enab_cumin_2024": {
+  "url": "https://www.enabbaladi.net/686005/%D8%A7%D9%84%D9%83%D9%85%D9%88%D9%86-%D9%85%D8%AD%D8%B5%D9%88%D9%84-%D8%B1%D8%A7%D8%A8%D8%AD-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7/?amp=1",
+  "title": "الكمون.. محصول رابح في سوريا",
+  "publisher": "Enab Baladi",
+  "date": "2024-02-04",
+  "type": "syria_news",
+  "country": "SY"
+ },
+ "tishreen_lentil_2019": {
+  "url": "https://agris.fao.org/search/ar/records/6759c30f0ce2cede71cb42a7",
+  "title": "موقع ودور محصول العدس في زراعة البقوليات الغذائية الجافة السورية",
+  "publisher": "Tishreen University Journal, Biological Sciences 31(5) (AGRIS record)",
+  "date": "2019",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "chickpea_hama_2018": {
+  "url": "https://agris.fao.org/search/fr/records/6759c2c40ce2cede71cb3968",
+  "title": "تأثير مواعيد الزراعة والكثافات النباتية على انتاجية الحمص الشتوي (غاب 4) في محافظة حماه",
+  "publisher": "AGRIS/DOAJ record of a Syrian study",
+  "date": "2018",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "giews_syr_2026": {
+  "url": "https://www.fao.org/giews/countrybrief/country.jsp?code=SYR",
+  "title": "GIEWS Country Brief: Syrian Arab Republic",
+  "publisher": "FAO GIEWS",
+  "date": "2026-12-07",
+  "type": "intl_org",
+  "country": "SY"
+ },
+ "k4d_2017": {
+  "url": "https://assets.publishing.service.gov.uk/media/5bace31f40f0b62dc68af611/133_Agriculture_in_Syria.pdf",
+  "title": "Agriculture in Syria (K4D Helpdesk Report 133)",
+  "publisher": "K4D, University of Leeds (for UK DFID)",
+  "date": "2017-06-26",
+  "type": "intl_org",
+  "country": "SY"
+ },
+ "du_barley_mix_2003": {
+  "url": "https://shamra-academia.com/show/597b12ae50f4a",
+  "title": "تقييم أداء خلائط متباينة المصادر من الشعير مع سلالات محلية ومحسنة ضمن ظروف الزراعة البعلية (مناطق استقرار ثانية) في سورية",
+  "publisher": "Damascus University (via Shamra Academia)",
+  "date": "2003",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "icarda_lentil_nw_1992": {
+  "url": "https://dspacetest.mel.cgiar.org/items/9578a756-4994-477c-b7da-90b320763fd0/full",
+  "title": "On-farm Assessment of Improved Crop Production Practices in Northwest Syria. II. Lentil",
+  "publisher": "Experimental Agriculture 28(2), ICARDA authors",
+  "date": "1992",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "narc_tomato_2018": {
+  "url": "https://portal.jordan.gov.jo/OD/files/7279.pdf",
+  "title": "الدليل الفني لإنتاج البندورة في الأردن",
+  "publisher": "NCARE (Jordan) with FAO and Ministry of Agriculture",
+  "date": "2018",
+  "type": "neighbour_country",
+  "country": "JO"
+ },
+ "furat_cumin_2026": {
+  "url": "https://ojs.alfuratuniv.edu.sy/index.php/Agricultural-Veterinary/article/view/98/64",
+  "title": "تأثير مواعيد الزراعة وفترات الري في صفات النمو والإنتاجية لمحصول الكمون تحت ظروف محافظة دير الزور",
+  "publisher": "Al-Furat University Journal, Agricultural and Veterinary Sciences 1(77)",
+  "date": "2026",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "acsad_potato_daraa_2017": {
+  "url": "https://acsad.org/wp-content/uploads/2024/05/J54.pdf",
+  "title": "تقييم بعض أصناف البطاطا المدخلة حديثاً في العروتين الربيعية والخريفية في محافظة درعا",
+  "publisher": "GCSAR authors, Arab Journal for Arid Environments 10(1-2), ACSAD",
+  "date": "2017",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "du_pistachio_hama_2026": {
+  "url": "https://journal.damascusuniversity.edu.sy/index.php/agrj/article/download/11333/4148/197405",
+  "title": "دراسة وصفية لأهم أصناف وطرز الفستق الحلبي في محافظة حماة",
+  "publisher": "Damascus University Journal of Agricultural Sciences 41(1), GCSAR Hama",
+  "date": "2026",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "syriatv_pistachio_rot_2024": {
+  "url": "https://www.syria.tv/%D9%85%D8%B1%D8%B6-%D9%8A%D9%87%D8%A7%D8%AC%D9%85-%D8%A3%D8%B4%D8%AC%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D8%B3%D8%AA%D9%82-%D8%A7%D9%84%D8%AD%D9%84%D8%A8%D9%8A-%D9%81%D9%8A-%D8%AD%D9%85%D8%A7%D8%A9-%D9%88%D9%8A%D9%86%D8%B0%D8%B1-%D8%A8%D8%AA%D8%AF%D9%86%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC",
+  "title": "مرض يهاجم أشجار الفستق الحلبي في حماة وينذر بتدني الإنتاج",
+  "publisher": "Syria TV, quoting farmers, extension staff and the Ministry pistachio office",
+  "date": "2024-06-23",
+  "type": "syria_news",
+  "country": "SY"
+ },
+ "narc_grape_2018": {
+  "url": "https://portal.jordan.gov.jo/OD/files/7275.pdf",
+  "title": "الدليل الفني لإنتاج العنب في الأردن",
+  "publisher": "NCARE (Jordan) with FAO, REGEP project",
+  "date": "2018",
+  "type": "neighbour_country",
+  "country": "JO"
+ },
+ "narc_okra_2018": {
+  "url": "https://portal.jordan.gov.jo/OD/files/7231.pdf",
+  "title": "الدليل الفني لإنتاج البامية في الأردن",
+  "publisher": "NCARE (Jordan) with FAO, REGEP project",
+  "date": "2018",
+  "type": "neighbour_country",
+  "country": "JO"
+ },
+ "acsad_pistachio_compost_2021": {
+  "url": "https://acsad.org/wp-content/uploads/2024/05/J276.pdf",
+  "title": "Effects of Pistachio Wastes Compost on the Productivity of Pistachio Trees Var. Ashouri (Hama)",
+  "publisher": "Arab Journal for Arid Environments 14(1), ACSAD; GCSAR Hama authors",
+  "date": "2021",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "acsad_pistachio_varieties_2022": {
+  "url": "https://acsad.org/wp-content/uploads/2024/02/J330.pdf",
+  "title": "Morphological and Molecular Characterization of Some Syrian and Tunisian Pistachio Varieties (Izra, Daraa)",
+  "publisher": "Arab Journal for Arid Environments 15(1-2), ACSAD",
+  "date": "2022",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "wikifarmer_pistachio_planting": {
+  "url": "https://wikifarmer.com/library/ar/article/زرع-شجرة-الفستق-عدد-أشجار-الفستق-لكل-ه",
+  "title": "زرع شجرة الفستق - عدد أشجار الفستق لكل هكتار",
+  "publisher": "Wikifarmer",
+  "date": "",
+  "type": "general_guide",
+  "country": ""
+ },
+ "narc_pomegranate_2018": {
+  "url": "https://portal.jordan.gov.jo/OD/files/7236.pdf",
+  "title": "الدليل الفني لإنتاج الرمان في الأردن",
+  "publisher": "NCARE (Jordan) with FAO, REGEP project",
+  "date": "2018",
+  "type": "neighbour_country",
+  "country": "JO"
+ },
+ "tishreen_chickpea_hama_2017": {
+  "url": "https://journal.latakia-univ.edu.sy/index.php/bioscnc/ar/article/download/4042/3822/15458",
+  "title": "تأثير مواعيد الزراعة والكثافات النباتية على إنتاجية الحمص الشتوي (غاب 4) في محافظة حماه",
+  "publisher": "Tishreen University Journal, Biological Sciences; Al-Ghab GCSAR centre",
+  "date": "2017",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "acsad_chickpea_qardaha_2025": {
+  "url": "https://acsad.org/wp-content/uploads/2025/12/J523.pdf",
+  "title": "The Effect of Different Levels of Organic Fertilization and Plant Density on the Growth and Yield of Winter Chickpea in the Qardaha Region",
+  "publisher": "Arab Journal for Arid Environments 18(2), ACSAD; Latakia University authors",
+  "date": "2025",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "tikrit_chickpea_notes": {
+  "url": "https://www.cagr.tu.edu.iq/images/mohadharat%20derasat%20ulya%202025/dawd%20mdb/m6-bqwl.pdf",
+  "title": "محاضرات محاصيل بقول: الحمص",
+  "publisher": "Tikrit University, College of Agriculture (Iraq), lecture notes",
+  "date": "",
+  "type": "neighbour_country",
+  "country": "IQ"
+ },
+ "tikrit_lentil_notes": {
+  "url": "https://cagr.tu.edu.iq/images/mohadharat%20derasat%20ulya%202025/dawd%20mdb/m8-bqwl.docx.pdf",
+  "title": "محاضرات محاصيل بقول: العدس",
+  "publisher": "Tikrit University, College of Agriculture (Iraq), lecture notes",
+  "date": "",
+  "type": "neighbour_country",
+  "country": "IQ"
+ },
+ "icarda_lentil_sowing_1991": {
+  "url": "https://repo.mel.cgiar.org/items/fa945647-0589-4dbb-bbbc-e6597bea2c60/full",
+  "title": "Effect of Sowing Date on the Growth and Yield of Lentil in a Rainfed Mediterranean Environment",
+  "publisher": "Experimental Agriculture 27(2), ICARDA (northern Syria trials)",
+  "date": "1991",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "albaath_grape_sweida_2021": {
+  "url": "https://journal.albaath-univ.edu.sy/index.php/Agri/article/download/69/53/187",
+  "title": "تأثير مستويات التقليم الشتوي في بعض الصفات الفيزيولوجية لصنف العنب الحلواني في ظروف محافظة السويداء",
+  "publisher": "Al-Baath University Journal 43(9)",
+  "date": "2021",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "du_grape_sweida_2018": {
+  "url": "https://journal.damascusuniversity.edu.sy/index.php/agrj/article/view/208/172",
+  "title": "تقييم بعض أصناف العنب التصنيعية المدخلة إلى محافظة السويداء",
+  "publisher": "Damascus University Journal of Agricultural Sciences 34(1), GCSAR authors",
+  "date": "2018",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "acsad_cotton_hasaka_2020": {
+  "url": "https://acsad.org/wp-content/uploads/2024/05/J223.pdf",
+  "title": "تأثير موعد الزراعة وعملية التطويش في بعض الصفات الشكلية والإنتاجية لمحصول القطن في ظروف منطقة الاستقرار الأولى لمحافظة الحسكة",
+  "publisher": "Arab Journal for Arid Environments 13(1), ACSAD; Al-Furat University author",
+  "date": "2020",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "sana_cotton_hasaka_2026": {
+  "url": "https://sana.sy/locals/2614838/",
+  "title": "يوم حقلي في الحسكة يعرّف بمزايا القطن «حلب 90»",
+  "publisher": "SANA",
+  "date": "2026-10-23",
+  "type": "syria_official",
+  "country": "SY"
+ },
+ "enab_citrus_2025": {
+  "url": "https://www.enabbaladi.net/785993/",
+  "title": "مسارات لتحقيق ديمومة إنتاج الحمضيات في الساحل السوري",
+  "publisher": "Enab Baladi, quoting the Ministry citrus office and Latakia and Tartus agriculture directorates",
+  "date": "2025-11-30",
+  "type": "syria_news",
+  "country": "SY"
+ },
+ "tishreen_citrus_latakia_2022": {
+  "url": "https://journal.latakia-univ.edu.sy/index.php/bioscnc/ar/article/download/12183/12057/61997",
+  "title": "الخصائص البيئية والجغرافية المؤثرة في إنتاجية مزارع الحمضيات في محافظة اللاذقية",
+  "publisher": "Tishreen University Journal, Biological Sciences 44(5)",
+  "date": "2022",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "qou_citrus_2011": {
+  "url": "https://qou.edu/ar/sciResearch/pdf/book/citrus_fruits.pdf",
+  "title": "الحمضيات",
+  "publisher": "Al-Quds Open University (Palestine)",
+  "date": "2011",
+  "type": "neighbour_country",
+  "country": "PS"
+ },
+ "sana_apple_sweida_2025": {
+  "url": "https://sana.sy/governorates/alsoaydaa/2217062/",
+  "title": "زراعة السويداء تدعو إلى مكافحة دودة ثمار التفاح في المناطق على ارتفاع أكثر من 1400 متر",
+  "publisher": "SANA, quoting the Suwayda Agriculture Directorate",
+  "date": "2025-05-11",
+  "type": "syria_official",
+  "country": "SY"
+ },
+ "du_fireblight_2021": {
+  "url": "https://agris.fao.org/search/en/records/67598efbc7a957febdfc29eb",
+  "title": "انتشار بكتريا Erwinia amylovora المسببة لمرض اللفحة النارية على أشجار التفاحيات في وسط وجنوب سورية",
+  "publisher": "Damascus University Journal of Agricultural Sciences 34(1) (AGRIS record)",
+  "date": "2021",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "narc_apple_2018": {
+  "url": "https://portal.jordan.gov.jo/OD/files/7271.pdf",
+  "title": "الدليل الفني لإنتاج التفاح في الأردن",
+  "publisher": "NCARE (Jordan) with FAO, REGEP project",
+  "date": "2018",
+  "type": "neighbour_country",
+  "country": "JO"
+ },
+ "narc_cucumber_2018": {
+  "url": "https://portal.jordan.gov.jo/OD/files/7273.pdf",
+  "title": "الدليل الفني لإنتاج خيار البيبي في الأردن",
+  "publisher": "NCARE (Jordan) with FAO, REGEP project",
+  "date": "2018",
+  "type": "neighbour_country",
+  "country": "JO"
+ }
+}

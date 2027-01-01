@@ -1,0 +1,42 @@
+{
+ "id": "cc-chickpea", "crop_ar": "الحمص", "crop_en": "Chickpea", "scientific_name": "Cicer arietinum",
+ "category": "legume", "card_type": "field_crop", "zones": [1, 2], "as_of": "2027-01-01",
+ "summary_syrian": "الحمص الشتوي متل غاب 4 بينزرع بكانون الأول وبيعطي أكتر من الربيعي، بس لازم تنتبه للفحة الأسكوكيتا والذبول.",
+ "sections": {
+  "where": [
+   {"t": "الحمص ثاني البقوليات أهمية في سوريا بعد العدس، ومعظمه بعلي. ذكرت دراسة أن مساحة الحمص البعلي نحو 43,075 هكتاراً والإنتاج نحو 24,426 طناً، وفي حماة نحو 2,769 هكتاراً بمتوسط 369 كغ/هكتار.", "src": ["tishreen_chickpea_hama_2017"], "conf": "medium"},
+   {"t": "مساحة الحمص الشتوي تراجعت في السنوات الأخيرة حسب باحثين من جامعة اللاذقية.", "src": ["acsad_chickpea_qardaha_2025"], "conf": "medium"}
+  ],
+  "varieties": [
+   {"t": "غاب 4 صنف شتوي مصدره مركز بحوث الغاب، وجُرّب في حماة والقرداحة.", "src": ["tishreen_chickpea_hama_2017", "acsad_chickpea_qardaha_2025"], "conf": "high"}
+  ],
+  "planting_time": [
+   {"t": "في محردة غرب حماة أعطت زراعة 10 كانون الأول بكثافة 25 نبات/م² أعلى إنتاج (نحو 2480 كغ/هكتار) مقارنة بزراعة 25 كانون الأول و10 كانون الثاني.", "src": ["tishreen_chickpea_hama_2017"], "conf": "high"},
+   {"t": "إرشاد من العراق: الزراعة الخريفية المبكرة تزيد خطر اللفحة الأسكوكيتية، والربيعية المبكرة تتجنب الصقيع.", "src": ["tikrit_chickpea_notes"], "conf": "medium"}
+  ],
+  "planting_how": [
+   {"t": "في تجربة حماة: بذرتان في الجورة، بعمق نحو 5 سم، والمسافة بين السطور 50 سم. وفي القرداحة زُرع يدوياً بعمق 4–5 سم.", "src": ["tishreen_chickpea_hama_2017", "acsad_chickpea_qardaha_2025"], "conf": "high"},
+   {"t": "في القرداحة (أمطار عالية نحو 1100 ملم) أعطت كثافة 45 نبات/م² مع سماد بقري متخمر أعلى إنتاج، وكلما زاد السماد العضوي زاد الإنتاج.", "src": ["acsad_chickpea_qardaha_2025"], "conf": "medium"},
+   {"t": "إرشاد من العراق: معدل البذار نحو 12–15 كغ للدونم بالبذارة الآلية، والسطور 30–35 سم أفضل من النثر.", "src": ["tikrit_chickpea_notes"], "conf": "medium"}
+  ],
+  "water_fertiliser": [
+   {"t": "الحمص يتحمل الجفاف أكثر من القمح فيناسب البعل، ويثبت الآزوت بالعقد الجذرية لذلك يحتاج آزوتاً قليلاً. التسميد حسب تحليل التربة والإرشاد.", "src": ["tikrit_chickpea_notes"], "conf": "medium"}
+  ],
+  "pests_diseases": [
+   {"t": "اللفحة الأسكوكيتية تنتشر مع البلل المستمر للأوراق ونحو 20 درجة وقد تسبب خسارة حتى 50%، والذبول الفيوزاريومي أوسع الأمراض انتشاراً. الوقاية: بذار سليم، حرق البقايا المصابة، الدورة الزراعية، وأصناف مقاومة.", "src": ["tikrit_chickpea_notes"], "conf": "medium"},
+   {"t": "من الحشرات دودة القرون والمن (ناقل فيروسات) وخنافس البقول في الحقل والمخزن.", "src": ["tikrit_chickpea_notes"], "conf": "medium"}
+  ],
+  "harvest": [
+   {"t": "يُحصد عند اصفرار القرون وجفاف النبات، والتأخير يسبب انفراط القرون. موسم النمو نحو 90–130 يوماً.", "src": ["tikrit_chickpea_notes"], "conf": "medium"}
+  ],
+  "storage": [
+   {"t": "المخازن تحتاج حماية من خنافس البقول. انظر سؤال المجموعة عن أوعية تخزين العدس والحمص.", "src": ["tikrit_chickpea_notes"], "conf": "medium"}
+  ]
+ },
+ "related_qa_ids": ["v2-042"],
+ "images": [
+  {"kind": "field_photo", "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/300642745/original.jpeg", "image_page_url": "https://www.inaturalist.org/observations/173137315", "license": "CC BY-NC-ND 4.0", "creator": "Wa'el Almatni (iNaturalist)", "lat": 32.555369, "lon": 36.754125, "place_name": "السويداء", "country": "SY", "location_source": "gbif_inaturalist_record", "date_taken": "2023-07-15", "location_confidence": "high", "location_badge": "from_syria", "gbif_id": "4416865600", "visual_check": "not_done", "note": "رخصة لا تسمح بالتعديل ولا بالاستخدام التجاري"}
+ ],
+ "flags": [],
+ "gaps": ["لا توجد توصية رسمية سورية مقروءة لمعدل البذار بالكيلو."]
+}
