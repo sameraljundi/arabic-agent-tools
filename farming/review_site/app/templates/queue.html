@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+{% block title %}الرسائل الواردة{% endblock %}
+{% block content %}
+<h1>الرسائل الواردة من الزوار</h1>
+{% if done %}<p class="notice">تم الحفظ.</p>{% endif %}
+<nav class="seg" aria-label="الحالة">
+  {% for s, label in FB_STATUS_LABELS.items() %}<a href="/queue?status={{ s }}" {% if filters.status == s %}aria-current="page"{% endif %}>{{ label }} ({{ counts[s] }})</a>{% endfor %}
+  <a href="/queue?status=all" {% if filters.status == 'all' %}aria-current="page"{% endif %}>الكل</a>
+</nav>
+<form class="card filters" method="get" action="/queue">
+  <input type="hidden" name="status" value="{{ filters.status }}">
+  <div><label for="target">القسم</label><select id="target" name="target"><option value="">الكل</option>
+    {% for k, l in FB_TARGET_LABELS.items() %}<option value="{{ k }}" {% if filters.target == k %}selected{% endif %}>{{ l }}</option>{% endfor %}</select></div>
+  <div><label for="kind">النوع</label><select id="kind" name="kind"><option value="">الكل</option>
+    {% for k, l in FB_KIND_LABELS.items() %}<option value="{{ k }}" {% if filters.kind == k %}selected{% endif %}>{{ l }}</option>{% endfor %}</select></div>
+  <div><button class="btn">تصفية</button></div>
+</form>
+<p class="muted">لا يظهر شيء للناس قبل أن تقبله. عند القبول يمكنك تعديل النص الذي سيُنشر. تصحيحات أجوبة السلامة تحتاج موافقة مراجع ثانٍ بعد القبول.</p>
+{% set pending_confirms = rows | selectattr('kind', 'equalto', 'confirm') | selectattr('status', 'equalto', 'pending') | list %}
+{% if pending_confirms|length > 1 %}
+<form class="card" method="post" action="/queue/confirms/accept-all">
+  <input type="hidden" name="csrf" value="{{ csrf }}">
+  <p>{{ pending_confirms|length }} تأكيداً بضغطة واحدة بانتظارك. راجع القائمة أدناه، ثم:</p>
+  <button class="btn">قبول كل التأكيدات المعلّقة</button>
+</form>
+{% endif %}
+
+{% for f in rows %}{% set i = info[f.id] %}{% set ag = agrees(f) %}{% set dg = disagrees(f) %}
+<div class="card qitem {% if f.kind == 'confirm' %}compact{% endif %}" id="fb-{{ f.id }}">
+  <div class="row-tags">
+    <span class="tag {% if f.kind == 'correction' %}time{% endif %}">{{ FB_KIND_LABELS[f.kind] }}</span>
+    <span class="tag">{{ FB_TARGET_LABELS.get(f.target_type, f.target_type) }}</span>
+    {% if i.safety %}<span class="tag safety">سلامة</span>{% endif %}
+    <span class="badge b-{{ 'ok' if f.status == 'accepted' else 'bad' if f.status == 'rejected' else 'pending' }}">{{ FB_STATUS_LABELS[f.status] }}</span>
+    {% if f.status == 'accepted' and not published(f) %}<span class="badge b-partial">{% if i.stale %}النص تغيّر بعدها{% else %}تنتظر موافقة مراجع ثانٍ{% endif %}</span>{% endif %}
+    {% if i.stale and f.status == 'pending' %}<span class="badge b-warn">أُرسلت على نسخة أقدم</span>{% endif %}
+    <span class="muted">#{{ f.id }} · {{ f.created_at | dt }}</span>
+  </div>
+  <div><b>{% if i.public %}<a href="{{ i.public }}" target="_blank">{{ i.title[:140] }}</a>{% else %}{{ i.title }}{% endif %}</b>{% if i.review %} · <a class="muted" href="{{ i.review }}">صفحة المراجعة</a>{% endif %}</div>
+  {% if f.kind != 'confirm' %}
+    {% if f.original_text %}<details><summary class="muted">النص الذي رآه الزائر</summary><div class="answer quote-box">{{ f.original_text }}</div></details>{% endif %}
+    {% if f.reason %}<p><span class="tag">{{ REASON_LABELS.get(f.reason, f.reason) }}</span></p>{% endif %}
+    {% if f.message %}<p class="answer"><b>{{ 'التعليق' if f.kind == 'comment' else 'الشرح' }}:</b> {{ f.message }}</p>{% endif %}
+    {% if f.suggested_text %}<div><b>النص المقترح:</b><div class="answer quote-box sugg">{{ f.suggested_text }}</div></div>{% endif %}
+    {% if f.kind == 'suggestion' %}{% set p = payload(f) %}
+      <dl class="facts"><dt>النوع</dt><dd>{{ 'جهة' if p.kind == 'organisation' else 'مجموعة بيانات' }}</dd><dt>الاسم</dt><dd class="ltr-auto">{{ p.name }}</dd>
+        <dt>الرابط</dt><dd class="ltr">{{ p.url }}</dd>{% if p.publisher %}<dt>الناشر</dt><dd>{{ p.publisher }}</dd>{% endif %}{% if p.license %}<dt>الترخيص</dt><dd>{{ p.license }}</dd>{% endif %}</dl>
+      <p class="muted">الرابط لم يُفتح تلقائياً. انسخه وافتحه بنفسك إن أردت التحقق.</p>
+    {% endif %}
+    {% if f.source %}<p class="muted">المصدر: <span class="ltr-auto">{{ f.source }}</span></p>{% endif %}
+  {% endif %}
+  <p class="muted">من: {{ ROLE_LABELS.get(f.role, 'زائر') }}{% if f.name %} · {{ f.name }}{% endif %}
+    {% if f.decided_by %} · {{ FB_STATUS_LABELS[f.status] }} بواسطة {{ reviewers[f.decided_by].name if f.decided_by in reviewers else f.decided_by }} {{ f.decided_at | dt }}{% endif %}
+    {% if ag or dg %} · موافقون: {{ ag|length }}، غير موافقين: {{ dg|length }}{% endif %}</p>
+  {% if f.decision_note %}<p class="muted">ملاحظة المراجع: {{ f.decision_note }}</p>{% endif %}
+  {% if f.status == 'accepted' and f.final_text %}<div><b>النص المنشور:</b><div class="answer quote-box">{{ f.final_text }}</div></div>{% endif %}
+
+  {% if f.status == 'pending' %}
+  <form method="post" action="/queue/{{ f.id }}/decide" class="decide">
+    <input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="back" value="/queue?status=pending#fb-{{ f.id }}">
+    {% if f.kind in ('correction', 'comment', 'suggestion') %}
+      <label for="ft-{{ f.id }}">{% if f.kind == 'correction' %}النص الذي سيُنشر إذا قبلت (عدّله إن لزم){% elif f.kind == 'comment' %}التعليق الذي سيُنشر{% else %}الوصف الذي سيُنشر{% endif %}</label>
+      <textarea id="ft-{{ f.id }}" name="final_text" class="short">{{ f.suggested_text or (f.message if f.kind != 'correction' else '') }}</textarea>
+    {% endif %}
+    {% if f.kind != 'confirm' %}<input type="text" name="note" placeholder="ملاحظة داخلية (اختياري، لا تُنشر)">{% endif %}
+    <div class="decide-btns">
+      <button class="btn ok" name="action" value="accept">✓ قبول</button>
+      <button class="btn danger" name="action" value="reject">✗ رفض</button>
+    </div>
+  </form>
+  {% else %}
+  <div class="decide-btns">
+    {% if f.kind == 'correction' %}
+    <form method="post" action="/queue/{{ f.id }}/vote"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="back" value="/queue?status={{ filters.status }}#fb-{{ f.id }}">
+      <button class="btn small ok" name="vote" value="agree">أوافق على هذا القرار</button> <button class="btn small secondary" name="vote" value="disagree">لا أوافق</button></form>
+    {% endif %}
+    <form method="post" action="/queue/{{ f.id }}/decide"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="back" value="/queue?status={{ filters.status }}#fb-{{ f.id }}">
+      <button class="btn small secondary" name="action" value="reopen">إعادة فتح</button></form>
+  </div>
+  {% endif %}
+</div>
+{% else %}
+<div class="card"><p>لا توجد رسائل هنا. 🎉</p></div>
+{% endfor %}
+<p class="muted">{% if me.is_admin %}تصدير كل الرسائل: <a href="/admin/feedback.csv">CSV</a> · <a href="/admin/feedback.jsonl">JSONL</a>{% endif %}</p>
+{% endblock %}

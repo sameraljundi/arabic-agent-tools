@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}{{ meta.title }}{% endblock %}
+{% block content %}
+<p class="crumbs"><a href="/guides">← الأدلة</a></p>
+<h1>{{ meta.title }}</h1>
+<p class="muted">{{ meta.blurb }}</p>
+<div class="actionbar">
+  <a class="btn big fix" href="/guides/{{ slug }}/fix">✎ فيه خطأ</a>
+  <a class="btn big secondary" href="/guides/{{ slug }}/fix?mode=comment">💬 تعليق</a>
+</div>
+{% if corrections or comments %}
+<div class="card notice"><h2>ملاحظات مقبولة من القرّاء</h2>
+  {% for c in corrections + comments %}<div class="k-item"><p class="answer ltr-auto">{{ c.final_text or c.suggested_text or c.message }}</p><div class="muted">{{ c.decided_at | dt }}</div></div>{% endfor %}
+</div>
+{% endif %}
+<article class="card doc" dir="auto">{% if body %}{{ body | safe }}{% else %}<p>تعذّر تحميل هذه الصفحة الآن. حاول لاحقاً.</p>{% endif %}</article>
+{% endblock %}

@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}الصور{% endblock %}
+{% block content %}
+<h1>الصور <span class="muted">({{ shots|length }})</span></h1>
+<p class="muted">صور مرفقة بالأسئلة وبطاقات المحاصيل. اضغط على الصورة لفتح مصدرها، وعلى العنوان لفتح السؤال وتصحيحه إن كانت الصورة خاطئة.</p>
+<div class="chips-links scroll">
+  <a class="chip-link {% if not where %}on{% endif %}" href="/photos">الكل</a>
+  {% for l in locs %}<a class="chip-link {% if where == l %}on{% endif %}" href="/photos?where={{ l }}">{{ LOCATION_LABELS[l] }}</a>{% endfor %}
+</div>
+<div class="gallery">
+{% for s in shots %}{% set img = s.img %}
+  <div class="card shot">
+    {% include "_photo.html" %}
+    <a href="{{ s.href }}">{{ s.label[:90] }}</a>
+  </div>
+{% else %}<div class="card">لا توجد صور.</div>{% endfor %}
+</div>
+
+{% if summary %}
+<details class="card"><summary><b>بنك الصور للتدريب: عدد الصور لكل نوع</b> ({{ summary|length }} نوعاً)</summary>
+  <p class="muted">صور من iNaturalist لم يفحصها مختص بعد. <a href="/guides/image-bank">اقرأ عن بنك الصور</a>.</p>
+  <div class="table-wrap"><table>
+    <tr><th>المجموعة</th><th>النوع</th><th>سوريا</th><th>الجولان السوري</th><th>دول مجاورة</th><th>يسمح بالاستخدام التجاري</th></tr>
+    {% for r in summary %}<tr><td class="ltr">{{ r.group }}</td><td class="ltr"><i>{{ r.taxon }}</i></td><td>{{ r.photos_syria }}</td><td>{{ r.photos_golan }}</td><td>{{ r.photos_neighbours }}</td><td>{{ r.photos_commercial_use_ok }}</td></tr>{% endfor %}
+  </table></div>
+</details>
+{% endif %}
+{% endblock %}

@@ -154,3 +154,70 @@ class CardItemReview(Base):
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now)
 
     reviewer: Mapped[Reviewer] = relationship()
+
+
+class CatalogueItem(Base):
+    """A dataset or organisation from the landscape catalogue (farming/landscape/*.jsonl), or one a
+    visitor suggested and a reviewer accepted. Shown on the open /data pages."""
+
+    __tablename__ = "catalogue_items"
+
+    id: Mapped[str] = mapped_column(String(120), primary_key=True)
+    kind: Mapped[str] = mapped_column(String(20), index=True)  # dataset | organisation
+    name: Mapped[str] = mapped_column(String(500), default="")
+    url: Mapped[str] = mapped_column(Text, default="")
+    category: Mapped[str] = mapped_column(String(200), default="")
+    raw_json: Mapped[str] = mapped_column(Text, default="{}")
+    content_hash: Mapped[str] = mapped_column(String(64), default="")
+    source_file: Mapped[str] = mapped_column(String(300), default="")
+    community: Mapped[bool] = mapped_column(Boolean, default=False)  # added from an accepted suggestion
+    imported_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now)
+    updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now)
+
+
+class Feedback(Base):
+    """Something a member of the public sent from the open pages: a one-tap confirmation, a
+    correction, a comment, or a suggested new dataset/organisation. Nothing here is shown publicly
+    until a signed-in reviewer accepts it (safety-critical answers also need a second reviewer)."""
+
+    __tablename__ = "public_feedback"
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    target_type: Mapped[str] = mapped_column(String(20), index=True)  # entry | card | catalogue | new
+    target_id: Mapped[str] = mapped_column(String(200), default="", index=True)
+    item_id: Mapped[str] = mapped_column(String(200), default="")  # crop-card fact id, if any
+    kind: Mapped[str] = mapped_column(String(20), index=True)  # confirm | correction | comment | suggestion
+    reason: Mapped[str] = mapped_column(String(40), default="")
+    message: Mapped[str] = mapped_column(Text, default="")
+    suggested_text: Mapped[str] = mapped_column(Text, default="")
+    source: Mapped[str] = mapped_column(Text, default="")
+    name: Mapped[str] = mapped_column(String(200), default="")
+    role: Mapped[str] = mapped_column(String(60), default="")
+    original_text: Mapped[str] = mapped_column(Text, default="")  # what the visitor saw
+    content_hash: Mapped[str] = mapped_column(String(64), default="")  # version it was sent on
+    payload_json: Mapped[str] = mapped_column(Text, default="{}")  # suggested dataset fields
+    status: Mapped[str] = mapped_column(String(20), default="pending", index=True)  # pending | accepted | rejected
+    final_text: Mapped[str] = mapped_column(Text, default="")
+    decided_by: Mapped[int | None] = mapped_column(ForeignKey("reviewers.id"), nullable=True)
+    decision_note: Mapped[str] = mapped_column(Text, default="")
+    decided_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now, index=True)
+
+    decider: Mapped[Reviewer | None] = relationship()
+    votes: Mapped[list["FeedbackVote"]] = relationship(back_populates="feedback", cascade="all, delete-orphan")
+
+
+class FeedbackVote(Base):
+    """A reviewer agreeing or disagreeing with a piece of public feedback (a second opinion)."""
+
+    __tablename__ = "public_feedback_votes"
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    feedback_id: Mapped[int] = mapped_column(ForeignKey("public_feedback.id", ondelete="CASCADE"), index=True)
+    reviewer_id: Mapped[int] = mapped_column(ForeignKey("reviewers.id"), index=True)
+    vote: Mapped[str] = mapped_column(String(20))  # agree | disagree
+    comment: Mapped[str] = mapped_column(Text, default="")
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now)
+
+    feedback: Mapped[Feedback] = relationship(back_populates="votes")
+    reviewer: Mapped[Reviewer] = relationship()

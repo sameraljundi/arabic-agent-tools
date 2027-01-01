@@ -1,0 +1,8 @@
+<figure class="img-item">
+  <a href="{{ img.source_page_url or img.original_url or img.url }}" target="_blank" rel="noopener noreferrer nofollow"><img src="{{ img.url }}" alt="{{ img.shows_ar or img.shows or 'صورة' }}" loading="lazy" referrerpolicy="no-referrer"></a>
+  <figcaption>
+    <span class="tag loc-{{ img.location_status }}">{{ img.location_label }}</span>
+    {% if img.shows_ar %}<b>{{ img.shows_ar }}</b>{% elif img.shows %}<span class="ltr">{{ img.shows }}</span>{% endif %}
+    <div class="muted">{% if img.locality %}{{ img.locality }}{% if img.region %}، {{ img.region }}{% endif %} · {% endif %}{% if img.date_taken %}<span class="ltr">{{ img.date_taken }}</span> · {% endif %}الصورة: {{ img.author or img.attribution }}{% if img.license %} · <span class="ltr">{{ img.license }}</span>{% endif %}</div>
+  </figcaption>
+</figure>

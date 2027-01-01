@@ -22,8 +22,12 @@ from .auth import (LoginRequired, check_csrf, csrf_token, current_admin, current
 from .db import get_db, init_engine, SessionLocal
 from . import cards as cc
 from . import items as it
+from . import catalogue as cat
+from . import feedback as fbk
+from . import public
 from .importer import extra_fields, import_lines
-from .models import AgentKey, AgentNote, CardItemReview, CropCard, Entry, ItemReview, Review, Reviewer, now
+from .models import (AgentKey, AgentNote, CardItemReview, CatalogueItem, CropCard, Entry, Feedback, FeedbackVote,
+                     ItemReview, Review, Reviewer, now)
 
 BASE_DIR = Path(__file__).resolve().parent
 PAGE_SIZE = 20
@@ -62,22 +66,29 @@ def create_app(database_url: str | None = None) -> FastAPI:
         CARD_SOURCE_TYPE_LABELS=cc.CARD_SOURCE_TYPE_LABELS_AR, CONF_LABELS=cc.CONF_LABELS_AR,
     )
     templates.env.filters["dt"] = lambda d: d.strftime("%Y-%m-%d %H:%M") if d else ""
+    templates.env.globals.update(
+        FB_KIND_LABELS=fbk.KIND_LABELS_AR, FB_STATUS_LABELS=fbk.STATUS_LABELS_AR, FB_TARGET_LABELS=fbk.TARGET_LABELS_AR,
+        ROLE_LABELS=fbk.ROLES_AR, REASON_LABELS={**fbk.REASONS_QA, **fbk.REASONS_DATA},
+        PUBLIC_INDEXING=os.environ.get("PUBLIC_INDEXING", "").lower() in ("1", "true", "yes"),
+    )
 
     def render(request: Request, name: str, ctx: dict | None = None, status_code: int = 200):
         ctx = dict(ctx or {})
         ctx.setdefault("me", None)
+        ctx.setdefault("public", False)
         ctx["csrf"] = csrf_token(request)
+        if ctx["me"] is not None:
+            with SessionLocal() as db_:
+                ctx["queue_pending"] = fbk.pending_count(db_)
         return templates.TemplateResponse(request, name, ctx, status_code=status_code)
+
+    public.register(app, render, secret)
 
     @app.exception_handler(LoginRequired)
     async def _login_required(request: Request, exc: LoginRequired):
         return RedirectResponse("/login", status_code=303)
 
     # ---------------------------------------------------------------- sign-in
-    @app.get("/", include_in_schema=False)
-    def home(request: Request):
-        return RedirectResponse("/entries" if request.session.get("reviewer_id") else "/login", 303)
-
     @app.get("/login", response_class=HTMLResponse, include_in_schema=False)
     def login_page(request: Request, code: str = ""):
         # The code from an invite link is only pre-filled; signing in needs a tap (POST),
@@ -100,7 +111,7 @@ def create_app(database_url: str | None = None) -> FastAPI:
     def logout(request: Request, csrf: str = Form("")):
         check_csrf(request, csrf)
         request.session.clear()
-        return RedirectResponse("/login", status_code=303)
+        return RedirectResponse("/", status_code=303)
 
     # ---------------------------------------------------------------- entries
     @app.get("/entries", response_class=HTMLResponse, include_in_schema=False)
@@ -183,6 +194,9 @@ def create_app(database_url: str | None = None) -> FastAPI:
             notes=sorted(entry.notes, key=lambda n: n.created_at, reverse=True),
             note_sources=lambda n: json.loads(n.sources_json or "[]"),
             saved=bool(saved), next_id=next_id,
+            public_feedback=db.scalars(select(Feedback).where(Feedback.target_type == "entry",
+                                                              Feedback.target_id == entry.id)
+                                       .order_by(Feedback.created_at.desc())).all(),
         ))
 
     @app.post("/entries/{entry_id}/review", include_in_schema=False)
@@ -303,6 +317,112 @@ def create_app(database_url: str | None = None) -> FastAPI:
         ids = db.scalars(select(Entry.id).order_by(Entry.safety_critical.desc(), Entry.id)).all()
         todo = [i for i in ids if i not in reviewed and i != after_id]
         return todo[0] if todo else None
+
+    # ---------------------------------------------------- open feedback queue
+    def _target_info(db: Session, fb: Feedback) -> dict:
+        """Where a piece of feedback points, for the queue: title, public link, reviewer link."""
+        if fb.target_type == "entry":
+            e = db.get(Entry, fb.target_id)
+            return {"title": e.question if e else fb.target_id, "public": f"/q/{fb.target_id}",
+                    "review": f"/entries/{fb.target_id}", "safety": bool(e and e.safety_critical),
+                    "stale": bool(e and fb.content_hash and fb.content_hash != e.content_hash)}
+        if fb.target_type == "card":
+            c = db.get(CropCard, fb.target_id)
+            facts = {f["id"] for f in cc.facts_of(cc.card_record(c))} if c else set()
+            return {"title": f"بطاقة {c.crop_ar}" if c else fb.target_id,
+                    "public": f"/crops/{fb.target_id}" + (f"#fact-{fb.item_id}" if fb.item_id else ""),
+                    "review": f"/cards/{fb.target_id}", "safety": False,
+                    "stale": bool(fb.item_id and fb.item_id not in facts)}
+        if fb.target_type == "catalogue":
+            ci = db.get(CatalogueItem, fb.target_id)
+            return {"title": ci.name if ci else fb.target_id, "public": f"/data/{fb.target_id}", "review": "",
+                    "safety": False, "stale": bool(ci and fb.content_hash and fb.content_hash != ci.content_hash)}
+        if fb.target_type == "page":
+            return {"title": public.PAGES.get(fb.target_id, {}).get("title", fb.target_id),
+                    "public": f"/guides/{fb.target_id}", "review": "", "safety": False, "stale": False}
+        return {"title": "مصدر جديد مقترح", "public": "", "review": "", "safety": False, "stale": False}
+
+    @app.get("/queue", response_class=HTMLResponse, include_in_schema=False)
+    def queue(request: Request, status: str = "pending", target: str = "", kind: str = "", done: int = 0,
+              me: Reviewer = Depends(current_reviewer), db: Session = Depends(get_db)):
+        stmt = select(Feedback)
+        if status in fbk.STATUSES:
+            stmt = stmt.where(Feedback.status == status)
+        if target in fbk.TARGET_TYPES:
+            stmt = stmt.where(Feedback.target_type == target)
+        if kind in fbk.KINDS:
+            stmt = stmt.where(Feedback.kind == kind)
+        rows = db.scalars(stmt.order_by(Feedback.created_at.desc(), Feedback.id.desc()).limit(300)).all()
+        # Text feedback first; confirmations are grouped after it.
+        rows = sorted(rows, key=lambda f: (f.kind == "confirm",))
+        counts = {s: len(db.scalars(select(Feedback.id).where(Feedback.status == s)).all()) for s in fbk.STATUSES}
+        return render(request, "queue.html", dict(
+            me=me, rows=rows, info={f.id: _target_info(db, f) for f in rows}, counts=counts,
+            filters=dict(status=status, target=target, kind=kind), done=bool(done),
+            payload=lambda f: json.loads(f.payload_json or "{}"),
+            agrees=lambda f: fbk.agree_votes(f), disagrees=lambda f: fbk.disagree_votes(f),
+            needs_second=lambda f: fbk.needs_second(f, db), published=lambda f: fbk.is_published(f, db),
+            reviewers={r.id: r for r in db.scalars(select(Reviewer))},
+        ))
+
+    @app.post("/queue/{fb_id}/decide", include_in_schema=False)
+    def queue_decide(request: Request, fb_id: int, action: str = Form(...), final_text: str = Form(""),
+                     note: str = Form(""), csrf: str = Form(""), back: str = Form(""),
+                     me: Reviewer = Depends(current_reviewer), db: Session = Depends(get_db)):
+        check_csrf(request, csrf)
+        fb = db.get(Feedback, fb_id) or _404()
+        if action not in ("accept", "reject", "reopen"):
+            raise HTTPException(400, "إجراء غير معروف")
+        if action == "reopen":
+            fb.status, fb.decided_by, fb.decided_at = "pending", None, None
+        else:
+            fb.status = "accepted" if action == "accept" else "rejected"
+            fb.decided_by, fb.decided_at = me.id, now()
+            fb.decision_note = note.strip()[:MAX_TEXT]
+            if action == "accept":
+                final_text = final_text.strip()[:MAX_TEXT]
+                if fb.kind == "correction" and fb.target_type == "entry" and not final_text and not fb.suggested_text:
+                    raise HTTPException(400, "اكتب نص الجواب المصحّح قبل القبول، أو ارفض الاقتراح")
+                fb.final_text = final_text if fb.kind in ("correction", "comment") else ""
+                if fb.kind == "suggestion":
+                    _publish_suggestion(db, fb)
+        db.commit()
+        return RedirectResponse(_safe_back(back) or "/queue?done=1", status_code=303)
+
+    @app.post("/queue/confirms/accept-all", include_in_schema=False)
+    def queue_accept_confirms(request: Request, csrf: str = Form(""), me: Reviewer = Depends(current_reviewer),
+                              db: Session = Depends(get_db)):
+        check_csrf(request, csrf)
+        for fb in db.scalars(select(Feedback).where(Feedback.status == "pending", Feedback.kind == "confirm")):
+            fb.status, fb.decided_by, fb.decided_at = "accepted", me.id, now()
+        db.commit()
+        return RedirectResponse("/queue?done=1", status_code=303)
+
+    @app.post("/queue/{fb_id}/vote", include_in_schema=False)
+    def queue_vote(request: Request, fb_id: int, vote: str = Form(...), comment: str = Form(""),
+                   csrf: str = Form(""), back: str = Form(""),
+                   me: Reviewer = Depends(current_reviewer), db: Session = Depends(get_db)):
+        check_csrf(request, csrf)
+        fb = db.get(Feedback, fb_id) or _404()
+        if vote not in fbk.VOTES:
+            raise HTTPException(400, "اختر: أوافق أو لا أوافق")
+        db.add(FeedbackVote(feedback_id=fb.id, reviewer_id=me.id, vote=vote, comment=comment.strip()[:MAX_TEXT]))
+        db.commit()
+        return RedirectResponse(_safe_back(back) or "/queue?done=1", status_code=303)
+
+    def _publish_suggestion(db: Session, fb: Feedback):
+        p = json.loads(fb.payload_json or "{}")
+        kind = p.get("kind") if p.get("kind") in cat.KINDS else "dataset"
+        rec = {"name": p.get("name", ""), "url": p.get("url", ""), "publisher": p.get("publisher", ""),
+               "license": p.get("license", ""), "category": p.get("category", "other") or "other",
+               "contents": fb.final_text or p.get("description", ""), "suggested_by_role": fbk.ROLES_AR.get(fb.role, ""),
+               "accepted_feedback_id": fb.id}
+        if kind == "organisation":
+            rec = {"name": rec["name"], "website": rec["url"], "type": p.get("publisher", ""),
+                   "what_they_do_in_syrian_farming": rec["contents"], "accepted_feedback_id": fb.id}
+        if rec["name"]:
+            cat.upsert(db, kind, rec, source_file="public suggestion", community=True)
+            fb.target_id = cat.item_id(kind, rec["name"])
 
     # -------------------------------------------------------------- dashboard
     @app.get("/dashboard", response_class=HTMLResponse, include_in_schema=False)
@@ -455,6 +575,30 @@ def create_app(database_url: str | None = None) -> FastAPI:
                             headers={"Content-Disposition": f'attachment; filename="reviewed_{status or "all"}.csv"'})
         raise HTTPException(404)
 
+    @app.get("/admin/feedback.{fmt}", include_in_schema=False)
+    def admin_feedback_export(fmt: str, me: Reviewer = Depends(current_admin), db: Session = Depends(get_db)):
+        rows = feedback_rows(db)
+        if fmt == "jsonl":
+            body = "\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + ("\n" if rows else "")
+            return Response(body, media_type="application/x-ndjson; charset=utf-8",
+                            headers={"Content-Disposition": 'attachment; filename="public_feedback.jsonl"'})
+        if fmt == "csv":
+            buf = io.StringIO()
+            buf.write("\ufeff")
+            cols = ["id", "target_type", "target_id", "item_id", "kind", "reason", "status", "published", "message",
+                    "suggested_text", "final_text", "source", "name", "role", "original_text", "decided_by",
+                    "decision_note", "decided_at", "created_at", "payload", "votes"]
+            w = csv.DictWriter(buf, fieldnames=cols)
+            w.writeheader()
+            for r in rows:
+                flat = {k: r.get(k, "") for k in cols}
+                flat["payload"] = json.dumps(r["payload"], ensure_ascii=False)
+                flat["votes"] = json.dumps(r["votes"], ensure_ascii=False)
+                w.writerow(flat)
+            return Response(buf.getvalue(), media_type="text/csv; charset=utf-8",
+                            headers={"Content-Disposition": 'attachment; filename="public_feedback.csv"'})
+        raise HTTPException(404)
+
     # -------------------------------------------------------------------- API
     @app.get("/api/health", tags=["meta"])
     def health():
@@ -558,6 +702,31 @@ def _note_json(n: AgentNote) -> dict:
             "created_at": n.created_at.isoformat() if n.created_at else None}
 
 
+def _safe_back(back: str) -> str:
+    """Only same-site paths are followed after a form."""
+    back = (back or "").strip()
+    return back if back.startswith("/") and not back.startswith("//") and "\\" not in back else ""
+
+
+def feedback_rows(db: Session) -> list[dict]:
+    reviewers = {r.id: r.name for r in db.scalars(select(Reviewer))}
+    out = []
+    for f in db.scalars(select(Feedback).order_by(Feedback.id)):
+        out.append({
+            "id": f.id, "target_type": f.target_type, "target_id": f.target_id, "item_id": f.item_id, "kind": f.kind,
+            "reason": f.reason, "message": f.message, "suggested_text": f.suggested_text, "source": f.source,
+            "name": f.name, "role": f.role, "original_text": f.original_text, "status": f.status,
+            "published": fbk.is_published(f, db), "final_text": f.final_text,
+            "decided_by": reviewers.get(f.decided_by, ""), "decision_note": f.decision_note,
+            "decided_at": f.decided_at.isoformat() if f.decided_at else None,
+            "created_at": f.created_at.isoformat() if f.created_at else None,
+            "payload": json.loads(f.payload_json or "{}"),
+            "votes": [{"reviewer": reviewers.get(v.reviewer_id, ""), "vote": v.vote, "comment": v.comment}
+                      for v in f.votes],
+        })
+    return out
+
+
 def export_rows(db: Session, status: str = "") -> list[dict]:
     statuses = st.all_statuses(db)
     reviewers = {r.id: r for r in db.scalars(select(Reviewer))}
@@ -641,8 +810,12 @@ def _auto_import(list_file: Path = AUTO_IMPORT_LIST):
             continue
         name, lines = got
         is_cards = "crop_cards" in spec or '"sections"' in (lines[0] if lines else "")
+        is_catalogue = "landscape/" in spec
         with SessionLocal() as db:
-            result = import_cards(db, lines, name) if is_cards else import_lines(db, lines, name)
+            if is_catalogue:
+                result = cat.import_catalogue(db, lines, name)
+            else:
+                result = import_cards(db, lines, name) if is_cards else import_lines(db, lines, name)
         print(f"auto-import {name}: {result.summary()}", flush=True)
 
 

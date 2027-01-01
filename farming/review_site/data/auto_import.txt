@@ -2,3 +2,6 @@
 # same file on GitHub (used if the host only has the review_site folder). Unchanged records are left alone.
 ../qa/v3_1/syrian_farming_qa_v3_1.jsonl | https://raw.githubusercontent.com/sameraljundi/arabic-agent-tools/main/farming/qa/v3_1/syrian_farming_qa_v3_1.jsonl
 ../crop_cards/syrian_crop_cards_v1.jsonl | https://raw.githubusercontent.com/sameraljundi/arabic-agent-tools/main/farming/crop_cards/syrian_crop_cards_v1.jsonl
+../landscape/datasets_catalogue.jsonl | https://raw.githubusercontent.com/sameraljundi/arabic-agent-tools/main/farming/landscape/datasets_catalogue.jsonl
+../landscape/organisations_map.jsonl | https://raw.githubusercontent.com/sameraljundi/arabic-agent-tools/main/farming/landscape/organisations_map.jsonl
+../landscape/reviewer_reference_shelf.jsonl | https://raw.githubusercontent.com/sameraljundi/arabic-agent-tools/main/farming/landscape/reviewer_reference_shelf.jsonl

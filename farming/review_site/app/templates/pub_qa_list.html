@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}الأسئلة والأجوبة{% endblock %}
+{% block content %}
+<h1>الأسئلة والأجوبة <span class="muted">({{ total }})</span></h1>
+<form class="search" method="get" action="/q" role="search">
+  <label for="q" class="sr">ابحث</label>
+  <input type="search" id="q" name="q" value="{{ filters.q }}" placeholder="ابحث في الأسئلة والأجوبة" enterkeyhint="search">
+  {% if filters.topic %}<input type="hidden" name="topic" value="{{ filters.topic }}">{% endif %}
+  <button class="btn">بحث</button>
+</form>
+<div class="chips-links scroll">
+  <a class="chip-link {% if not filters.topic and not filters.safety %}on{% endif %}" href="/q{% if filters.q %}?q={{ filters.q | urlencode }}{% endif %}">الكل</a>
+  <a class="chip-link danger {% if filters.safety == 'yes' %}on{% endif %}" href="/q?safety=yes">⚠️ السلامة</a>
+  {% for t in topics %}<a class="chip-link {% if filters.topic == t %}on{% endif %}" href="/q?topic={{ t | urlencode }}">{{ t }}</a>{% endfor %}
+</div>
+{% for e in entries %}{% set ps = PUBLIC_STATUS[statuses[e.id].status] %}
+<a class="card list-item" href="/q/{{ e.id | urlencode }}">
+  <div class="row-tags">
+    {% if e.safety_critical %}<span class="tag safety">⚠️ سلامة</span>{% endif %}
+    <span class="badge b-{{ ps[1] }}">{{ ps[0] }}</span>
+    {% if e.topic %}<span class="tag">{{ e.topic }}</span>{% endif %}
+  </div>
+  <div class="q">{{ e.question }}</div>
+  <div class="muted clamp">{{ e.answer[:160] }}{% if e.answer|length > 160 %}…{% endif %}</div>
+</a>
+{% else %}
+<div class="card"><p>لا توجد أسئلة تطابق البحث. جرّب كلمة أخرى أو <a href="/q">اعرض الكل</a>.</p></div>
+{% endfor %}
+{% include "_pager.html" %}
+{% endblock %}

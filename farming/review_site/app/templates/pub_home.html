@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}الرئيسية{% endblock %}
+{% block content %}
+<section class="hero">
+  <h1>أجوبة زراعية للمزارع السوري، يصحّحها أهل الخبرة</h1>
+  <p>اقرأ الأسئلة والأجوبة وبطاقات المحاصيل. إذا كان الجواب صحيحاً اضغط <b>«صحيح»</b>، وإذا وجدت خطأ اضغط <b>«فيه خطأ»</b> واكتب سطراً واحداً.</p>
+  <form class="search" method="get" action="/q" role="search">
+    <label for="home-q" class="sr">ابحث</label>
+    <input type="search" id="home-q" name="q" placeholder="ابحث: صدأ القمح، الزيتون، الأغنام…" enterkeyhint="search">
+    <button class="btn">بحث</button>
+  </form>
+</section>
+
+<div class="tiles">
+  <a class="tile" href="/q"><span class="ico">💬</span><b>الأسئلة والأجوبة</b><span>{{ n_entries }} سؤالاً، منها {{ n_safety }} تخص السلامة</span></a>
+  <a class="tile" href="/crops"><span class="ico">🌱</span><b>المحاصيل والأشجار</b><span>{{ n_cards }} بطاقة: متى وكيف تزرع</span></a>
+  <a class="tile" href="/photos"><span class="ico">📷</span><b>الصور</b><span>صور من سوريا مع مصدرها وترخيصها</span></a>
+  <a class="tile" href="/data"><span class="ico">🗂️</span><b>البيانات والجهات</b><span>{{ n_datasets }} مجموعة بيانات و{{ n_orgs }} جهة</span></a>
+  <a class="tile" href="/guides"><span class="ico">🛰️</span><b>أدلة</b><span>خرائط الأقمار الصناعية وبنك الصور</span></a>
+  <a class="tile accent" href="/data/new"><span class="ico">➕</span><b>اقترح مصدراً جديداً</b><span>تعرف مجموعة بيانات أو جهة مفيدة؟</span></a>
+</div>
+
+<div class="card how">
+  <h2>كيف تساعد في دقيقة</h2>
+  <ol class="steps">
+    <li><b>اقرأ</b> سؤالاً أو بطاقة تعرف موضوعها.</li>
+    <li><b>اضغط «صحيح»</b> إذا كان الكلام صحيحاً، أو <b>«فيه خطأ»</b> واكتب التصحيح.</li>
+    <li><b>يراجعه مختص</b> (مهندس زراعي أو طبيب بيطري) قبل أن يظهر للناس.</li>
+  </ol>
+  <p class="muted">حتى الآن اعتمد المختصون {{ n_approved }} جواباً، وقبلوا {{ accepted }} رسالة من الزوار.</p>
+</div>
+
+{% if topics %}
+<div class="card">
+  <h2>تصفّح حسب الموضوع</h2>
+  <div class="chips-links">{% for t in topics %}<a class="chip-link" href="/q?topic={{ t | urlencode }}">{{ t }}</a>{% endfor %}</div>
+</div>
+{% endif %}
+
+<p class="safety-note">⚠️ الأجوبة التي لم يراجعها مختص قد تحتوي أخطاء. في حالات التسمم أو الأمراض الخطيرة أو المواد الخطرة اتصل بطبيب أو طبيب بيطري أو بالدفاع المدني فوراً.</p>
+{% endblock %}

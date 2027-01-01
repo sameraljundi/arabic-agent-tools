@@ -1,16 +1,16 @@
 {% extends "base.html" %}
-{% block title %}الدخول{% endblock %}
+{% block title %}دخول المراجعين{% endblock %}
 {% block content %}
 <div class="card">
-  <h1>أهلاً بك</h1>
-  <p>هذا الموقع مخصص للمختصين المدعوين (مهندسين زراعيين وأطباء بيطريين) لمراجعة أسئلة وأجوبة زراعية والتأكد من صحتها.</p>
+  <h1>دخول المراجعين</h1>
+  <p>هذه الصفحة للمختصين المدعوين (مهندسين زراعيين وأطباء بيطريين) الذين يراجعون الأجوبة والرسائل الواردة. لا تحتاج حساباً لتقرأ أو ترسل تصحيحاً: <a href="/q">ابدأ من هنا</a>.</p>
   {% if error %}<p class="error">{{ error }}</p>{% endif %}
   <form method="post" action="/login">
     <input type="hidden" name="csrf" value="{{ csrf }}">
     <label for="code">رمز الدخول</label>
     <input type="text" id="code" name="code" value="{{ code }}" autocomplete="off" class="ltr" required>
     <p class="muted">إذا وصلك رابط دعوة فالرمز مكتوب مسبقاً، اضغط «دخول» فقط.</p>
-    <button class="btn">دخول</button>
+    <button class="btn big ok">دخول</button>
   </form>
 </div>
 {% endblock %}

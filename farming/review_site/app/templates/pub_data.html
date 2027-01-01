@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block title %}{{ item.name[:60] }}{% endblock %}
+{% block content %}
+<p class="crumbs"><a href="/data?kind={{ item.kind }}">← رجوع إلى القائمة</a></p>
+<article class="card">
+  <div class="row-tags"><span class="tag">{{ KIND_LABELS.get(item.kind, item.kind) }}</span>{% if item.category %}<span class="tag">{{ CAT_LABELS.get(item.category, item.category) }}</span>{% endif %}{% if item.community %}<span class="badge b-ok">اقترحه زائر وقبله مراجع</span>{% endif %}</div>
+  <h1 class="ltr-auto">{{ item.name }}</h1>
+  {% if item.url %}<p><a class="btn secondary" href="{{ item.url }}" target="_blank" rel="noopener noreferrer nofollow">افتح الرابط ↗</a></p>{% endif %}
+  <dl class="facts">
+    {% for f in fields %}<dt>{{ f.label }}</dt><dd class="ltr-auto">{% if f.url %}<a href="{{ f.url }}" target="_blank" rel="noopener noreferrer nofollow">{{ f.value }}</a>{% else %}{{ f.value }}{% endif %}</dd>{% endfor %}
+  </dl>
+  {% if confirms %}<p class="muted">👍 أكّد صحة هذه المعلومات {{ confirms|length }}.</p>{% endif %}
+</article>
+
+<div class="actionbar">
+  {% if already %}<span class="btn big done">✓ سجّلنا تأكيدك</span>{% else %}
+  <form method="post" action="/data/{{ item.id | urlencode }}/confirm">{% include "_hidden.html" %}<button class="btn big ok">✓ المعلومات صحيحة</button></form>{% endif %}
+  <a class="btn big fix" href="/data/{{ item.id | urlencode }}/fix">✎ فيه خطأ</a>
+</div>
+<p class="center"><a class="btn secondary" href="/data/{{ item.id | urlencode }}/fix?mode=comment">💬 أضف تعليقاً</a></p>
+
+{% if corrections %}
+<div class="card"><h2>تصحيحات مقبولة</h2>
+  {% for c in corrections %}<div class="k-item">{% if c.reason %}<span class="tag">{{ REASON_LABELS.get(c.reason, c.reason) }}</span>{% endif %}
+    <p class="answer ltr-auto">{{ c.final_text or c.suggested_text or c.message }}</p>{% if c.source %}<div class="muted ltr-auto">المصدر: {{ c.source }}</div>{% endif %}
+    <div class="muted">{{ c.decided_at | dt }}{% if c.role %} · {{ ROLE_LABELS.get(c.role, '') }}{% endif %}</div></div>{% endfor %}
+</div>
+{% endif %}
+{% if comments %}
+<div class="card"><h2>تعليقات</h2>
+  {% for c in comments %}<div class="k-item"><p class="answer ltr-auto">{{ c.final_text or c.message }}</p><div class="muted">{{ c.decided_at | dt }}{% if c.role %} · {{ ROLE_LABELS.get(c.role, '') }}{% endif %}</div></div>{% endfor %}
+</div>
+{% endif %}
+{% endblock %}

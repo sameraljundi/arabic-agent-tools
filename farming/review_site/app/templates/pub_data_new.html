@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}اقترح مصدراً جديداً{% endblock %}
+{% block content %}
+<p class="crumbs"><a href="/data">← البيانات والجهات</a></p>
+<h1>اقترح مصدراً جديداً</h1>
+<p class="muted">مجموعة بيانات أو صور أو نشرات، أو جهة تعمل في الزراعة السورية. يراجعه مختص ثم يُضاف للقائمة.</p>
+{% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+<form class="card fixform" method="post" action="/data/new">
+  {% include "_hidden.html" %}
+  <fieldset><legend>ما نوعه؟</legend>
+    <div class="chips">{% for k in ['dataset', 'organisation'] %}
+      <label class="chip"><input type="radio" name="kind" value="{{ k }}" {% if (form.kind or 'dataset') == k %}checked{% endif %}><span>{{ KIND_LABELS[k] }}</span></label>{% endfor %}</div>
+  </fieldset>
+  <label for="name">الاسم</label>
+  <input type="text" id="name" name="name" value="{{ form.name or '' }}" required maxlength="300">
+  <label for="url">الرابط</label>
+  <input type="url" id="url" name="url" value="{{ form.url or '' }}" required class="ltr" placeholder="https://" inputmode="url">
+  <label for="description">لماذا هو مفيد؟ <span class="muted">(ماذا يحتوي، لمن)</span></label>
+  <textarea id="description" name="description" class="short">{{ form.description or '' }}</textarea>
+  <details {% if form.publisher or form.license %}open{% endif %}><summary>تفاصيل إضافية (اختياري)</summary>
+    <label for="publisher">الجهة الناشرة</label>
+    <input type="text" id="publisher" name="publisher" value="{{ form.publisher or '' }}">
+    <label for="license">الترخيص إن كنت تعرفه</label>
+    <input type="text" id="license" name="license" value="{{ form.license or '' }}" placeholder="مثلاً CC BY 4.0">
+    <label for="category">التصنيف</label>
+    <select id="category" name="category"><option value="">—</option>{% for k, l in CAT_LABELS.items() %}<option value="{{ k }}" {% if form.category == k %}selected{% endif %}>{{ l }}</option>{% endfor %}</select>
+  </details>
+  <fieldset><legend>من أنت؟ <span class="muted">(اختياري)</span></legend>
+    <div class="chips">{% for k, label in ROLES.items() %}<label class="chip"><input type="radio" name="role" value="{{ k }}" {% if form.role == k %}checked{% endif %}><span>{{ label }}</span></label>{% endfor %}</div>
+  </fieldset>
+  <label for="person">اسمك <span class="muted">(اختياري، يراه المراجعون فقط)</span></label>
+  <input type="text" id="person" name="person" value="{{ form.person or '' }}" autocomplete="name" maxlength="120">
+  <button class="btn big ok wide">إرسال الاقتراح</button>
+</form>
+{% endblock %}

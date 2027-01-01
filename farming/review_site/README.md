@@ -1,4 +1,46 @@
-# Farming Q&A expert review site
+# Syrian farming guide: open site and expert review
+
+## Open site (added 2027-01-01)
+
+The site is now the one home for the project's work. Anyone can open these pages without signing in:
+
+| Page | What it shows |
+|---|---|
+| `/` | Home: search, sections, how to help |
+| `/q`, `/q/{id}` | Q&A (v3.1) with search (loose Arabic spelling), topic chips, safety filter, expert status, photos, sources |
+| `/crops`, `/crops/{id}` | 56 crop and tree cards; each fact has its own ✓ / ✎ |
+| `/photos` | Photos attached to the Q&A and cards, filterable by location, plus the image bank counts |
+| `/data?kind=dataset|organisation|reference` | Datasets catalogue (225), organisations (221), reviewer reference shelf (42), from `../landscape/` |
+| `/data/new` | Suggest a new dataset or organisation |
+| `/guides`, `/guides/{slug}` | Satellite mapping guide, image bank README, image datasets checked (rendered from the repo's Markdown) |
+| `/about` | How corrections work, privacy |
+
+**How visitors help.** Every answer, card fact, dataset and guide has two big buttons: «✓ صحيح» (one tap, counted once
+per browser) and «✎ فيه خطأ» (a short form: quick "what's wrong" chips, one line of explanation or an edit of the text
+itself, optional source, optional role and name). Datasets and guides also take comments. After sending, a thank-you
+page offers the next question and, for a confirmation, an optional "who are you" tap.
+
+**Nothing is published until a reviewer accepts it.** Everything lands in `/queue` (reviewers only), newest first,
+text before confirmations. A reviewer accepts (and can edit the text that will be published), rejects, or reopens;
+pending confirmations can be accepted in one go. Other reviewers can agree or disagree with a decision. A correction to
+a **safety-critical** answer is shown only after a second reviewer agrees. An accepted correction is shown as the answer
+with «صُحّح بعد مراجعة مختص» and the original under a fold; it stops showing if the underlying text changes on
+re-import. Accepted suggestions become catalogue items marked «اقترحه زائر وقبله مراجع». Dataset files are not
+changed: fold accepted corrections into the next dataset version using the export (`/admin/feedback.csv|jsonl`).
+
+**Spam protection.** CSRF token, a hidden honeypot field, a signed form time (forms sent in under 2 seconds are
+dropped quietly), at most 3 links per message, and in-memory rate limits (per visitor address: 6 text messages per
+10 minutes and 30 per day, 40 confirmations per hour; site-wide flood caps). Addresses are never stored.
+
+**Privacy.** No email or phone is asked for. Name and role are optional and shown to reviewers only; published
+corrections show the role without the name. Pages send `noindex` unless `PUBLIC_INDEXING=1` is set.
+
+New tables (`catalogue_items`, `public_feedback`, `public_feedback_votes`) are created at start-up; the catalogue files
+are listed in `data/auto_import.txt`. Tests: `tests/test_public.py`.
+
+---
+
+# Expert review (reviewers)
 
 A small Arabic, right-to-left website where invited farming specialists (agronomists, vets)
 review the Syrian farming Q&A collection and approve, correct or reject each entry.

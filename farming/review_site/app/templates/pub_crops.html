@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}المحاصيل والأشجار{% endblock %}
+{% block content %}
+<h1>المحاصيل والأشجار <span class="muted">({{ cards|length }})</span></h1>
+<p class="muted">لكل محصول أو شجرة بطاقة: أين يُزرع، متى وكيف، الري والتسميد والآفات. يمكنك تأكيد أو تصحيح كل معلومة على حدة.</p>
+<form class="search" method="get" action="/crops" role="search">
+  <label for="q" class="sr">ابحث</label>
+  <input type="search" id="q" name="q" value="{{ filters.q }}" placeholder="ابحث: زيتون، قمح، فستق…" enterkeyhint="search">
+  <button class="btn">بحث</button>
+</form>
+{% if cats|length > 1 %}<div class="chips-links scroll">
+  <a class="chip-link {% if not filters.category %}on{% endif %}" href="/crops">الكل</a>
+  {% for c in cats %}<a class="chip-link {% if filters.category == c %}on{% endif %}" href="/crops?category={{ c | urlencode }}">{{ c }}</a>{% endfor %}
+</div>{% endif %}
+<div class="grid">
+{% for c in cards %}
+  <a class="card list-item crop" href="/crops/{{ c.id | urlencode }}">
+    <b class="q">{{ c.crop_ar }}</b> <span class="muted ltr">{{ c.crop_en }}</span>
+    <div class="muted">{{ c.facts }} معلومة{% if c.images %} · {{ c.images }} صورة{% endif %}{% if c.flagged %} · {{ c.flagged }} تحتاج تدقيق{% endif %}</div>
+  </a>
+{% else %}
+  <div class="card">لا توجد بطاقات تطابق البحث.</div>
+{% endfor %}
+</div>
+{% endblock %}

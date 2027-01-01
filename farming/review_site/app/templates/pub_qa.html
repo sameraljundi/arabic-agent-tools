@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% block title %}{{ entry.question[:60] }}{% endblock %}
+{% block content %}
+<p class="crumbs"><a href="/q">← كل الأسئلة</a>{% if entry.topic %} · <a href="/q?topic={{ entry.topic | urlencode }}">{{ entry.topic }}</a>{% endif %}</p>
+<article class="card">
+  <div class="row-tags">
+    <span class="badge b-{{ pstatus[1] }}">{{ pstatus[0] }}</span>
+    {% if entry.time_sensitive %}<span class="tag time">قد يتغير مع الوقت{% if entry.as_of %} (بتاريخ {{ entry.as_of }}){% endif %}</span>{% endif %}
+  </div>
+  {% if entry.safety_critical %}
+  <div class="safety-box" role="note"><b>⚠️ يتعلق بالسلامة</b> (صحة الناس أو الحيوان أو مواد خطرة). لا تعتمد عليه وحده قبل استشارة مختص{% if es.status != 'approved' %}، فلم يعتمده مختصّان بعد{% endif %}.</div>
+  {% endif %}
+  {% if es.status == 'rejected' %}<div class="error">رفض مختص هذا الجواب وهو قيد التصحيح. لا تعتمد عليه.</div>{% endif %}
+  <h1 class="q">{{ entry.question }}</h1>
+  {% if correction %}
+    <p class="badge b-ok">✓ صُحّح بعد مراجعة مختص</p>
+    <div class="answer">{{ correction.final_text }}</div>
+    <details class="muted"><summary>الجواب قبل التصحيح</summary><div class="answer">{{ entry.answer }}</div></details>
+  {% else %}
+    <div class="answer">{{ entry.answer }}</div>
+  {% endif %}
+  {% if confirms %}<p class="muted">👍 أكّد صحته {{ confirms|length }}: {% for label, n in role_counts %}{{ label }} {{ n }}{% if not loop.last %}، {% endif %}{% endfor %}</p>{% endif %}
+</article>
+
+<div class="actionbar" id="act">
+  {% if already %}
+    <span class="btn big done" aria-live="polite">✓ سجّلنا تأكيدك</span>
+  {% else %}
+  <form method="post" action="/q/{{ entry.id | urlencode }}/confirm">
+    {% include "_hidden.html" %}
+    <button class="btn big ok">✓ الجواب صحيح</button>
+  </form>
+  {% endif %}
+  <a class="btn big fix" href="/q/{{ entry.id | urlencode }}/fix">✎ فيه خطأ</a>
+</div>
+
+{% if images %}
+<div class="card" id="images">
+  <h2>صور ({{ images|length }})</h2>
+  {% for img in images %}{% include "_photo.html" %}{% endfor %}
+  <p class="muted">الصورة لا تطابق؟ <a href="/q/{{ entry.id | urlencode }}/fix">أخبرنا</a> واختر «الصورة لا تطابق».</p>
+</div>
+{% endif %}
+
+{% if knowledge %}
+<div class="card">
+  <h2>معلومات مرافقة</h2>
+  {% for k in knowledge %}
+  <div class="k-item"><span class="tag{% if k.source_type == 'local_farmer_knowledge' %} time{% endif %}">{{ k.source_type_label }}</span>{% if k.needs_reviewer_check %} <span class="muted">لم يتحقق منها مختص بعد</span>{% endif %}
+    <p class="answer">{{ k.text }}</p></div>
+  {% endfor %}
+</div>
+{% endif %}
+
+{% if sources or source_note %}
+<details class="card">
+  <summary><b>المصادر</b> ({{ sources|length }})</summary>
+  <ul class="sources">{% for s in sources %}<li class="ltr">{% if s.startswith('http://') or s.startswith('https://') %}<a href="{{ s }}" rel="noopener noreferrer nofollow" target="_blank">{{ s }}</a>{% else %}{{ s }}{% endif %}</li>{% endfor %}</ul>
+  {% if source_note %}<p class="muted">عن المصدر: {{ source_note }}</p>{% endif %}
+</details>
+{% endif %}
+
+{% if corrections|length > 1 %}
+<details class="card"><summary><b>سجل التصحيحات المقبولة</b> ({{ corrections|length }})</summary>
+  {% for c in corrections %}<div class="k-item"><div class="muted">{{ c.decided_at | dt }}{% if c.role %} · اقترحه {{ ROLE_LABELS.get(c.role, '') }}{% endif %}</div>{% if c.message %}<p>{{ c.message }}</p>{% endif %}</div>{% endfor %}
+</details>
+{% endif %}
+
+{% if related_cards %}
+<div class="card"><h2>بطاقات مرتبطة</h2>
+  <div class="chips-links">{% for c in related_cards %}<a class="chip-link" href="/crops/{{ c.id | urlencode }}">🌱 {{ c.crop_ar }}</a>{% endfor %}</div>
+</div>
+{% endif %}
+
+{% if me %}<p class="muted">للمراجعين: <a href="/entries/{{ entry.id | urlencode }}">افتح نموذج المراجعة الكامل</a> · <a href="/queue?target=entry">الرسائل الواردة</a></p>{% endif %}
+{% endblock %}

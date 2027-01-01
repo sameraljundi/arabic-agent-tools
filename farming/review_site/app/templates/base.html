@@ -2,24 +2,46 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>{% block title %}مراجعة أسئلة الزراعة{% endblock %}</title>
-<link rel="stylesheet" href="/static/style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+{% if public and PUBLIC_INDEXING %}<meta name="robots" content="index, follow">{% else %}<meta name="robots" content="noindex, nofollow">{% endif %}
+<meta name="theme-color" content="#24452a">
+<title>{% block title %}دليل الزراعة السوري{% endblock %} · دليل الزراعة السوري</title>
+<link rel="stylesheet" href="/static/style.css?v=4">
 </head>
 <body>
-<header>
-  <a class="brand" href="/">🌾 مراجعة أسئلة الزراعة</a>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<header class="top">
+  <div class="top-row">
+    <a class="brand" href="/">🌾 دليل الزراعة السوري</a>
+    <a class="top-help" href="/about">كيف أساعد؟</a>
+  </div>
+  <nav class="tabs" aria-label="أقسام الموقع">
+    {% set p = request.url.path %}
+    <a href="/" {% if p == '/' %}aria-current="page"{% endif %}>الرئيسية</a>
+    <a href="/q" {% if p.startswith('/q') %}aria-current="page"{% endif %}>الأسئلة والأجوبة</a>
+    <a href="/crops" {% if p.startswith('/crops') %}aria-current="page"{% endif %}>المحاصيل والأشجار</a>
+    <a href="/photos" {% if p.startswith('/photos') %}aria-current="page"{% endif %}>الصور</a>
+    <a href="/data" {% if p.startswith('/data') %}aria-current="page"{% endif %}>البيانات والجهات</a>
+    <a href="/guides" {% if p.startswith('/guides') %}aria-current="page"{% endif %}>أدلة</a>
+  </nav>
   {% if me %}
-    <a href="/entries">الأسئلة</a>
-    <a href="/cards">بطاقات المحاصيل</a>
-    <a href="/dashboard">لوحة المتابعة</a>
-    {% if me.is_admin %}<a href="/admin">الإدارة</a>{% endif %}
+  <nav class="tabs staff" aria-label="أدوات المراجعين">
+    <span class="staff-label">للمراجعين:</span>
+    <a href="/queue" {% if p.startswith('/queue') %}aria-current="page"{% endif %}>الرسائل الواردة{% if queue_pending %} <b class="count">{{ queue_pending }}</b>{% endif %}</a>
+    <a href="/entries" {% if p.startswith('/entries') %}aria-current="page"{% endif %}>مراجعة الأسئلة</a>
+    <a href="/cards" {% if p.startswith('/cards') %}aria-current="page"{% endif %}>مراجعة البطاقات</a>
+    <a href="/dashboard" {% if p.startswith('/dashboard') %}aria-current="page"{% endif %}>لوحة المتابعة</a>
+    {% if me.is_admin %}<a href="/admin" {% if p.startswith('/admin') %}aria-current="page"{% endif %}>الإدارة</a>{% endif %}
     <form method="post" action="/logout"><input type="hidden" name="csrf" value="{{ csrf }}"><button>خروج</button></form>
+  </nav>
   {% endif %}
 </header>
-<main>
+<main id="main">
 {% block content %}{% endblock %}
 </main>
+<footer class="foot">
+  <p>كل ما ترسله يراجعه مختص قبل أن يظهر على الموقع. لا نطلب أي معلومات شخصية؛ الاسم والصفة اختياريان ويراهما المراجعون فقط.</p>
+  <p><a href="/about">عن الموقع والخصوصية</a> · {% if me %}أنت مسجّل باسم {{ me.name }}{% else %}<a href="/login">دخول المراجعين</a>{% endif %}</p>
+</footer>
 </body>
 </html>

@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}شكراً{% endblock %}
+{% block content %}
+<div class="card thanks">
+  {% if again %}
+    <h1>✓ سبق أن سجّلنا تأكيدك</h1>
+    <p>كل جهاز يُحسب مرة واحدة لكل جواب. شكراً لك.</p>
+  {% elif fb and fb.kind == 'confirm' %}
+    <h1>✓ شكراً، سجّلنا تأكيدك</h1>
+    <p>سيظهر تأكيدك بعد أن يطّلع عليه مراجع.</p>
+  {% else %}
+    <h1>✓ شكراً، وصلتنا رسالتك</h1>
+    <p>سيقرؤها مراجع مختص. إذا قبلها، تظهر على الموقع خلال أيام.</p>
+  {% endif %}
+
+  {% if fb and fb.status == 'pending' and not fb.role %}
+  <form method="post" action="/thanks/{{ fb.id }}/role" class="role-form">
+    <input type="hidden" name="csrf" value="{{ csrf }}">
+    <p><b>هل تخبرنا من أنت؟</b> <span class="muted">(اختياري، يساعد المراجع)</span></p>
+    <div class="chips">{% for k, label in ROLES.items() %}
+      <button class="chip-btn" name="role" value="{{ k }}">{{ label }}</button>{% endfor %}</div>
+  </form>
+  {% elif request.query_params.get('role') %}<p class="muted">شكراً، أضفنا صفتك.</p>{% endif %}
+
+  <div class="next">
+    <a class="btn big secondary" href="{{ back }}">رجوع إلى الصفحة</a>
+    {% if next_q %}<a class="btn big ok" href="/q/{{ next_q.id | urlencode }}">السؤال التالي ←</a>{% endif %}
+  </div>
+</div>
+{% endblock %}

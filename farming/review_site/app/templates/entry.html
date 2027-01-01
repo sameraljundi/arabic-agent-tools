@@ -108,6 +108,15 @@
 </div>
 {% endif %}
 
+{% if public_feedback %}
+<div class="card">
+  <h2>رسائل الزوار على هذا السؤال ({{ public_feedback|length }})</h2>
+  {% for f in public_feedback[:10] %}<div class="k-item"><span class="tag">{{ FB_KIND_LABELS[f.kind] }}</span> <span class="muted">{{ FB_STATUS_LABELS[f.status] }} · {{ ROLE_LABELS.get(f.role, 'زائر') }} · {{ f.created_at | dt }}</span>
+    {% if f.message %}<p class="answer">{{ f.message }}</p>{% endif %}{% if f.suggested_text %}<details><summary>النص المقترح</summary><p class="answer">{{ f.suggested_text }}</p></details>{% endif %}</div>{% endfor %}
+  <p><a href="/queue?target=entry">افتح الرسائل الواردة للقبول أو الرفض</a> · <a href="/q/{{ entry.id | urlencode }}">الصفحة العامة</a></p>
+</div>
+{% endif %}
+
 <form class="card" method="post" action="/entries/{{ entry.id | urlencode }}/review">
   <input type="hidden" name="csrf" value="{{ csrf }}">
   <h2>{% if mine %}عدّل مراجعتك{% else %}مراجعتك{% endif %}</h2>

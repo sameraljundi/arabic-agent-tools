@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}أدلة{% endblock %}
+{% block content %}
+<h1>أدلة ومراجع</h1>
+{% for slug, m in pages.items() %}
+<a class="card list-item" href="/guides/{{ slug }}"><div class="q">{{ m.title }}</div><div class="muted">{{ m.blurb }}</div></a>
+{% endfor %}
+<a class="card list-item" href="/data?kind=reference"><div class="q">رفّ المراجع للمراجعين</div><div class="muted">قوانين ونشرات وأدلة رسمية يتحقق بها المختصون من الأجوبة.</div></a>
+<a class="card list-item" href="/photos"><div class="q">الصور</div><div class="muted">الصور المرفقة بالأسئلة والبطاقات، وإحصاءات بنك الصور.</div></a>
+{% endblock %}

@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}البيانات والجهات{% endblock %}
+{% block content %}
+<h1>البيانات والجهات</h1>
+<nav class="seg" aria-label="النوع">
+  <a href="/data?kind=dataset" {% if filters.kind == 'dataset' %}aria-current="page"{% endif %}>مجموعات البيانات</a>
+  <a href="/data?kind=organisation" {% if filters.kind == 'organisation' %}aria-current="page"{% endif %}>الجهات</a>
+  <a href="/data?kind=reference" {% if filters.kind == 'reference' %}aria-current="page"{% endif %}>مراجع للمراجعين</a>
+</nav>
+<p class="muted">جمعناها من بحث واسع على الإنترنت. أغلب الأوصاف بالإنجليزية. هل تعرف مصدراً ناقصاً؟ <a href="/data/new?kind={{ 'organisation' if filters.kind == 'organisation' else 'dataset' }}"><b>اقترحه هنا</b></a>.</p>
+<form class="search" method="get" action="/data" role="search">
+  <input type="hidden" name="kind" value="{{ filters.kind }}">
+  <label for="q" class="sr">ابحث</label>
+  <input type="search" id="q" name="q" value="{{ filters.q }}" placeholder="ابحث: wheat, FAO, Sentinel, قمح…" enterkeyhint="search">
+  <button class="btn">بحث</button>
+</form>
+{% if cats and filters.kind == 'dataset' %}<div class="chips-links scroll">
+  <a class="chip-link {% if not filters.category %}on{% endif %}" href="/data?kind=dataset">الكل</a>
+  {% for c in cats %}<a class="chip-link {% if filters.category == c %}on{% endif %}" href="/data?kind=dataset&category={{ c | urlencode }}">{{ CAT_LABELS.get(c, c) }}</a>{% endfor %}
+</div>{% endif %}
+<p class="muted">{{ total }} نتيجة</p>
+{% for i in items %}
+<a class="card list-item" href="/data/{{ i.id | urlencode }}">
+  <div class="row-tags">{% if i.community %}<span class="badge b-ok">اقترحه زائر وقبله مراجع</span>{% endif %}{% if i.category %}<span class="tag">{{ CAT_LABELS.get(i.category, i.category) }}</span>{% endif %}</div>
+  <div class="q ltr-auto">{{ i.name }}</div>
+  <div class="muted clamp ltr-auto">{{ summary(i) }}</div>
+</a>
+{% else %}
+<div class="card">لا توجد نتائج. <a href="/data/new">اقترح مصدراً جديداً</a>.</div>
+{% endfor %}
+{% include "_pager.html" %}
+<p><a class="btn big secondary wide" href="/data/new?kind={{ 'organisation' if filters.kind == 'organisation' else 'dataset' }}">➕ اقترح مصدراً أو جهة جديدة</a></p>
+{% endblock %}

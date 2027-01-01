@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% block title %}{{ card.crop_ar }}{% endblock %}
+{% block content %}
+<p class="crumbs"><a href="/crops">← كل المحاصيل</a></p>
+<div class="card">
+  <h1>{{ card.crop_ar }} <span class="muted ltr">{{ card.crop_en }}{% if rec.scientific_name %} · <i>{{ rec.scientific_name }}</i>{% endif %}</span></h1>
+  {% if rec.summary_syrian %}<p class="q">{{ rec.summary_syrian }}</p>{% endif %}
+  {% if rec.safety_note_ar %}<p class="safety-box">⚠️ {{ rec.safety_note_ar }}</p>{% endif %}
+  <p class="muted">لم يراجع مختص هذه البطاقة كلها بعد. اضغط ✓ على المعلومة الصحيحة، أو ✎ لتصحيحها. <a href="/crops/{{ card.id | urlencode }}/fix">شيء ناقص في البطاقة؟</a></p>
+  {% if fixes.get('') %}<div class="notice"><b>ملاحظات مقبولة على البطاقة:</b>{% for f in fixes[''] %}<div class="answer">{{ f.final_text or f.suggested_text or f.message }}</div>{% endfor %}</div>{% endif %}
+</div>
+<nav class="chips-links scroll" aria-label="أقسام البطاقة">{% for label in sections %}<a class="chip-link" href="#s{{ loop.index }}">{{ label }}</a>{% endfor %}</nav>
+
+{% for label, facts in sections.items() %}
+<section class="card" id="s{{ loop.index }}">
+  <h2>{{ label }}</h2>
+  {% for f in facts %}{% if not f.hidden_rejected %}
+  <div class="fact" id="fact-{{ f.id }}">
+    {% set fx = fixes.get(f.id) %}
+    {% if fx %}<p class="badge b-ok">✓ صُحّحت بعد مراجعة مختص</p><p class="answer">{{ fx[-1].final_text or fx[-1].suggested_text }}</p>
+      <details class="muted"><summary>قبل التصحيح</summary><p class="answer">{{ f.text }}</p></details>
+    {% else %}<p class="answer">{{ f.text }}</p>{% endif %}
+    <div class="fact-meta">
+      {% for t in f.source_types %}<span class="tag{% if t == 'local_farmer_knowledge' %} time{% endif %}">{{ CARD_SOURCE_TYPE_LABELS.get(t, t) }}</span>{% endfor %}
+      {% if f.review %}<span class="tag safety">تحتاج تدقيق</span>{% endif %}
+      {% if f.sources %}{% for s in f.sources %}{% if s.url %}<a class="src" href="{{ s.url }}" target="_blank" rel="noopener noreferrer nofollow">المصدر</a>{% endif %}{% endfor %}{% endif %}
+    </div>
+    <div class="fact-actions">
+      {% if ('card:' ~ card.id ~ ':' ~ f.id) in confirmed %}<span class="btn small done">✓ أكّدتها</span>{% else %}
+      <form method="post" action="/crops/{{ card.id | urlencode }}/confirm">{% include "_hidden.html" %}<input type="hidden" name="fact" value="{{ f.id }}"><button class="btn small ok" aria-label="هذه المعلومة صحيحة">✓ صحيح</button></form>{% endif %}
+      <a class="btn small fix" href="/crops/{{ card.id | urlencode }}/fix?fact={{ f.id | urlencode }}" aria-label="صحّح هذه المعلومة">✎ فيه خطأ</a>
+    </div>
+  </div>
+  {% endif %}{% endfor %}
+</section>
+{% endfor %}
+
+{% if images %}
+<div class="card"><h2>صور ({{ images|length }})</h2>{% for img in images %}{% include "_photo.html" %}{% endfor %}</div>
+{% endif %}
+
+{% if related %}
+<div class="card"><h2>أسئلة مرتبطة</h2>
+  <ul>{% for e in related %}<li><a href="/q/{{ e.id | urlencode }}">{{ e.question }}</a></li>{% endfor %}</ul>
+</div>
+{% endif %}
+
+{% if sources %}
+<details class="card"><summary><b>مصادر البطاقة</b> ({{ sources|length }})</summary>
+  <ul class="sources">{% for s in sources %}<li>{% if s.url and (s.url.startswith('http://') or s.url.startswith('https://')) %}<a href="{{ s.url }}" target="_blank" rel="noopener noreferrer nofollow">{{ s.title or s.url }}</a>{% else %}{{ s.title }}{% endif %} <span class="muted">{{ s.publisher }}{% if s.date %}، {{ s.date }}{% endif %}</span></li>{% endfor %}</ul>
+</details>
+{% endif %}
+{% if me %}<p class="muted">للمراجعين: <a href="/cards/{{ card.id | urlencode }}">افتح صفحة مراجعة البطاقة</a></p>{% endif %}
+{% endblock %}

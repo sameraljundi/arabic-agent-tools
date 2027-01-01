@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}{{ title }}{% endblock %}
+{% block content %}
+<p class="crumbs"><a href="{{ back }}">← رجوع</a></p>
+<h1>{{ title }}</h1>
+<div class="card quote">
+  <div class="q">{{ heading }}</div>
+  {% if quoted %}<details {% if quoted|length < 700 %}open{% endif %}><summary class="muted">النص الحالي</summary><div class="answer">{{ quoted }}</div></details>{% endif %}
+</div>
+{% if safety %}<p class="safety-box">⚠️ هذا الجواب يتعلق بالسلامة. تصحيحك يراجعه مختصّان اثنان قبل نشره.</p>{% endif %}
+{% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+
+<form class="card fixform" method="post" action="{{ action }}">
+  {% include "_hidden.html" %}
+  {% if mode == 'comment' %}
+    <label for="message">تعليقك</label>
+    <textarea id="message" name="message" required placeholder="مثلاً: البيانات صارت متاحة بالعربية، أو استخدمناها في مشروع كذا">{{ form.message or '' }}</textarea>
+  {% else %}
+    {% if reasons %}
+    <fieldset>
+      <legend>ما المشكلة؟ <span class="muted">(اختياري)</span></legend>
+      <div class="chips">{% for k, label in reasons.items() %}
+        <label class="chip"><input type="radio" name="reason" value="{{ k }}" {% if form.reason == k %}checked{% endif %}><span>{{ label }}</span></label>{% endfor %}</div>
+    </fieldset>
+    {% endif %}
+    <label for="message">اشرح باختصار</label>
+    <textarea id="message" name="message" class="short" placeholder="مثلاً: الجرعة للأغنام نصف هذه الكمية">{{ form.message or '' }}</textarea>
+    <label for="suggested_text">{{ suggested_label }} <span class="muted">(اختياري)</span></label>
+    <textarea id="suggested_text" name="suggested_text">{{ form.suggested_text or '' }}</textarea>
+    <p class="hint">يكفي أن تكتب الشرح أو تعدّل النص، لا داعي للاثنين.</p>
+  {% endif %}
+  <label for="source">مصدر يدعم كلامك <span class="muted">(اختياري: رابط أو اسم كتاب أو «خبرتي»)</span></label>
+  <input type="text" id="source" name="source" value="{{ form.source or '' }}" placeholder="https://… أو خبرة شخصية">
+
+  <fieldset>
+    <legend>من أنت؟ <span class="muted">(اختياري)</span></legend>
+    <div class="chips">{% for k, label in ROLES.items() %}
+      <label class="chip"><input type="radio" name="role" value="{{ k }}" {% if form.role == k %}checked{% endif %}><span>{{ label }}</span></label>{% endfor %}</div>
+  </fieldset>
+  <label for="person">اسمك <span class="muted">(اختياري، يراه المراجعون فقط)</span></label>
+  <input type="text" id="person" name="person" value="{{ form.person or '' }}" autocomplete="name" maxlength="120">
+
+  <button class="btn big ok wide">إرسال {{ 'التعليق' if mode == 'comment' else 'التصحيح' }}</button>
+  <p class="hint">سيراجعه مختص قبل أن يظهر على الموقع.</p>
+</form>
+{% endblock %}
