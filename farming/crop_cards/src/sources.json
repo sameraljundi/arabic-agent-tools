@@ -902,5 +902,93 @@
   "date": "2023",
   "type": "syria_research",
   "country": "SY"
+ },
+ "enab_garlic_daraa_2023": {
+  "url": "https://www.enabbaladi.net/663463",
+  "title": "أسعار البذار والأدوية والأسمدة تقلص موسم الثوم بدرعا",
+  "publisher": "Enab Baladi, quoting a Daraa agricultural engineer and farmers",
+  "date": "2023-10-01",
+  "type": "syria_news",
+  "country": "SY"
+ },
+ "tishreen_garlic_hafa_2023": {
+  "url": "https://journal.latakia-univ.edu.sy/index.php/bioscnc/ar/article/download/14731/12681/61406",
+  "title": "An economic study on the cost and return of garlic production in Lattakia (Al-Haffa area)",
+  "publisher": "Tishreen University Journal, Biological Sciences 54(3)",
+  "date": "2023",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "sana_onion_2026": {
+  "url": "https://sana.sy/locals/2645545/",
+  "title": "نحو 178 ألف طن إنتاج سوريا من البصل لموسم 2026",
+  "publisher": "SANA, quoting the Ministry of Agriculture",
+  "date": "2026-11-26",
+  "type": "syria_official",
+  "country": "SY"
+ },
+ "tishreen_syrian_pear_2014": {
+  "url": "https://journal.latakia-univ.edu.sy/index.php/bioscnc/article/download/827/794/3200",
+  "title": "A morphological and physiological study of some types of Pyrus syriaca in Al-Qardaha area",
+  "publisher": "Tishreen University Journal, Biological Sciences 36(2)",
+  "date": "2014",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "tishreen_hawthorn_2004": {
+  "url": "https://journal.latakia-univ.edu.sy/index.php/bioscnc/article/download/8267/8001/32226",
+  "title": "Taxonomic study of haw trees (Crataegus azarolus) in the north-western region of Syria",
+  "publisher": "Tishreen University Journal, Agricultural Sciences 26(2)",
+  "date": "2004",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "tishreen_poplar_cuttings_2015": {
+  "url": "https://journal.latakia-univ.edu.sy/index.php/bioscnc/article/download/2107/2016/8136",
+  "title": "Rooting ratio and the relationship between cutting diameter and plant length in three poplar cultivars",
+  "publisher": "Tishreen University Journal, Biological Sciences 37(4)",
+  "date": "2015",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "aljazeera_poplar_aleppo_2019": {
+  "url": "https://www.aljazeera.net/ebusiness/2019/2/22/%d8%b2%d8%b1%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%ad%d9%88%d8%b1-%d8%b1%d9%8a%d9%81-%d8%ad%d9%84%d8%a8-%d8%b3%d9%88%d8%b1%d9%8a%d8%a7",
+  "title": "أشجار الحور بريف حلب.. زراعة رئيسية تتكبد خسائر كبيرة",
+  "publisher": "Al Jazeera Net, quoting a farmer and an agricultural engineer",
+  "date": "2019-02-22",
+  "type": "syria_news",
+  "country": "SY"
+ },
+ "du_barley_sowing_2017": {
+  "url": "https://journal.damascusuniversity.edu.sy/index.php/agrj/article/view/109/78",
+  "title": "Effect of sowing dates and seeding rates on yield components of some barley genotypes under rainfed conditions",
+  "publisher": "Damascus University Journal of Agricultural Sciences 33(1)",
+  "date": "2017",
+  "type": "syria_research",
+  "country": "SY"
+ },
+ "enab_eggplant_daraa_2023": {
+  "url": "https://www.enabbaladi.net/668213/",
+  "title": "رغم اقتراب نهاية موسمه.. أسعار الباذنجان ترتفع في درعا",
+  "publisher": "Enab Baladi, quoting farmers, a trader and Daraa Directorate of Agriculture",
+  "date": "2023-10-23",
+  "type": "syria_news",
+  "country": "SY"
+ },
+ "enab_eggplant_daraa_2024": {
+  "url": "https://www.enabbaladi.net/714348/",
+  "title": "فرصة لمؤونة المكدوس.. كثرة المعروض تطيح بالباذنجان في درعا",
+  "publisher": "Enab Baladi, quoting farmers and Daraa agriculture director",
+  "date": "2024-09-01",
+  "type": "syria_news",
+  "country": "SY"
+ },
+ "arabnews_strawberry_2026": {
+  "url": "https://www.arabnews.com/node/2645693",
+  "title": "Sweet success meets harsh realities for Syrian strawberry farmers",
+  "publisher": "Arab News, from SANA, quoting Homs Directorate of Agriculture",
+  "date": "2026-06-01",
+  "type": "syria_news",
+  "country": "SY"
  }
 }

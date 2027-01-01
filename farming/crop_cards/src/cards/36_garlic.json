@@ -1,0 +1,138 @@
+{
+ "id": "cc-garlic",
+ "crop_ar": "الثوم",
+ "crop_en": "Garlic",
+ "scientific_name": "Allium sativum",
+ "category": "vegetable",
+ "card_type": "field_crop",
+ "zones": [],
+ "as_of": "2027-01-01",
+ "summary_syrian": "الثوم بينزرع فصوص بالخريف وبيقعد بالأرض شي تسع شهور، إذا بدك تخزنه خليه ينشف بالأرض لآخر أيار.",
+ "sections": {
+  "where": [
+   {
+    "t": "يُزرع في كل المحافظات، ويتركز نحو 86% من الإنتاج في ريف دمشق ودير الزور وحلب. ويُزرع بعلاً في منطقة الحفة باللاذقية.",
+    "src": [
+     "tishreen_garlic_hafa_2023"
+    ],
+    "conf": "medium"
+   },
+   {
+    "t": "خططت مديرية زراعة درعا لزراعة 1160 دونماً في أحد المواسم، لكن غلاء البذار والأسمدة وشح مياه الري قلّص الزراعة عام 2023.",
+    "src": [
+     "enab_garlic_daraa_2023"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "soil_water": [
+   {
+    "t": "يناسبه تراب طيني خفيف خصب (مهندس زراعي في درعا).",
+    "src": [
+     "enab_garlic_daraa_2023"
+    ],
+    "conf": "low",
+    "review": true
+   }
+  ],
+  "planting_time": [
+   {
+    "t": "في درعا يُزرع في أيلول، وفي الحفة نحو أول تشرين الثاني.",
+    "src": [
+     "enab_garlic_daraa_2023",
+     "tishreen_garlic_hafa_2023"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "planting_how": [
+   {
+    "t": "يُزرع بالفصوص مباشرة في الحقل. في الحفة نحو 30 كغ فصوص للدونم، وذكر مهندس في درعا 75–100 كغ للدونم، والفرق كبير ويحتاج مراجعة حسب حجم الفصوص والصنف.",
+    "src": [
+     "enab_garlic_daraa_2023",
+     "tishreen_garlic_hafa_2023"
+    ],
+    "conf": "low",
+    "review": true
+   }
+  ],
+  "varieties": [
+   {
+    "t": "تدهورت الأصناف المحلية المتأقلمة مع الزمن، ويربطها الباحث بانخفاض الإنتاج.",
+    "src": [
+     "tishreen_garlic_hafa_2023"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "water_fertiliser": [
+   {
+    "t": "في الحفة يُضاف سماد عضوي متخمر في أوائل أيلول قبل الزراعة، ثم أسمدة آزوتية وفوسفاتية على دفعات من تشرين الأول إلى حزيران. يُحدد البرنامج حسب تحليل التربة وتوصية الوحدة الإرشادية.",
+    "src": [
+     "tishreen_garlic_hafa_2023"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "pests_diseases": [
+   {
+    "t": "من أهم الأمراض الفطرية البياض الزغبي والبياض الدقيقي والصدأ وتعفن الجذور.",
+    "src": [
+     "enab_garlic_daraa_2023"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "harvest": [
+   {
+    "t": "محصول طويل نحو تسعة أشهر. يُقلع أخضر في نيسان للبيع الطازج، ولا يُخزن. أما للتخزين فيُترك ليجف في الأرض حتى أواخر أيار. في الحفة يُقلع يدوياً ويُفرز ويُعبأ.",
+    "src": [
+     "enab_garlic_daraa_2023",
+     "tishreen_garlic_hafa_2023"
+    ],
+    "conf": "medium"
+   },
+   {
+    "t": "متوسط الإنتاج في الحفة نحو 1200 كغ للدونم في موسم 2022–2023.",
+    "src": [
+     "tishreen_garlic_hafa_2023"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "storage": [
+   {
+    "t": "الثوم الجاف يُخزن حتى حزيران التالي تقريباً، والأخضر لا يتحمل التخزين.",
+    "src": [
+     "enab_garlic_daraa_2023"
+    ],
+    "conf": "medium"
+   }
+  ]
+ },
+ "related_qa_ids": [],
+ "images": [
+  {
+   "kind": "field_photo",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Interior_view_of_strawberry_high_tunnel_greenhouse_with_garlic_intercropping_in_Umm_Haratayn_al-Gharbiyah%2C_Syria.jpg",
+   "image_page_url": "https://commons.wikimedia.org/wiki/File:Interior_view_of_strawberry_high_tunnel_greenhouse_with_garlic_intercropping_in_Umm_Haratayn_al-Gharbiyah,_Syria.jpg",
+   "license": "CC BY-SA",
+   "creator": "Hayan Alhasan (Wikimedia Commons)",
+   "lat": 34.709972,
+   "lon": 36.358063,
+   "place_name": "أم حارتين الغربية، سهل البقيعة، ريف حمص",
+   "country": "SY",
+   "location_source": "commons_camera_location",
+   "date_taken": "2024-04-05",
+   "location_confidence": "high",
+   "location_badge": "from_syria",
+   "gbif_id": null,
+   "visual_check": "not_done",
+   "note": "Garlic and onion grown between strawberry rows inside a plastic tunnel; the garlic is not the main subject."
+  }
+ ],
+ "flags": [],
+ "gaps": [
+  "معدل البذار متضارب بين المصدرين."
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "id": "cc-poplar",
+ "crop_ar": "الحور",
+ "crop_en": "Poplar",
+ "scientific_name": "Populus nigra, Populus alba, Populus × euramericana",
+ "category": "forest_tree",
+ "card_type": "forest_tree",
+ "zones": [],
+ "as_of": "2027-01-01",
+ "summary_syrian": "الحور بيحب المي وبيكبر بسرعة، منزرعه عقل بشباط على ضفاف الأنهار، والحور الأسود بيجذر أحسن من الأبيض.",
+ "sections": {
+  "where": [
+   {
+    "t": "زُرع تاريخياً في غوطة دمشق وعلى ضفاف الأنهار، وأُقيمت مشاجر في حوض الفرات بالرقة بعد السد، وأُدخل الهجين I-214 إلى سهل الغاب أواخر الثمانينيات.",
+    "src": [
+     "tishreen_poplar_cuttings_2015"
+    ],
+    "conf": "medium"
+   },
+   {
+    "t": "على ضفاف الفرات في ريف جرابلس (الحاوي والجمل) ومسكنة، وقال مهندس زراعي عام 2019 إن نحو 60% من ريف جرابلس يعتمد عليه.",
+    "src": [
+     "aljazeera_poplar_aleppo_2019"
+    ],
+    "conf": "low",
+    "review": true
+   }
+  ],
+  "soil_water": [
+   {
+    "t": "نوع يحتاج ماءً كثيراً، لذلك يُزرع قرب الأنهار والينابيع أو مع ري منتظم.",
+    "src": [
+     "tishreen_poplar_cuttings_2015"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "propagation": [
+   {
+    "t": "يُكثّر خضرياً بالعقل لأن أشجاره إما ذكور أو إناث. في التجربة أُخذت عقل طولها 25 سم من أفرع عمرها سنة في النصف الثاني من شباط وزُرعت في أكياس. نسبة التجذير: الحور الأسود (الحموي) نحو 98%، والهجين I-214 نحو 92%، والحور الأبيض (الرومي) نحو 57%. لم تحسن هرمونات التجذير نتيجة I-214، وقطر العقلة لم يؤثر في طول الغرسة.",
+    "src": [
+     "tishreen_poplar_cuttings_2015"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "spacing_pit": [
+   {
+    "t": "في الحاوي زُرعت نحو 150 ألف شجرة على 20 هكتاراً بمسافة نحو متر واحد.",
+    "src": [
+     "aljazeera_poplar_aleppo_2019"
+    ],
+    "conf": "low",
+    "review": true
+   }
+  ],
+  "years_to_bearing": [
+   {
+    "t": "بلغ الهجين I-214 في الغاب ارتفاع 18 م وقطر نحو 26 سم بعمر ست سنوات (نحو 25 م³ للهكتار في السنة). ويتحدد موعد القطع حسب طلب السوق على الأقطار.",
+    "src": [
+     "tishreen_poplar_cuttings_2015"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "pests_diseases": [
+   {
+    "t": "شكا مزارعون في ريف حلب عام 2019 من إصابات بالديدان (حفارات) وانهيار الأسعار.",
+    "src": [
+     "aljazeera_poplar_aleppo_2019"
+    ],
+    "conf": "low",
+    "review": true
+   }
+  ],
+  "harvest": [
+   {
+    "t": "تُستعمل الجذوع جسوراً للأسقف ودعامات للصب، والكبيرة لصناعة الكبريت، والأطراف للب والخشب المضغوط.",
+    "src": [
+     "aljazeera_poplar_aleppo_2019"
+    ],
+    "conf": "medium"
+   }
+  ]
+ },
+ "related_qa_ids": [],
+ "images": [
+  {
+   "kind": "herbarium_specimen",
+   "image_url": "http://mediaphoto.mnhn.fr/media/1441440847834oobUQ9G9VlXefJmt",
+   "image_page_url": "https://www.gbif.org/occurrence/731124188",
+   "license": "CC BY",
+   "creator": "MNHN Paris herbarium (collected by R. Gombault)",
+   "lat": 35.34177,
+   "lon": 40.1935,
+   "place_name": "مجرى الفرات، دير الزور",
+   "country": "SY",
+   "location_source": "gbif_herbarium_record",
+   "date_taken": "1933-04-07",
+   "location_confidence": "medium",
+   "location_badge": "from_syria",
+   "gbif_id": "731124188",
+   "visual_check": "not_done",
+   "species_shown": "Populus euphratica",
+   "note": "Herbarium sheet of the native Euphrates poplar (غَرَب), a related species, not the planted black or white poplar."
+  }
+ ],
+ "flags": [],
+ "gaps": [
+  "لا معلومات مقروءة عن الري والمسافات الموصى بها ودورة القطع."
+ ]
+}

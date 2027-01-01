@@ -76,6 +76,7 @@ v2-001, v2-002, v2-003, v2-004, v2-005, v2-006, v2-007, v2-008, v2-036, v2-037, 
 
 ### موعد الزراعة
 - الزراعة المبكرة (أوائل كانون الأول) أعطت إنتاجاً أعلى من زراعة أوائل كانون الثاني بنحو 23% في تجربة بعلية، لأنها تستفيد من أمطار الخريف. [du_barley_2017; ثقة: medium]
+- في تجربة بعلية بمزرعة أبي جرش (دمشق، موسم 2013–2014 الجاف) نقص الإنتاج نحو 23% عند تأخير الزراعة من أول كانون الأول إلى أول كانون الثاني، وأعطى معدل بذار 400 بذرة في المتر المربع أعلى غلة من 200 و300. وكان فرات 6 أعلى الأصناف الثلاثة المختبرة. [du_barley_sowing_2017; ثقة: medium]
 
 ### طريقة الزراعة
 - المعدلات المختبرة بين 200 و400 بذرة في المتر المربع. المعدل العالي جداً يقلل نسبة الإشطاءات المنتجة، لذلك لا يُنصح بالإفراط في البذار. [du_barley_2017; ثقة: medium]
@@ -99,6 +100,7 @@ v2-037, v2-038, v2-041, v2-046, v2-047, v2-069
 - `du_barley_mix_2003` تقييم أداء خلائط متباينة المصادر من الشعير مع سلالات محلية ومحسنة ضمن ظروف الزراعة البعلية (مناطق استقرار ثانية) في سورية — Damascus University (via Shamra Academia) 2003 (بحث علمي سوري) https://shamra-academia.com/show/597b12ae50f4a
 - `enab_2026_production` Syria's Wheat Production Rises 292% in 2026 (Ministry of Agriculture figures via SANA) — Enab Baladi English 2026-12-07 (خبر سوري) https://english.enabbaladi.net/archives/2026/12/syrias-wheat-production-rises-292-in-2026/
 - `du_barley_2017` Effect of sowing dates and seeding rates on yield components of some barley genotypes under rainfed conditions (Abu Jarash, Damascus) — Damascus University Journal of Agricultural Sciences 33(1) 2017 (بحث علمي سوري) https://journal.damascusuniversity.edu.sy/index.php/agrj/article/view/109/78
+- `du_barley_sowing_2017` Effect of sowing dates and seeding rates on yield components of some barley genotypes under rainfed conditions — Damascus University Journal of Agricultural Sciences 33(1) 2017 (بحث علمي سوري) https://journal.damascusuniversity.edu.sy/index.php/agrj/article/view/109/78
 
 ### نواقص معروفة
 - لا توجد توصية رسمية مقروءة لمعدل بذار الشعير بالكيلو للهكتار حسب المنطقة.
@@ -454,6 +456,7 @@ v2-043
 
 ### أين يُزرع في سوريا
 - توسعت زراعة البصل في رأس العين بالحسكة بعد خسائر القمح والقطن، من قطع 1–5 دونمات في 2023 إلى 15–30 دونماً في 2024. [enab_onion_rasalain_2024; ثقة: medium]
+- قدّرت وزارة الزراعة إنتاج موسم 2026 بنحو 178 ألف طن من نحو 8,475 هكتاراً، أي نحو 28% فوق الحاجة المحلية. العروة الصيفية نحو 65% من الإنتاج والشتوية نحو 35%. [sana_onion_2026; ثقة: medium]
 
 ### موعد الزراعة
 - في رأس العين يُزرع البذر من منتصف كانون الأول حتى بداية شباط. [enab_onion_rasalain_2024; ثقة: medium]
@@ -474,6 +477,7 @@ v2-043
 
 ### المصادر
 - `enab_onion_rasalain_2024` لتعويض خسائر القمح والقطن.. زراعة البصل تتوسع في رأس العين — Enab Baladi 2024-04-21 (خبر سوري) https://www.enabbaladi.net/696207/لتعويض-خسائر-القمح-والقطن-زراعة-البصل/
+- `sana_onion_2026` نحو 178 ألف طن إنتاج سوريا من البصل لموسم 2026 — SANA, quoting the Ministry of Agriculture 2026-11-26 (جهة رسمية سورية) https://sana.sy/locals/2645545/
 - `sana_onion_seedlings_2025` إكثار البذار تطلق المشروع الوطني لإنتاج شتول البصل — SANA, quoting the General Establishment for Seed Multiplication 2025-11-27 (جهة رسمية سورية) https://sana.sy/economy/2337971/
 
 ### نواقص معروفة
@@ -834,6 +838,7 @@ v2-014, v2-015, v2-016, v2-017, v2-018, v2-019, v2-020, v2-026, v2-027, v2-046
 - بالعامية: الفستق الحلبي شجرة بعلية بتتحمل العطش والأرض الكلسية، أكترها بحلب وحماة وإدلب، بدها ذكر لكل كم أنثى، والتقليم والتهوية بيخففوا عفن العناقيد.
 
 ### أين يُزرع في سوريا
+- بحسب مكتب الفستق في وزارة الزراعة (آب 2026): نحو 60,500 هكتار و9.7 ملايين شجرة منها 7.7 ملايين مثمرة. المساحة في حلب 23,516 هكتاراً وحماة 21,364 وإدلب 10,475. إنتاج 2025 نحو 41 ألف طن بمتوسط 0.84 طن للهكتار. [aljazeera_pistachio_2026; ثقة: medium]
 - المساحة نحو 60,500 هكتار وفيها نحو 9.7 مليون شجرة منها 7.7 مليون مثمرة. أكبر المساحات في حلب (23,516 هكتار) ثم حماة (21,364) ثم إدلب (10,475). [aljazeera_pistachio_2026; ثقة: high]
 - نحو 90% من إنتاج الفستق في سوريا بعلي، وحلب وحماة وإدلب أهم المحافظات المنتجة. [acsad_pistachio_varieties_2022; ثقة: high]
 - بلغ الإنتاج في موسم 2025 نحو 41,069 طناً بمتوسط 0.84 طن للهكتار. [aljazeera_pistachio_2026; ثقة: medium]
@@ -1082,6 +1087,9 @@ v2-044, v2-070
 
 ### أسئلة مرتبطة في مجموعة الأسئلة والأجوبة
 v2-044, v2-045
+
+### الصور
+- [from_syria] دير ناطر، محافظة حماة (من وصف الصورة) (None, None) · CC BY-SA · Mossab92 (Wikimedia Commons) · https://commons.wikimedia.org/wiki/File:%D8%AD%D9%82%D9%84_%D8%A3%D8%B4%D8%AC%D8%A7%D8%B1_%D8%AA%D9%81%D8%A7%D8%AD.jpg · field_photo · فحص بصري: not_done
 
 ### المصادر
 - `sana_apple_sweida_2025` زراعة السويداء تدعو إلى مكافحة دودة ثمار التفاح في المناطق على ارتفاع أكثر من 1400 متر — SANA, quoting the Suwayda Agriculture Directorate 2025-05-11 (جهة رسمية سورية) https://sana.sy/governorates/alsoaydaa/2217062/
@@ -1483,6 +1491,102 @@ v2-066
 ### نواقص معروفة
 - لا يوجد مصدر سوري مقروء عن مناطق زراعة البامية ومواعيدها في سوريا.
 - لا صورة مفتوحة الترخيص محددة الموقع.
+
+## الثوم (Garlic, *Allium sativum*)
+
+- المعرّف: `cc-garlic` · النوع: field_crop · الفئة: vegetable · حتى تاريخ: 2027-01-01
+- بالعامية: الثوم بينزرع فصوص بالخريف وبيقعد بالأرض شي تسع شهور، إذا بدك تخزنه خليه ينشف بالأرض لآخر أيار.
+
+### أين يُزرع في سوريا
+- يُزرع في كل المحافظات، ويتركز نحو 86% من الإنتاج في ريف دمشق ودير الزور وحلب. ويُزرع بعلاً في منطقة الحفة باللاذقية. [tishreen_garlic_hafa_2023; ثقة: medium]
+- خططت مديرية زراعة درعا لزراعة 1160 دونماً في أحد المواسم، لكن غلاء البذار والأسمدة وشح مياه الري قلّص الزراعة عام 2023. [enab_garlic_daraa_2023; ثقة: medium]
+
+### التربة والمطر أو الري
+- يناسبه تراب طيني خفيف خصب (مهندس زراعي في درعا). [enab_garlic_daraa_2023; ثقة: low] ⚠️ يحتاج تأكيد
+
+### الأصناف
+- تدهورت الأصناف المحلية المتأقلمة مع الزمن، ويربطها الباحث بانخفاض الإنتاج. [tishreen_garlic_hafa_2023; ثقة: medium]
+
+### موعد الزراعة
+- في درعا يُزرع في أيلول، وفي الحفة نحو أول تشرين الثاني. [enab_garlic_daraa_2023, tishreen_garlic_hafa_2023; ثقة: medium]
+
+### طريقة الزراعة
+- يُزرع بالفصوص مباشرة في الحقل. في الحفة نحو 30 كغ فصوص للدونم، وذكر مهندس في درعا 75–100 كغ للدونم، والفرق كبير ويحتاج مراجعة حسب حجم الفصوص والصنف. [enab_garlic_daraa_2023, tishreen_garlic_hafa_2023; ثقة: low] ⚠️ يحتاج تأكيد
+
+### الري والتسميد بشكل عام
+- في الحفة يُضاف سماد عضوي متخمر في أوائل أيلول قبل الزراعة، ثم أسمدة آزوتية وفوسفاتية على دفعات من تشرين الأول إلى حزيران. يُحدد البرنامج حسب تحليل التربة وتوصية الوحدة الإرشادية. [tishreen_garlic_hafa_2023; ثقة: medium]
+
+### أهم الآفات والأمراض
+- من أهم الأمراض الفطرية البياض الزغبي والبياض الدقيقي والصدأ وتعفن الجذور. [enab_garlic_daraa_2023; ثقة: medium]
+
+### الحصاد أو القطاف
+- محصول طويل نحو تسعة أشهر. يُقلع أخضر في نيسان للبيع الطازج، ولا يُخزن. أما للتخزين فيُترك ليجف في الأرض حتى أواخر أيار. في الحفة يُقلع يدوياً ويُفرز ويُعبأ. [enab_garlic_daraa_2023, tishreen_garlic_hafa_2023; ثقة: medium]
+- متوسط الإنتاج في الحفة نحو 1200 كغ للدونم في موسم 2022–2023. [tishreen_garlic_hafa_2023; ثقة: medium]
+
+### التخزين
+- الثوم الجاف يُخزن حتى حزيران التالي تقريباً، والأخضر لا يتحمل التخزين. [enab_garlic_daraa_2023; ثقة: medium]
+
+### الصور
+- [from_syria] أم حارتين الغربية، سهل البقيعة، ريف حمص (34.709972, 36.358063) · CC BY-SA · Hayan Alhasan (Wikimedia Commons) · https://commons.wikimedia.org/wiki/File:Interior_view_of_strawberry_high_tunnel_greenhouse_with_garlic_intercropping_in_Umm_Haratayn_al-Gharbiyah,_Syria.jpg · field_photo · فحص بصري: not_done
+
+### المصادر
+- `tishreen_garlic_hafa_2023` An economic study on the cost and return of garlic production in Lattakia (Al-Haffa area) — Tishreen University Journal, Biological Sciences 54(3) 2023 (بحث علمي سوري) https://journal.latakia-univ.edu.sy/index.php/bioscnc/ar/article/download/14731/12681/61406
+- `enab_garlic_daraa_2023` أسعار البذار والأدوية والأسمدة تقلص موسم الثوم بدرعا — Enab Baladi, quoting a Daraa agricultural engineer and farmers 2023-10-01 (خبر سوري) https://www.enabbaladi.net/663463
+
+### نواقص معروفة
+- معدل البذار متضارب بين المصدرين.
+
+## الباذنجان (Eggplant, *Solanum melongena*)
+
+- المعرّف: `cc-eggplant` · النوع: field_crop · الفئة: vegetable · حتى تاريخ: 2027-01-01
+- تنبيهات: time_sensitive_market
+- بالعامية: الباذنجان محصول صيفي بدو سقاية كتير، الحمصي أحسن شي للمكدوس، ولازم ينقطف كل يومين حتى ما تخرب النوعية.
+
+### أين يُزرع في سوريا
+- درعا من أهم محافظات إنتاجه، وقدّر مدير زراعة درعا إنتاج موسم 2024 بنحو 35 ألف طن. يُسوّق إلى دمشق وتصدّره معامل المكدوس إلى الأردن والخليج. [enab_eggplant_daraa_2023, enab_eggplant_daraa_2024; ثقة: medium]
+
+### التربة والمطر أو الري
+- يحتاج رياً غزيراً، وتقلصت مساحته في ريف درعا الغربي عام 2023 بسبب جفاف كثير من الآبار والينابيع. [enab_eggplant_daraa_2023; ثقة: medium]
+
+### الأصناف
+- الحمصي أبرز الأصناف ويُفضل للمكدوس، ومن الأصناف الأخرى الحموي والأسود. وتفضل معامل المكدوس الثمار الصغيرة. [enab_eggplant_daraa_2023; ثقة: medium]
+
+### الحصاد أو القطاف
+- يُقطف كل يومين تقريباً في ذروة الموسم (آب وأيلول) لأن إهمال القطاف يضر بالنوعية، ويضعف الإنتاج في تشرين الأول فيصبح القطاف مرة في الأسبوع. [enab_eggplant_daraa_2023, enab_eggplant_daraa_2024; ثقة: low] ⚠️ يحتاج تأكيد
+
+### المصادر
+- `enab_eggplant_daraa_2023` رغم اقتراب نهاية موسمه.. أسعار الباذنجان ترتفع في درعا — Enab Baladi, quoting farmers, a trader and Daraa Directorate of Agriculture 2023-10-23 (خبر سوري) https://www.enabbaladi.net/668213/
+- `enab_eggplant_daraa_2024` فرصة لمؤونة المكدوس.. كثرة المعروض تطيح بالباذنجان في درعا — Enab Baladi, quoting farmers and Daraa agriculture director 2024-09-01 (خبر سوري) https://www.enabbaladi.net/714348/
+
+### نواقص معروفة
+- لا معلومات مقروءة عن موعد التشتيل والمسافات والآفات.
+
+## الفريز (الفراولة) (Strawberry, *Fragaria × ananassa*)
+
+- المعرّف: `cc-strawberry` · النوع: field_crop · الفئة: fruit · حتى تاريخ: 2027-01-01
+- تنبيهات: time_sensitive_market
+- بالعامية: الفريز بريف حمص الغربي بالبيوت البلاستيك، بدو تهوية منيحة وسقاية مضبوطة وشتول مضمونة.
+
+### أين يُزرع في سوريا
+- تتركز زراعته في ريف حمص الغربي، في منطقة تلكلخ وسهل البقيعة، مع نحو 11,800 بيت بلاستيكي في منطقة تلكلخ، منها نحو 3000 في قرية أم جامع. وتوسعت زراعته إلى ريف اللاذقية الشرقي وريف إدلب الغربي. [arabnews_strawberry_2026; ثقة: medium]
+
+### طريقة الزراعة
+- يُزرع في بيوت بلاستيكية (أنفاق مرتفعة). ينصح المرشدون بالتهوية الجيدة للبيوت وتنظيم الري واستعمال شتول معتمدة. [arabnews_strawberry_2026; ثقة: medium]
+
+### أهم الآفات والأمراض
+- من مشكلات القطاع ضعف جودة الشتول وغلاء المازوت والمبيدات، وأضرت السيول بنحو 255 بيتاً بخسائر وصلت إلى 70%. [arabnews_strawberry_2026; ثقة: medium]
+
+### الحصاد أو القطاف
+- قدّرت مديرية زراعة حمص إنتاج موسم 2026 بنحو 9500 طن، بمتوسط نحو طن للبيت في أم جامع. [arabnews_strawberry_2026; ثقة: medium]
+
+### الصور
+- [from_syria] أم حارتين الغربية، سهل البقيعة، ريف حمص (34.71022, 36.368252) · CC BY-SA · Hayan Alhasan (Wikimedia Commons) · https://commons.wikimedia.org/wiki/File:Strawberry_field_with_black_plastic_mulching_in_Umm_Haratayn_al-Gharbiyah.jpg · field_photo · فحص بصري: not_done
+
+### المصادر
+- `arabnews_strawberry_2026` Sweet success meets harsh realities for Syrian strawberry farmers — Arab News, from SANA, quoting Homs Directorate of Agriculture 2026-06-01 (خبر سوري) https://www.arabnews.com/node/2645693
+
+### نواقص معروفة
+- لا معلومات مقروءة عن موعد الزراعة والأصناف والمسافات.
 
 ## التحريج وإعادة زراعة الأشجار الحراجية (دليل عام) (Reforestation with native trees (general guide), *—*)
 
@@ -1905,4 +2009,99 @@ v2-046
 
 ### نواقص معروفة
 - لا معلومات مقروءة عن إكثار الغار ومسافات الغرس في سوريا.
+
+## الإجاص السوري (الإجاص البري) (Syrian pear, *Pyrus syriaca*)
+
+- المعرّف: `cc-syrian-pear` · النوع: forest_tree · الفئة: forest_tree · حتى تاريخ: 2027-01-01
+- بالعامية: الإجاص البري بيتحمل العطش والبرد والكلس، وممكن يصير أصل نطعم عليه الإجاص، وبذرته بدها تبريد شهرين لتنبت منيح.
+
+### أين يُزرع في سوريا
+- نوع متوطن في سوريا، منتشر في منطقة القرداحة وفي غابات الجبال الساحلية من الساحل حتى صلنفة وطرطوس، وفي القلمون وجبل العرب ووادي القرن قرب دمشق، وفي بيئات من الرطبة إلى الجافة جداً. [tishreen_syrian_pear_2014; ثقة: medium]
+
+### التربة والمطر أو الري
+- نُمي في مواقع من تحت 100 م (مطر نحو 750 ملم) إلى نحو 800 م (مطر نحو 1100 ملم). يتحمل الحر والصقيع والجفاف والكلس وينمو في ترب سورية مختلفة. [tishreen_syrian_pear_2014; ثقة: medium]
+
+### الإكثار
+- يُكثّر بالبذور. تنضيد البذور على برودة نحو 4 درجات لمدة 60 يوماً يحسن الإنبات، وغلاف البذرة يعيق الإنبات. [tishreen_syrian_pear_2014; ثقة: medium]
+- تُطعم أصناف الإجاص التجارية عادة على بادرات الإجاص العادي أو السفرجل، ويقترح الباحثون سلالات الإجاص السوري أصولاً لتحملها الإجهاد. [tishreen_syrian_pear_2014; ثقة: medium]
+
+### تحمل الجفاف
+- تحمله للجفاف والكلس يجعله مرشحاً للتحريج في المواقع الصعبة. [tishreen_syrian_pear_2014; ثقة: low]
+
+### الحصاد أو القطاف
+- ثماره صغيرة مستديرة يصل وزن بعضها إلى نحو 40 غ. [tishreen_syrian_pear_2014; ثقة: medium]
+
+### الصور
+- [from_syria] دوير رسلان، طرطوس (34.93661, 36.19149) · CC BY-NC · M. Salimeh (iNaturalist) · https://www.inaturalist.org/photos/105048519 · field_photo · فحص بصري: not_done
+
+### المصادر
+- `tishreen_syrian_pear_2014` A morphological and physiological study of some types of Pyrus syriaca in Al-Qardaha area — Tishreen University Journal, Biological Sciences 36(2) 2014 (بحث علمي سوري) https://journal.latakia-univ.edu.sy/index.php/bioscnc/article/download/827/794/3200
+
+### نواقص معروفة
+- لا معلومات مقروءة عن المسافات وعمر الإثمار وموعد الغرس.
+
+## الزعرور (Azarole hawthorn, *Crataegus azarolus*)
+
+- المعرّف: `cc-hawthorn` · النوع: forest_tree · الفئة: forest_tree · حتى تاريخ: 2027-01-01
+- بالعامية: الزعرور شجر بري بالساحل والجبل، بيزهر بنيسان، ثمره للمربى، وبينفع أصل للتفاح والإجاص وسياج للأرض.
+
+### أين يُزرع في سوريا
+- ينمو برياً مع السنديان والصنوبر والزيتون في الحفة ومشرفة السموك وكسب وصلنفة (اللاذقية)، وبرمانة المشايخ (طرطوس)، وعين سلمو (الغاب)، على ارتفاعات من نحو 200 إلى 1000 م. [tishreen_hawthorn_2004; ثقة: medium]
+
+### التربة والمطر أو الري
+- أنواع الزعرور تنمو في كل أنواع الترب، غنية أو فقيرة، خفيفة أو ثقيلة. [tishreen_hawthorn_2004; ثقة: medium]
+
+### الإكثار
+- يُزرع أصلاً يُطعم عليه التفاح والإجاص. [tishreen_hawthorn_2004; ثقة: medium]
+
+### الحصاد أو القطاف
+- في المواقع المنخفضة يبدأ الإزهار في النصف الأول من نيسان، وفي المرتفعة (صلنفة وكسب) أواخر نيسان حتى منتصف أيار. [tishreen_hawthorn_2004; ثقة: medium]
+- ثماره تُستعمل للمربى، ومستخلصاته في الطب الشعبي. ويقترحه الباحثون لإنتاج الثمار والزينة والأسيجة. [tishreen_hawthorn_2004; ثقة: medium]
+
+### الصور
+- [from_syria] ريف اللاذقية (35.421303, 36.015175) · CC BY-SA · la famille des arbres (Pl@ntNet) · https://identify.plantnet.org/medor/observations/1004576663 · field_photo · فحص بصري: not_done
+- [from_syria] مصياف، حماة (35.126944, 36.374817) · CC BY-NC · Zuheir Shater (iNaturalist) · https://www.inaturalist.org/photos/450875687 · field_photo · فحص بصري: not_done
+
+### المصادر
+- `tishreen_hawthorn_2004` Taxonomic study of haw trees (Crataegus azarolus) in the north-western region of Syria — Tishreen University Journal, Agricultural Sciences 26(2) 2004 (بحث علمي سوري) https://journal.latakia-univ.edu.sy/index.php/bioscnc/article/download/8267/8001/32226
+
+### نواقص معروفة
+- لا معلومات مقروءة عن موعد نضج الثمار والمسافات وطرق الإكثار بالبذور.
+
+## الحور (Poplar, *Populus nigra, Populus alba, Populus × euramericana*)
+
+- المعرّف: `cc-poplar` · النوع: forest_tree · الفئة: forest_tree · حتى تاريخ: 2027-01-01
+- بالعامية: الحور بيحب المي وبيكبر بسرعة، منزرعه عقل بشباط على ضفاف الأنهار، والحور الأسود بيجذر أحسن من الأبيض.
+
+### أين يُزرع في سوريا
+- زُرع تاريخياً في غوطة دمشق وعلى ضفاف الأنهار، وأُقيمت مشاجر في حوض الفرات بالرقة بعد السد، وأُدخل الهجين I-214 إلى سهل الغاب أواخر الثمانينيات. [tishreen_poplar_cuttings_2015; ثقة: medium]
+- على ضفاف الفرات في ريف جرابلس (الحاوي والجمل) ومسكنة، وقال مهندس زراعي عام 2019 إن نحو 60% من ريف جرابلس يعتمد عليه. [aljazeera_poplar_aleppo_2019; ثقة: low] ⚠️ يحتاج تأكيد
+
+### التربة والمطر أو الري
+- نوع يحتاج ماءً كثيراً، لذلك يُزرع قرب الأنهار والينابيع أو مع ري منتظم. [tishreen_poplar_cuttings_2015; ثقة: medium]
+
+### الإكثار
+- يُكثّر خضرياً بالعقل لأن أشجاره إما ذكور أو إناث. في التجربة أُخذت عقل طولها 25 سم من أفرع عمرها سنة في النصف الثاني من شباط وزُرعت في أكياس. نسبة التجذير: الحور الأسود (الحموي) نحو 98%، والهجين I-214 نحو 92%، والحور الأبيض (الرومي) نحو 57%. لم تحسن هرمونات التجذير نتيجة I-214، وقطر العقلة لم يؤثر في طول الغرسة. [tishreen_poplar_cuttings_2015; ثقة: medium]
+
+### المسافات وحفرة الغرس
+- في الحاوي زُرعت نحو 150 ألف شجرة على 20 هكتاراً بمسافة نحو متر واحد. [aljazeera_poplar_aleppo_2019; ثقة: low] ⚠️ يحتاج تأكيد
+
+### العمر حتى الإثمار أو النضج
+- بلغ الهجين I-214 في الغاب ارتفاع 18 م وقطر نحو 26 سم بعمر ست سنوات (نحو 25 م³ للهكتار في السنة). ويتحدد موعد القطع حسب طلب السوق على الأقطار. [tishreen_poplar_cuttings_2015; ثقة: medium]
+
+### أهم الآفات والأمراض
+- شكا مزارعون في ريف حلب عام 2019 من إصابات بالديدان (حفارات) وانهيار الأسعار. [aljazeera_poplar_aleppo_2019; ثقة: low] ⚠️ يحتاج تأكيد
+
+### الحصاد أو القطاف
+- تُستعمل الجذوع جسوراً للأسقف ودعامات للصب، والكبيرة لصناعة الكبريت، والأطراف للب والخشب المضغوط. [aljazeera_poplar_aleppo_2019; ثقة: medium]
+
+### الصور
+- [from_syria] مجرى الفرات، دير الزور (35.34177, 40.1935) · CC BY · MNHN Paris herbarium (collected by R. Gombault) · https://www.gbif.org/occurrence/731124188 · herbarium_specimen · فحص بصري: not_done
+
+### المصادر
+- `tishreen_poplar_cuttings_2015` Rooting ratio and the relationship between cutting diameter and plant length in three poplar cultivars — Tishreen University Journal, Biological Sciences 37(4) 2015 (بحث علمي سوري) https://journal.latakia-univ.edu.sy/index.php/bioscnc/article/download/2107/2016/8136
+- `aljazeera_poplar_aleppo_2019` أشجار الحور بريف حلب.. زراعة رئيسية تتكبد خسائر كبيرة — Al Jazeera Net, quoting a farmer and an agricultural engineer 2019-02-22 (خبر سوري) https://www.aljazeera.net/ebusiness/2019/2/22/%d8%b2%d8%b1%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%ad%d9%88%d8%b1-%d8%b1%d9%8a%d9%81-%d8%ad%d9%84%d8%a8-%d8%b3%d9%88%d8%b1%d9%8a%d8%a7
+
+### نواقص معروفة
+- لا معلومات مقروءة عن الري والمسافات الموصى بها ودورة القطع.
 

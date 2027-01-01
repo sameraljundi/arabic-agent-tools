@@ -1,13 +1,13 @@
 {
- "cards": 47,
+ "cards": 53,
  "by_type": {
-  "field_crop": 22,
+  "field_crop": 25,
   "fruit_tree": 13,
-  "forest_tree": 12
+  "forest_tree": 15
  },
- "with_image": 35,
- "image_from_syria": 28,
- "facts": 419,
- "facts_need_review": 32,
- "sources": 111
+ "with_image": 41,
+ "image_from_syria": 34,
+ "facts": 460,
+ "facts_need_review": 38,
+ "sources": 122
 }

@@ -1,35 +1,150 @@
 {
- "id": "cc-barley", "crop_ar": "الشعير", "crop_en": "Barley", "scientific_name": "Hordeum vulgare",
- "category": "cereal", "card_type": "field_crop", "zones": [2, 3, 4], "as_of": "2027-01-01",
+ "id": "cc-barley",
+ "crop_ar": "الشعير",
+ "crop_en": "Barley",
+ "scientific_name": "Hordeum vulgare",
+ "category": "cereal",
+ "card_type": "field_crop",
+ "zones": [
+  2,
+  3,
+  4
+ ],
+ "as_of": "2027-01-01",
  "summary_syrian": "الشعير محصول المناطق القليلة المطر، بينزرع بكير أول الشتوية ليستفيد من أول مطرة، وهو أكل الغنم بالسنين الجافة.",
  "sections": {
   "where": [
-   {"t": "الشعير المحصول الرئيسي في منطقتي الاستقرار الثالثة والرابعة، ويُزرع أيضاً في الثانية بالتناوب مع القمح والبقول. المنطقة الرابعة (200–250 ملم) لا تناسب إلا الشعير أو الرعي الدائم.", "src": ["gcsar_zones", "fao_y4732e"], "conf": "high"},
-   {"t": "تنتشر زراعة الشعير البعلية في المناطق التي يقل مطرها عن 300 ملم في السنة (مناطق الاستقرار 2 و3 و4).", "src": ["du_barley_mix_2003"], "conf": "high"},
-   {"t": "بلغ إنتاج الشعير في موسم 2026 نحو 1.82 مليون طن حسب أرقام وزارة الزراعة، بعد موسم جاف جداً في 2025.", "src": ["enab_2026_production"], "conf": "medium"}
+   {
+    "t": "الشعير المحصول الرئيسي في منطقتي الاستقرار الثالثة والرابعة، ويُزرع أيضاً في الثانية بالتناوب مع القمح والبقول. المنطقة الرابعة (200–250 ملم) لا تناسب إلا الشعير أو الرعي الدائم.",
+    "src": [
+     "gcsar_zones",
+     "fao_y4732e"
+    ],
+    "conf": "high"
+   },
+   {
+    "t": "تنتشر زراعة الشعير البعلية في المناطق التي يقل مطرها عن 300 ملم في السنة (مناطق الاستقرار 2 و3 و4).",
+    "src": [
+     "du_barley_mix_2003"
+    ],
+    "conf": "high"
+   },
+   {
+    "t": "بلغ إنتاج الشعير في موسم 2026 نحو 1.82 مليون طن حسب أرقام وزارة الزراعة، بعد موسم جاف جداً في 2025.",
+    "src": [
+     "enab_2026_production"
+    ],
+    "conf": "medium"
+   }
   ],
   "varieties": [
-   {"t": "في تجربة بعلية قرب دمشق (أبو جرش) تفوّق الصنف فرات 6، وأوصى الباحثون بزراعته مبكراً بمعدل 300 بذرة في المتر المربع.", "src": ["du_barley_2017"], "conf": "medium"},
-   {"t": "جرّبت أبحاث في تل حديا جنوب حلب خلائط من الأصناف والسلالات المحلية لرفع الإنتاج واستقراره، وكان الصنف المحلي «عربي أسود» من أصناف المقارنة.", "src": ["du_barley_mix_2003"], "conf": "medium"}
+   {
+    "t": "في تجربة بعلية قرب دمشق (أبو جرش) تفوّق الصنف فرات 6، وأوصى الباحثون بزراعته مبكراً بمعدل 300 بذرة في المتر المربع.",
+    "src": [
+     "du_barley_2017"
+    ],
+    "conf": "medium"
+   },
+   {
+    "t": "جرّبت أبحاث في تل حديا جنوب حلب خلائط من الأصناف والسلالات المحلية لرفع الإنتاج واستقراره، وكان الصنف المحلي «عربي أسود» من أصناف المقارنة.",
+    "src": [
+     "du_barley_mix_2003"
+    ],
+    "conf": "medium"
+   }
   ],
   "planting_time": [
-   {"t": "الزراعة المبكرة (أوائل كانون الأول) أعطت إنتاجاً أعلى من زراعة أوائل كانون الثاني بنحو 23% في تجربة بعلية، لأنها تستفيد من أمطار الخريف.", "src": ["du_barley_2017"], "conf": "medium"}
+   {
+    "t": "الزراعة المبكرة (أوائل كانون الأول) أعطت إنتاجاً أعلى من زراعة أوائل كانون الثاني بنحو 23% في تجربة بعلية، لأنها تستفيد من أمطار الخريف.",
+    "src": [
+     "du_barley_2017"
+    ],
+    "conf": "medium"
+   },
+   {
+    "t": "في تجربة بعلية بمزرعة أبي جرش (دمشق، موسم 2013–2014 الجاف) نقص الإنتاج نحو 23% عند تأخير الزراعة من أول كانون الأول إلى أول كانون الثاني، وأعطى معدل بذار 400 بذرة في المتر المربع أعلى غلة من 200 و300. وكان فرات 6 أعلى الأصناف الثلاثة المختبرة.",
+    "src": [
+     "du_barley_sowing_2017"
+    ],
+    "conf": "medium"
+   }
   ],
   "planting_how": [
-   {"t": "المعدلات المختبرة بين 200 و400 بذرة في المتر المربع. المعدل العالي جداً يقلل نسبة الإشطاءات المنتجة، لذلك لا يُنصح بالإفراط في البذار.", "src": ["du_barley_2017"], "conf": "medium"}
+   {
+    "t": "المعدلات المختبرة بين 200 و400 بذرة في المتر المربع. المعدل العالي جداً يقلل نسبة الإشطاءات المنتجة، لذلك لا يُنصح بالإفراط في البذار.",
+    "src": [
+     "du_barley_2017"
+    ],
+    "conf": "medium"
+   }
   ],
   "water_fertiliser": [
-   {"t": "الشعير البعلي يعتمد على المطر، وإنتاجه منخفض وغير مستقر في المناطق الجافة، وهذا يؤثر مباشرة على تربية الأغنام.", "src": ["du_barley_mix_2003"], "conf": "high"}
+   {
+    "t": "الشعير البعلي يعتمد على المطر، وإنتاجه منخفض وغير مستقر في المناطق الجافة، وهذا يؤثر مباشرة على تربية الأغنام.",
+    "src": [
+     "du_barley_mix_2003"
+    ],
+    "conf": "high"
+   }
   ],
   "harvest": [
-   {"t": "في سنة انقطع فيها المطر باكراً قرب دمشق اضطر الباحثون للحصاد في أواخر نيسان بسبب الحر. موعد الحصاد يتقدم في السنوات الجافة.", "src": ["du_barley_2017"], "conf": "medium"}
+   {
+    "t": "في سنة انقطع فيها المطر باكراً قرب دمشق اضطر الباحثون للحصاد في أواخر نيسان بسبب الحر. موعد الحصاد يتقدم في السنوات الجافة.",
+    "src": [
+     "du_barley_2017"
+    ],
+    "conf": "medium"
+   }
   ]
  },
- "related_qa_ids": ["v2-037","v2-038","v2-041","v2-046","v2-047","v2-069"],
+ "related_qa_ids": [
+  "v2-037",
+  "v2-038",
+  "v2-041",
+  "v2-046",
+  "v2-047",
+  "v2-069"
+ ],
  "images": [
-  {"kind": "herbarium_specimen", "image_url": "http://mediaphoto.mnhn.fr/media/1441324548193tpnpsKLmflWAWKbA", "image_page_url": "http://coldb.mnhn.fr/catalognumber/mnhn/p/p02629612", "license": "CC BY 4.0", "creator": "MNHN Paris (collector R. Gombault)", "lat": 36.42454, "lon": 40.38778, "place_name": "جبل عبد العزيز، الحسكة", "country": "SY", "location_source": "gbif_specimen_record", "date_taken": "1934-04-09", "location_confidence": "medium", "location_badge": "from_syria", "gbif_id": "437927098", "visual_check": "not_done"},
-  {"kind": "field_photo", "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/216824439/original.jpg", "image_page_url": "https://www.inaturalist.org/observations/127702478", "license": "CC BY-NC-ND 4.0", "creator": "Wa'el Almatni (iNaturalist)", "lat": 32.528087, "lon": 36.777989, "place_name": "صلخد، السويداء", "country": "SY", "location_source": "gbif_inaturalist_record", "date_taken": "2022-07-23", "location_confidence": "high", "location_badge": "from_syria", "gbif_id": "4039400647", "visual_check": "not_done", "note": "رخصة لا تسمح بالتعديل ولا بالاستخدام التجاري"}
+  {
+   "kind": "herbarium_specimen",
+   "image_url": "http://mediaphoto.mnhn.fr/media/1441324548193tpnpsKLmflWAWKbA",
+   "image_page_url": "http://coldb.mnhn.fr/catalognumber/mnhn/p/p02629612",
+   "license": "CC BY 4.0",
+   "creator": "MNHN Paris (collector R. Gombault)",
+   "lat": 36.42454,
+   "lon": 40.38778,
+   "place_name": "جبل عبد العزيز، الحسكة",
+   "country": "SY",
+   "location_source": "gbif_specimen_record",
+   "date_taken": "1934-04-09",
+   "location_confidence": "medium",
+   "location_badge": "from_syria",
+   "gbif_id": "437927098",
+   "visual_check": "not_done"
+  },
+  {
+   "kind": "field_photo",
+   "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/216824439/original.jpg",
+   "image_page_url": "https://www.inaturalist.org/observations/127702478",
+   "license": "CC BY-NC-ND 4.0",
+   "creator": "Wa'el Almatni (iNaturalist)",
+   "lat": 32.528087,
+   "lon": 36.777989,
+   "place_name": "صلخد، السويداء",
+   "country": "SY",
+   "location_source": "gbif_inaturalist_record",
+   "date_taken": "2022-07-23",
+   "location_confidence": "high",
+   "location_badge": "from_syria",
+   "gbif_id": "4039400647",
+   "visual_check": "not_done",
+   "note": "رخصة لا تسمح بالتعديل ولا بالاستخدام التجاري"
+  }
  ],
  "flags": [],
- "gaps": ["لا توجد توصية رسمية مقروءة لمعدل بذار الشعير بالكيلو للهكتار حسب المنطقة.", "لا تفاصيل عن أمراض الشعير من مصدر سوري مقروء."]
+ "gaps": [
+  "لا توجد توصية رسمية مقروءة لمعدل بذار الشعير بالكيلو للهكتار حسب المنطقة.",
+  "لا تفاصيل عن أمراض الشعير من مصدر سوري مقروء."
+ ]
 }

@@ -1,0 +1,97 @@
+{
+ "id": "cc-hawthorn",
+ "crop_ar": "الزعرور",
+ "crop_en": "Azarole hawthorn",
+ "scientific_name": "Crataegus azarolus",
+ "category": "forest_tree",
+ "card_type": "forest_tree",
+ "zones": [],
+ "as_of": "2027-01-01",
+ "summary_syrian": "الزعرور شجر بري بالساحل والجبل، بيزهر بنيسان، ثمره للمربى، وبينفع أصل للتفاح والإجاص وسياج للأرض.",
+ "sections": {
+  "where": [
+   {
+    "t": "ينمو برياً مع السنديان والصنوبر والزيتون في الحفة ومشرفة السموك وكسب وصلنفة (اللاذقية)، وبرمانة المشايخ (طرطوس)، وعين سلمو (الغاب)، على ارتفاعات من نحو 200 إلى 1000 م.",
+    "src": [
+     "tishreen_hawthorn_2004"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "soil_water": [
+   {
+    "t": "أنواع الزعرور تنمو في كل أنواع الترب، غنية أو فقيرة، خفيفة أو ثقيلة.",
+    "src": [
+     "tishreen_hawthorn_2004"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "propagation": [
+   {
+    "t": "يُزرع أصلاً يُطعم عليه التفاح والإجاص.",
+    "src": [
+     "tishreen_hawthorn_2004"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "harvest": [
+   {
+    "t": "في المواقع المنخفضة يبدأ الإزهار في النصف الأول من نيسان، وفي المرتفعة (صلنفة وكسب) أواخر نيسان حتى منتصف أيار.",
+    "src": [
+     "tishreen_hawthorn_2004"
+    ],
+    "conf": "medium"
+   },
+   {
+    "t": "ثماره تُستعمل للمربى، ومستخلصاته في الطب الشعبي. ويقترحه الباحثون لإنتاج الثمار والزينة والأسيجة.",
+    "src": [
+     "tishreen_hawthorn_2004"
+    ],
+    "conf": "medium"
+   }
+  ]
+ },
+ "related_qa_ids": [],
+ "images": [
+  {
+   "kind": "field_photo",
+   "image_url": "https://bs.plantnet.org/image/o/f24ac6852247028b1086ca7af60784911343e67d",
+   "image_page_url": "https://identify.plantnet.org/medor/observations/1004576663",
+   "license": "CC BY-SA",
+   "creator": "la famille des arbres (Pl@ntNet)",
+   "lat": 35.421303,
+   "lon": 36.015175,
+   "place_name": "ريف اللاذقية",
+   "country": "SY",
+   "location_source": "gbif_plantnet_record",
+   "date_taken": "2019-08-01",
+   "location_confidence": "high",
+   "location_badge": "from_syria",
+   "gbif_id": "2643906437",
+   "visual_check": "not_done"
+  },
+  {
+   "kind": "field_photo",
+   "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/450875687/original.jpg",
+   "image_page_url": "https://www.inaturalist.org/photos/450875687",
+   "license": "CC BY-NC",
+   "creator": "Zuheir Shater (iNaturalist)",
+   "lat": 35.126944,
+   "lon": 36.374817,
+   "place_name": "مصياف، حماة",
+   "country": "SY",
+   "location_source": "gbif_inaturalist_record",
+   "date_taken": "2024-11-16",
+   "location_confidence": "high",
+   "location_badge": "from_syria",
+   "gbif_id": "5133695629",
+   "visual_check": "not_done"
+  }
+ ],
+ "flags": [],
+ "gaps": [
+  "لا معلومات مقروءة عن موعد نضج الثمار والمسافات وطرق الإكثار بالبذور."
+ ]
+}

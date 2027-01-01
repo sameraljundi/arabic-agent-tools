@@ -1,0 +1,89 @@
+{
+ "id": "cc-syrian-pear",
+ "crop_ar": "الإجاص السوري (الإجاص البري)",
+ "crop_en": "Syrian pear",
+ "scientific_name": "Pyrus syriaca",
+ "category": "forest_tree",
+ "card_type": "forest_tree",
+ "zones": [],
+ "as_of": "2027-01-01",
+ "summary_syrian": "الإجاص البري بيتحمل العطش والبرد والكلس، وممكن يصير أصل نطعم عليه الإجاص، وبذرته بدها تبريد شهرين لتنبت منيح.",
+ "sections": {
+  "where": [
+   {
+    "t": "نوع متوطن في سوريا، منتشر في منطقة القرداحة وفي غابات الجبال الساحلية من الساحل حتى صلنفة وطرطوس، وفي القلمون وجبل العرب ووادي القرن قرب دمشق، وفي بيئات من الرطبة إلى الجافة جداً.",
+    "src": [
+     "tishreen_syrian_pear_2014"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "soil_water": [
+   {
+    "t": "نُمي في مواقع من تحت 100 م (مطر نحو 750 ملم) إلى نحو 800 م (مطر نحو 1100 ملم). يتحمل الحر والصقيع والجفاف والكلس وينمو في ترب سورية مختلفة.",
+    "src": [
+     "tishreen_syrian_pear_2014"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "drought_tolerance": [
+   {
+    "t": "تحمله للجفاف والكلس يجعله مرشحاً للتحريج في المواقع الصعبة.",
+    "src": [
+     "tishreen_syrian_pear_2014"
+    ],
+    "conf": "low"
+   }
+  ],
+  "propagation": [
+   {
+    "t": "يُكثّر بالبذور. تنضيد البذور على برودة نحو 4 درجات لمدة 60 يوماً يحسن الإنبات، وغلاف البذرة يعيق الإنبات.",
+    "src": [
+     "tishreen_syrian_pear_2014"
+    ],
+    "conf": "medium"
+   },
+   {
+    "t": "تُطعم أصناف الإجاص التجارية عادة على بادرات الإجاص العادي أو السفرجل، ويقترح الباحثون سلالات الإجاص السوري أصولاً لتحملها الإجهاد.",
+    "src": [
+     "tishreen_syrian_pear_2014"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "harvest": [
+   {
+    "t": "ثماره صغيرة مستديرة يصل وزن بعضها إلى نحو 40 غ.",
+    "src": [
+     "tishreen_syrian_pear_2014"
+    ],
+    "conf": "medium"
+   }
+  ]
+ },
+ "related_qa_ids": [],
+ "images": [
+  {
+   "kind": "field_photo",
+   "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105048519/original.jpeg",
+   "image_page_url": "https://www.inaturalist.org/photos/105048519",
+   "license": "CC BY-NC",
+   "creator": "M. Salimeh (iNaturalist)",
+   "lat": 34.93661,
+   "lon": 36.19149,
+   "place_name": "دوير رسلان، طرطوس",
+   "country": "SY",
+   "location_source": "gbif_inaturalist_record",
+   "date_taken": "2020-11-19",
+   "location_confidence": "high",
+   "location_badge": "from_syria",
+   "gbif_id": "2988434536",
+   "visual_check": "not_done"
+  }
+ ],
+ "flags": [],
+ "gaps": [
+  "لا معلومات مقروءة عن المسافات وعمر الإثمار وموعد الغرس."
+ ]
+}

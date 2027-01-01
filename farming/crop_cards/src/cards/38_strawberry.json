@@ -1,0 +1,75 @@
+{
+ "id": "cc-strawberry",
+ "crop_ar": "الفريز (الفراولة)",
+ "crop_en": "Strawberry",
+ "scientific_name": "Fragaria × ananassa",
+ "category": "fruit",
+ "card_type": "field_crop",
+ "zones": [],
+ "as_of": "2027-01-01",
+ "summary_syrian": "الفريز بريف حمص الغربي بالبيوت البلاستيك، بدو تهوية منيحة وسقاية مضبوطة وشتول مضمونة.",
+ "sections": {
+  "where": [
+   {
+    "t": "تتركز زراعته في ريف حمص الغربي، في منطقة تلكلخ وسهل البقيعة، مع نحو 11,800 بيت بلاستيكي في منطقة تلكلخ، منها نحو 3000 في قرية أم جامع. وتوسعت زراعته إلى ريف اللاذقية الشرقي وريف إدلب الغربي.",
+    "src": [
+     "arabnews_strawberry_2026"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "planting_how": [
+   {
+    "t": "يُزرع في بيوت بلاستيكية (أنفاق مرتفعة). ينصح المرشدون بالتهوية الجيدة للبيوت وتنظيم الري واستعمال شتول معتمدة.",
+    "src": [
+     "arabnews_strawberry_2026"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "harvest": [
+   {
+    "t": "قدّرت مديرية زراعة حمص إنتاج موسم 2026 بنحو 9500 طن، بمتوسط نحو طن للبيت في أم جامع.",
+    "src": [
+     "arabnews_strawberry_2026"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "pests_diseases": [
+   {
+    "t": "من مشكلات القطاع ضعف جودة الشتول وغلاء المازوت والمبيدات، وأضرت السيول بنحو 255 بيتاً بخسائر وصلت إلى 70%.",
+    "src": [
+     "arabnews_strawberry_2026"
+    ],
+    "conf": "medium"
+   }
+  ]
+ },
+ "related_qa_ids": [],
+ "images": [
+  {
+   "kind": "field_photo",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Strawberry_field_with_black_plastic_mulching_in_Umm_Haratayn_al-Gharbiyah.jpg",
+   "image_page_url": "https://commons.wikimedia.org/wiki/File:Strawberry_field_with_black_plastic_mulching_in_Umm_Haratayn_al-Gharbiyah.jpg",
+   "license": "CC BY-SA",
+   "creator": "Hayan Alhasan (Wikimedia Commons)",
+   "lat": 34.71022,
+   "lon": 36.368252,
+   "place_name": "أم حارتين الغربية، سهل البقيعة، ريف حمص",
+   "country": "SY",
+   "location_source": "commons_camera_location",
+   "date_taken": "2025-10-14",
+   "location_confidence": "high",
+   "location_badge": "from_syria",
+   "gbif_id": null,
+   "visual_check": "not_done"
+  }
+ ],
+ "flags": [
+  "time_sensitive_market"
+ ],
+ "gaps": [
+  "لا معلومات مقروءة عن موعد الزراعة والأصناف والمسافات."
+ ]
+}
