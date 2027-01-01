@@ -1,0 +1,26 @@
+{
+ "id": "cc-aleppo-pine", "crop_ar": "الصنوبر الحلبي", "crop_en": "Aleppo pine", "scientific_name": "Pinus halepensis",
+ "category": "forest_tree", "card_type": "forest_tree", "zones": [1, 2], "as_of": "2027-01-01",
+ "summary_syrian": "الصنوبر الحلبي صنوبر المناطق الواطية، بينفع للتحريج تحت الألف متر، وكوزو بيفتح بعد الحريق فبيتجدد لحالو.",
+ "sections": {
+  "where": [
+   {"t": "في مقال قديم لـ FAO عن سوريا ولبنان: غابات شبه نقية من الصنوبر الحلبي في البسيط قرب الساحل والباير (نحو 800 م) وفي كرد داغ. ونصح المقال بعدم استعمال الصنوبر الحلبي والثمري للتحريج فوق 1000 م، والأفضل فوقها الأرز والشوح والعرعر.", "src": ["fao_unasylva_levant"], "conf": "medium"},
+   {"t": "مرجع عام: ينتشر غالباً في الارتفاعات المنخفضة، وفي سوريا والأردن وفلسطين جماعات منفصلة عن مداه الرئيسي غرب المتوسط.", "src": ["pausas_halepensis"], "conf": "medium"}
+  ],
+  "propagation": [
+   {"t": "يُنتج الصنوبر في المشاتل الحراجية السورية. إرشاد من لبنان: بذور الصنوبر تُخزن جافة باردة، وتُنقع بماء بارد 24–48 ساعة، وتُبذر في الربيع، وتحتاج الغراس ضوءاً كاملاً.", "src": ["sana_reforestation_2025", "iucn_nurseries_lebanon_2011"], "conf": "medium"}
+  ],
+  "drought_tolerance": [
+   {"t": "مرجع عام: الصنوبر الحلبي من أنظمة الحرائق التاجية، وله أكواز تبقى مغلقة حتى الحريق (سيروتينية) ولحاء رقيق، لذلك يتجدد من البذور بعد الحريق.", "src": ["pausas_halepensis"], "conf": "medium"}
+  ],
+  "young_tree_care": [
+   {"t": "الغراس الصغيرة تحتاج حماية من المواشي وخاصة الماعز، ولا تُستعمل الأنابيب البلاستيكية لحماية الصنوبريات.", "src": ["fao_unasylva_levant", "coello_reforleb_2019"], "conf": "medium"}
+  ]
+ },
+ "related_qa_ids": ["v2-046"],
+ "images": [
+  {"kind": "field_photo", "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442935788/original.jpg", "image_page_url": "https://www.inaturalist.org/observations/247947358", "license": "CC BY-NC 4.0", "creator": "Zuheir Shater (iNaturalist)", "lat": 35.136964, "lon": 36.112694, "place_name": "الحطانية، بانياس، طرطوس", "country": "SY", "location_source": "gbif_inaturalist_record", "date_taken": "2024-10-18", "location_confidence": "high", "location_badge": "from_syria", "gbif_id": "5133695386", "visual_check": "not_done"}
+ ],
+ "flags": ["fire_safety"],
+ "gaps": ["لا يوجد مصدر سوري حديث مقروء عن الصنوبر الحلبي خاصة."]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "cc-sesame",
+ "crop_ar": "السمسم",
+ "crop_en": "Sesame",
+ "scientific_name": "Sesamum indicum",
+ "category": "industrial",
+ "card_type": "field_crop",
+ "zones": [],
+ "as_of": "2027-01-01",
+ "summary_syrian": "السمسم صيفي، أكترو بدير الزور والرقة ودرعا، بينزرع بحزيران تقريباً والبذرة على عمق 2 سم.",
+ "sections": {
+  "where": [
+   {
+    "t": "في 2017 كانت مساحة السمسم نحو 4,074 هكتاراً، ودير الزور الأولى مساحة وإنتاجاً، ثم الرقة ودرعا واللاذقية.",
+    "src": [
+     "baath_sesame_2022"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "planting_time": [
+   {
+    "t": "في تجربة بمركز البحوث العلمية الزراعية في القامشلي زُرع السمسم في بداية الشهر السادس تقريباً (حزيران؛ النص مشوش).",
+    "src": [
+     "baath_sesame_2022"
+    ],
+    "conf": "low",
+    "review": true
+   }
+  ],
+  "planting_how": [
+   {
+    "t": "في التجربة: سطور تبعد 40 سم، و25 سم بين الجور، ونحو 4 بذور في الجورة بعمق 2 سم، مع رية خفيفة بعد الزراعة ثم ريات حسب الحاجة، في تربة طينية حمراء ثقيلة.",
+    "src": [
+     "baath_sesame_2022"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "harvest": [
+   {
+    "t": "إنتاج الطرز المحلية في التجربة نحو 300–330 كغ/هكتار.",
+    "src": [
+     "baath_sesame_2022"
+    ],
+    "conf": "low"
+   }
+  ]
+ },
+ "related_qa_ids": [],
+ "images": [
+  {
+   "kind": "herbarium_specimen",
+   "image_url": "http://mediaphoto.mnhn.fr/media/1441373547741VCfQMOXD8vptI94U",
+   "image_page_url": "https://www.gbif.org/occurrence/607794355",
+   "license": "CC BY",
+   "creator": "MNHN Paris herbarium (collected by Frères Maristes d'Alep)",
+   "lat": 36.36583,
+   "lon": 36.8875,
+   "place_name": "جبل سمعان، حلب",
+   "country": "SY",
+   "location_source": "gbif_herbarium_record",
+   "date_taken": null,
+   "location_confidence": "medium",
+   "location_badge": "from_syria",
+   "gbif_id": "607794355",
+   "visual_check": "not_done",
+   "note": "Herbarium sheet; undated; coordinates given by the collection for the place name."
+  }
+ ],
+ "flags": [
+  "thin_card"
+ ],
+ "gaps": [
+  "لا معلومات مقروءة عن الآفات والحصاد وتجنب انفراط الكبسولات."
+ ]
+}

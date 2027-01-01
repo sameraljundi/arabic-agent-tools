@@ -1,0 +1,91 @@
+{
+ "id": "cc-coriander",
+ "crop_ar": "الكزبرة (للبذور)",
+ "crop_en": "Coriander (seed crop)",
+ "scientific_name": "Coriandrum sativum",
+ "category": "spice",
+ "card_type": "field_crop",
+ "zones": [],
+ "as_of": "2027-01-01",
+ "summary_syrian": "الكزبرة للبذر بدير الزور أحسن شي تنزرع بكير بأول تشرين الأول وكثيفة، وبالساحل الزراعة بشباط أحسن من آذار.",
+ "sections": {
+  "planting_time": [
+   {
+    "t": "في محطة سعلو بدير الزور أعطت الزراعة المبكرة (أوائل تشرين الأول) أعلى إنتاج ثمار (نحو 1590 كغ/هكتار) مقارنة بالمواعيد الأحدث.",
+    "src": [
+     "furat_coriander_2025"
+    ],
+    "conf": "medium"
+   },
+   {
+    "t": "في صافيتا بطرطوس تفوقت زراعة 5 شباط على 5 آذار في معظم صفات النمو والإنتاج.",
+    "src": [
+     "tishreen_coriander_safita_2022"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "planting_how": [
+   {
+    "t": "في تجربة دير الزور: سطور تبعد 20 سم، خمس بذور في الجورة ثم التفريد إلى نبات واحد بعد نحو أربعة أسابيع. أعلى كثافة (50 نبات/م²) أعطت أعلى إنتاج، وأفضل مزيج كان الزراعة المبكرة مع الكثافة العالية (نحو 1821 كغ/هكتار).",
+    "src": [
+     "furat_coriander_2025"
+    ],
+    "conf": "medium"
+   }
+  ],
+  "water_fertiliser": [
+   {
+    "t": "في تجربة صافيتا تفوقت معدلات الآزوت المتوسطة والعالية على المنخفضة في معظم الصفات. الكميات حسب تحليل التربة والإرشاد.",
+    "src": [
+     "tishreen_coriander_safita_2022"
+    ],
+    "conf": "low"
+   }
+  ]
+ },
+ "related_qa_ids": [
+  "v2-066"
+ ],
+ "images": [
+  {
+   "kind": "field_photo",
+   "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361053089/original.jpeg",
+   "image_page_url": "https://www.inaturalist.org/photos/361053089",
+   "license": "CC BY-NC",
+   "creator": "Ali Ali (iNaturalist)",
+   "lat": 35.353057,
+   "lon": 36.014914,
+   "place_name": "جبلة، اللاذقية",
+   "country": "SY",
+   "location_source": "gbif_inaturalist_record",
+   "date_taken": "2024-03-28",
+   "location_confidence": "high",
+   "location_badge": "from_syria",
+   "gbif_id": "4606724027",
+   "visual_check": "not_done"
+  },
+  {
+   "kind": "herbarium_specimen",
+   "image_url": "http://mediaphoto.mnhn.fr/media/1441354945635ZzKLLMYuyUViMNvW",
+   "image_page_url": "https://www.gbif.org/occurrence/442603486",
+   "license": "CC BY",
+   "creator": "MNHN Paris herbarium",
+   "lat": 32.85417,
+   "lon": 36.62917,
+   "place_name": "شهبا، السويداء",
+   "country": "SY",
+   "location_source": "gbif_herbarium_record",
+   "date_taken": "1942-05-14",
+   "location_confidence": "medium",
+   "location_badge": "from_syria",
+   "gbif_id": "442603486",
+   "visual_check": "not_done",
+   "note": "Herbarium sheet; coordinates given by the collection for the place name."
+  }
+ ],
+ "flags": [],
+ "gaps": [
+  "لا معلومات مقروءة عن مساحات الكزبرة ومناطقها والآفات والتخزين."
+ ]
+}

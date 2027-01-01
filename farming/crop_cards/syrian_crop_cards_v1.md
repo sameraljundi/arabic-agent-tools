@@ -228,6 +228,9 @@ v2-042
 ### الحصاد أو القطاف
 - متوسط الهجن نحو 6 أطنان للهكتار والهدف 7 أطنان. شكا مزارعون في الرقة من انخفاض الأسعار وارتفاع التكاليف في 2026. [enab_maize_2026; ثقة: medium]
 
+### الصور
+- [not_from_syria] بيره جك على الفرات، شانلي أورفا، تركيا (37.024993, 37.977476) · CC BY · Christoph Moning (iNaturalist) · https://www.inaturalist.org/photos/60030787 · field_photo · فحص بصري: not_done
+
 ### المصادر
 - `enab_maize_2026` إنتاج سوريا من الذرة الصفراء يغطي نصف احتياجاتها — Enab Baladi, quoting the Ministry of Agriculture via SANA 2026-11-05 (خبر سوري) https://www.enabbaladi.net/832172/?amp=1
 - `fao_y4732e` Fertilizer use by crop in the Syrian Arab Republic, Chapter 2: Agro-ecological zones and farming systems — FAO 2003 (منظمة دولية) https://www.fao.org/4/Y4732E/y4732e06.htm
@@ -246,6 +249,7 @@ v2-042
 
 ### أين يُزرع في سوريا
 - الفول من محاصيل البقول في منطقة الاستقرار الأولى، ومن محاصيل الزراعة المروية أيضاً. [gcsar_zones, fao_y4732e; ثقة: medium]
+- يُزرع الفول في الساحل والمناطق الوسطى، وشمل مسح الأمراض 45 منطقة في ثلاث من مناطق الاستقرار الخمس. [ajpp_faba_diseases_1999; ثقة: medium]
 
 ### الأصناف
 - رينا مورا صنف مدخل حديثاً إلى سوريا ودُرس في تجارب جامعة تشرين. [latakia_faba_2011; ثقة: medium]
@@ -256,17 +260,23 @@ v2-042
 ### طريقة الزراعة
 - الكثافة 30×30 سم أعطت أعلى إنتاج بذور (نحو 5 أطنان للهكتار في المتوسط) مقارنة بـ 40×40 و60×60 و80×80 سم. [latakia_faba_2011; ثقة: medium]
 
+### أهم الآفات والأمراض
+- مسح 1995–1996 لـ 108 حقول: أهم الأمراض الفطرية الصدأ والتبقع الشوكولاتي (أشد في الساحل)، ولفحة الأسكوكيتا (أكثر في المناطق الوسطى)، وتبقعات الأوراق، ومعقد الذبول وتعفن الجذور. ومن الأمراض الثانوية لفحة السكليروتينيا والبياض الزغبي ونيماتودا الساق. [ajpp_faba_diseases_1999; ثقة: medium]
+
 ### أسئلة مرتبطة في مجموعة الأسئلة والأجوبة
 v2-042
+
+### الصور
+- [not_from_syria] جبل لبنان (34.133525, 35.696033) · CC BY-NC · tamaraabiakl (iNaturalist) · https://www.inaturalist.org/photos/112458998 · field_photo · فحص بصري: not_done
 
 ### المصادر
 - `gcsar_zones` Agro-ecological zones of Syria — GCSAR (General Commission for Scientific Agricultural Research), Syria  (جهة رسمية سورية) https://gcsar.gov.sy/en/?p=876
 - `fao_y4732e` Fertilizer use by crop in the Syrian Arab Republic, Chapter 2: Agro-ecological zones and farming systems — FAO 2003 (منظمة دولية) https://www.fao.org/4/Y4732E/y4732e06.htm
+- `ajpp_faba_diseases_1999` Survey of faba bean diseases in the main faba bean-growing regions of Syria — Arab Journal of Plant Protection 17(2) (abstract) 1999 (بحث علمي سوري) https://search.emarefa.net/en/detail/BIM-968567-survey-of-faba-bean-vicia-faba-l.-lrm-diseases-in-the-main-f
 - `latakia_faba_2011` تأثير موعد الزراعة والكثافة النباتية في ديناميكية نمو الساق والمساحة الورقية وإنتاجية البذور لصنف الفول رينا مورا — Latakia (Tishreen) University Journal, Biological Sciences 33(1) (abstract) 2011 (بحث علمي سوري) https://journal.latakia-univ.edu.sy/index.php/bioscnc/ar/article/view/6146
 
 ### نواقص معروفة
-- لا معلومات مقروءة عن مناطق الفول ومساحته في سوريا، ولا عن التبقع الشوكولاتي والهالوك.
-- المصدر ملخص بحث فقط.
+- لا معلومات مقروءة عن المساحة الحالية ومعدل البذار بالكيلو والهالوك.
 
 ## البطاطا (Potato, *Solanum tuberosum*)
 
@@ -342,6 +352,9 @@ v2-009, v2-010, v2-011, v2-012, v2-013, v2-024, v2-025, v2-048
 ### أسئلة مرتبطة في مجموعة الأسئلة والأجوبة
 v2-043, v2-044, v2-045
 
+### الصور
+- [not_from_syria] عثمانية، تركيا (37.058269, 36.268668) · CC BY-NC · Mehmet Çelik (iNaturalist) · https://www.inaturalist.org/photos/260624430 · field_photo · فحص بصري: not_done
+
 ### المصادر
 - `fao_y4732e` Fertilizer use by crop in the Syrian Arab Republic, Chapter 2: Agro-ecological zones and farming systems — FAO 2003 (منظمة دولية) https://www.fao.org/4/Y4732E/y4732e06.htm
 - `enab_2026_production` Syria's Wheat Production Rises 292% in 2026 (Ministry of Agriculture figures via SANA) — Enab Baladi English 2026-12-07 (خبر سوري) https://english.enabbaladi.net/archives/2026/12/syrias-wheat-production-rises-292-in-2026/
@@ -379,6 +392,9 @@ v2-043, v2-044, v2-045
 
 ### الحصاد أو القطاف
 - في التجربة جُني القطن على دفعتين: الأولى بعد تفتح أكثر من 60% من اللوز، والثانية عند التفتح الكامل. [acsad_cotton_hasaka_2020; ثقة: high]
+
+### الصور
+- [not_from_syria] قاديرلي، عثمانية، تركيا (37.263627, 36.242079) · CC BY · Christoph Moning (iNaturalist) · https://www.inaturalist.org/photos/60030974 · field_photo · فحص بصري: not_done
 
 ### المصادر
 - `acsad_cotton_hasaka_2020` تأثير موعد الزراعة وعملية التطويش في بعض الصفات الشكلية والإنتاجية لمحصول القطن في ظروف منطقة الاستقرار الأولى لمحافظة الحسكة — Arab Journal for Arid Environments 13(1), ACSAD; Al-Furat University author 2020 (بحث علمي سوري) https://acsad.org/wp-content/uploads/2024/05/J223.pdf
@@ -578,6 +594,9 @@ v2-063, v2-064
 ### التخزين
 - الأوراق الطازجة تُخزن على الصفر ورطوبة فوق 95% لمدة 2–3 أسابيع. التجفيف في الظل أو آلياً على نحو 35 درجة. [narc_sage_2018; ثقة: medium]
 
+### الصور
+- [from_syria] منطقة السويداء (32.635, 36.744444) · CC BY-NC-ND · Wa'el Almatni (iNaturalist) · https://www.inaturalist.org/photos/195652825 · field_photo · فحص بصري: not_done
+
 ### المصادر
 - `narc_sage_2018` الدليل الفني لإنتاج الميرمية في الأردن — NCARE (Jordan), REGEP project 2018 (إرشاد من بلد مجاور) https://portal.jordan.gov.jo/OD/files/7276.pdf
 
@@ -676,22 +695,47 @@ v2-063, v2-065
 
 - المعرّف: `cc-watermelon` · النوع: field_crop · الفئة: vegetable · حتى تاريخ: 2027-01-01
 - مناطق الاستقرار: 1
-- تنبيهات: thin_card, time_sensitive_market
+- تنبيهات: time_sensitive_market
 - بالعامية: البطيخ محصول صيفي، بيتزرع بعل بالمناطق اللي مطرها 350–500 ملم أو سقي، ودرعا من أهم مناطقه.
 
 ### أين يُزرع في سوريا
 - البطيخ من المحاصيل الصيفية في منطقة الاستقرار الأولى (350–600 ملم)، ويدخل في نظام القمح في المناطق التي مطرها 350–500 ملم. [fao_y4732e; ثقة: high]
 - قدّرت مديرية زراعة درعا مساحة موسم 2026 بنحو 1,009 هكتارات للبطيخ الأحمر و522 هكتاراً للأصفر، بإنتاج متوقع نحو 55 ألف طن للأحمر و20 ألف طن للأصفر، وتجاوزت المساحة الخطة. [sana_watermelon_daraa_2026; ثقة: high]
+- في الشمال الغربي كانت زراعته تاريخياً في ريف حماة الشمالي وريف إدلب الشرقي وريفي حلب الجنوبي والغربي، وتتركز اليوم في ريف إدلب الشمالي وريف حلب الغربي وسهل الروج. [enab_watermelon_idlib_2023, enab_watermelon_storage_2024; ثقة: medium]
+- في رأس العين (الحسكة) زُرع نحو 2000 دونم في موسم 2023 بحسب المكتب الزراعي في المجلس المحلي، وكثير منها يُروى من آبار بمضخات تعمل بالطاقة الشمسية. [enab_watermelon_rasalain_2023; ثقة: medium]
+
+### موعد الزراعة
+- في إدلب طريقتان: الأنفاق تُشتل في آذار وتُقطف من أوائل أيار وهي مكلفة وحساسة للصقيع والسيول، والزراعة المكشوفة (الشمسية) تُزرع في أيار وتُقطف بعد 65–80 يوماً تقريباً. [enab_watermelon_idlib_2023, enab_watermelon_storage_2024; ثقة: medium]
+- في رأس العين بدأت الزراعة في حزيران 2023 وكان القطاف أواخر آب. [enab_watermelon_rasalain_2023; ثقة: medium]
+
+### طريقة الزراعة
+- يطعّم معظم المزارعين في إدلب شتول البطيخ الأحمر على أصل القرع منذ نحو عشر سنوات، وقال مهندس زراعي إن التطعيم يزيد مقاومة الأمراض الفطرية والفيروسية ويرفع الإنتاج، بينما يشكو الأهالي من ثمار كبيرة قليلة الحلاوة. [enab_watermelon_idlib_2023, enab_watermelon_storage_2024; ثقة: low] ⚠️ يحتاج تأكيد
+- البذور الرخيصة مجهولة المصدر أتلفت نحو 1430 دونماً في رأس العين عام 2023 (جذور ضعيفة وثمار بلا لون ولا طعم). يُنصح بشراء بذور معروفة من مصدر موثوق. [enab_watermelon_rasalain_2023; ثقة: medium]
+
+### الري والتسميد بشكل عام
+- رأي مهندس زراعي في إدلب: الإفراط في السماد الآزوتي (النترات) لرفع الإنتاج يرفع النترات في الثمار، والعطش يزيد الإصابة بالأمراض. يُسمّد حسب تحليل التربة وتوصية الوحدة الإرشادية. [enab_watermelon_idlib_2023; ثقة: low] ⚠️ يحتاج تأكيد
+
+### أهم الآفات والأمراض
+- سُجل فطر الذبول الفيوزاريومي الخاص بالبطيخ (Fusarium oxysporum f.sp. niveum) في دراسة لجامعة دمشق على عينات من ريف دمشق ودرعا ودير الزور، وكانت عزلة درعا الأشد. [du_cucurbit_wilt_2025; ثقة: medium]
+- عزا مهندس زراعي في إدلب اصفرار لب الثمار وقلة حلاوتها عام 2023 إلى مرض بكتيري (الإروينيا) ينتقل بأدوات التطعيم، لا إلى الهرمونات. [enab_watermelon_idlib_2023; ثقة: low] ⚠️ يحتاج تأكيد
 
 ### الحصاد أو القطاف
 - في درعا يبدأ القطاف تدريجياً في الأراضي المروية والمزروعة مبكراً قبل البعلية (منتصف حزيران 2026). [sana_watermelon_daraa_2026; ثقة: medium]
+- الموسم في إدلب من تموز إلى منتصف أيلول. [enab_watermelon_storage_2024; ثقة: medium]
+
+### التخزين
+- يترك بعض المزارعين الثمرة على النبات ويغطونها بطبقة كثيفة من القش فتبقى نحو شهرين، وقد تمتد إلى أواخر تشرين الثاني في الجو الجاف البارد. لكن تاجراً في إدلب قدّر أن أكثر من 60% من المخزون يتلف. [enab_watermelon_storage_2024; ثقة: low] ⚠️ يحتاج تأكيد
 
 ### المصادر
 - `fao_y4732e` Fertilizer use by crop in the Syrian Arab Republic, Chapter 2: Agro-ecological zones and farming systems — FAO 2003 (منظمة دولية) https://www.fao.org/4/Y4732E/y4732e06.htm
 - `sana_watermelon_daraa_2026` زراعة درعا تتوقع موسماً جيداً للبطيخ الأحمر والأصفر مع توسع في المساحات المزروعة — SANA, quoting the Daraa Agriculture Directorate 2026-06-15 (جهة رسمية سورية) https://sana.sy/economy/syrian-economy/2502580/
+- `enab_watermelon_idlib_2023` البطيخ بلا طعم في إدلب.. ما علاقة القرع والهرمونات — Enab Baladi, quoting an agricultural engineer and a farmer 2023-07-20 (خبر سوري) https://www.enabbaladi.net/651295
+- `enab_watermelon_storage_2024` تخزين البطيخ.. مغامرة تحتمل الخسارة في إدلب — Enab Baladi 2024-11-26 (خبر سوري) https://www.enabbaladi.net/724262/
+- `enab_watermelon_rasalain_2023` بذور رديئة تتلف موسم البطيخ في رأس العين — Enab Baladi 2023-09-10 (خبر سوري) https://www.enabbaladi.net/658931/
+- `du_cucurbit_wilt_2025` Isolation, identification and pathogenicity of wilting causes of some cucurbits in Syria (abstract) — Damascus University Journal of Agricultural Sciences 41(2) 2025-05-28 (بحث علمي سوري) https://journal.damascusuniversity.edu.sy/index.php/agrj/en/article/view/10957
 
 ### نواقص معروفة
-- لا توجد مواعيد زراعة ومسافات وآفات من مصدر مقروء.
+- لا مسافات زراعة ولا معدل بذار من مصدر سوري مقروء.
 
 ## فول الصويا (Soybean, *Glycine max*)
 
@@ -853,6 +897,7 @@ v2-014, v2-015, v2-016, v2-017, v2-018, v2-019, v2-020, v2-026, v2-027, v2-046
 ### أين يُزرع في سوريا
 - في 2018 كانت مساحة العنب نحو 44,802 هكتار وإنتاجه نحو 223,383 طناً. السويداء الأولى في الإنتاج (56,365 طناً) ثم حمص (51,057) ثم حلب (35,889)، حسب المجموعة الإحصائية لوزارة الزراعة. [albaath_grape_sweida_2021; ثقة: high]
 - العنب من أشجار منطقة الاستقرار الثانية خاصة، إلى جانب الزيتون واللوز. [gcsar_zones; ثقة: high]
+- قدّرت مديرية زراعة درعا إنتاج موسم 2025 بنحو 10 آلاف طن من 604 هكتارات، أقل من المتوسط بسبب الجفاف. تراجعت زراعة العنب هناك لصالح الرمان والزيتون بسبب التكاليف وحاجته الكبيرة إلى الماء والرعاية. [sana_grape_daraa_2025; ثقة: medium]
 
 ### التربة والمطر أو الري
 - في السويداء يُزرع الحلواني بعلاً على ارتفاع نحو 1475 م بمطر نحو 450 ملم في السنة. [albaath_grape_sweida_2021; ثقة: high]
@@ -893,6 +938,7 @@ v2-014, v2-015, v2-016, v2-017, v2-018, v2-019, v2-020, v2-026, v2-027, v2-046
 ### المصادر
 - `albaath_grape_sweida_2021` تأثير مستويات التقليم الشتوي في بعض الصفات الفيزيولوجية لصنف العنب الحلواني في ظروف محافظة السويداء — Al-Baath University Journal 43(9) 2021 (بحث علمي سوري) https://journal.albaath-univ.edu.sy/index.php/Agri/article/download/69/53/187
 - `gcsar_zones` Agro-ecological zones of Syria — GCSAR (General Commission for Scientific Agricultural Research), Syria  (جهة رسمية سورية) https://gcsar.gov.sy/en/?p=876
+- `sana_grape_daraa_2025` الزراعة: إنتاج درعا من العنب هذا الموسم يقدر بـ 10 آلاف طن — SANA, quoting Daraa Directorate of Agriculture 2025-08-28 (جهة رسمية سورية) https://sana.sy/economy/2273462/
 - `narc_grape_2018` الدليل الفني لإنتاج العنب في الأردن — NCARE (Jordan) with FAO, REGEP project 2018 (إرشاد من بلد مجاور) https://portal.jordan.gov.jo/OD/files/7275.pdf
 - `du_grape_sweida_2018` تقييم بعض أصناف العنب التصنيعية المدخلة إلى محافظة السويداء — Damascus University Journal of Agricultural Sciences 34(1), GCSAR authors 2018 (بحث علمي سوري) https://journal.damascusuniversity.edu.sy/index.php/agrj/article/view/208/172
 
@@ -982,6 +1028,9 @@ v2-014, v2-015, v2-016, v2-017, v2-018, v2-019, v2-020, v2-026, v2-027, v2-046
 
 ### أسئلة مرتبطة في مجموعة الأسئلة والأجوبة
 v2-044, v2-070
+
+### الصور
+- [not_from_syria] أنطلياس، جبل لبنان (33.91705, 35.58868) · CC BY · MNHN Paris herbarium (collected by R. Gombault) · https://www.gbif.org/occurrence/694661329 · herbarium_specimen · فحص بصري: not_done
 
 ### المصادر
 - `enab_citrus_2025` مسارات لتحقيق ديمومة إنتاج الحمضيات في الساحل السوري — Enab Baladi, quoting the Ministry citrus office and Latakia and Tartus agriculture directorates 2025-11-30 (خبر سوري) https://www.enabbaladi.net/785993/
@@ -1076,6 +1125,9 @@ v2-044, v2-045
 ### أسئلة مرتبطة في مجموعة الأسئلة والأجوبة
 v2-025
 
+### الصور
+- [not_from_syria] كاهتا، أديامان، تركيا (37.8, 38.8) · CC BY-NC · emeloren (iNaturalist) · https://www.inaturalist.org/photos/121791661 · field_photo · فحص بصري: not_done
+
 ### المصادر
 - `gcsar_zones` Agro-ecological zones of Syria — GCSAR (General Commission for Scientific Agricultural Research), Syria  (جهة رسمية سورية) https://gcsar.gov.sy/en/?p=876
 - `latakia_almond_climate` تأثير بعض العناصر المناخية في إنتاجية اللوز في حلب وحماة وحمص — Latakia (Tishreen) University Journal, Biological Sciences 2007/2018 (بحث علمي سوري) https://journal.latakia-univ.edu.sy/index.php/bioscnc/ar/article/view/5818
@@ -1131,18 +1183,46 @@ v2-025
 
 - المعرّف: `cc-apricot` · النوع: fruit_tree · الفئة: fruit_tree · حتى تاريخ: 2027-01-01
 - مناطق الاستقرار: 1
-- تنبيهات: thin_card
+- تنبيهات: frost_risk_at_flowering
 - بالعامية: المشمش أشهر شي بالغوطة، الكلابي البذري بينعمل منه قمر الدين، والحموي نواته حلوة.
 
 ### أين يُزرع في سوريا
 - ينتشر المشمش في سوريا بأصناف مختلفة، وكان إنتاجه نحو 96 ألف طن عام 2009 حسب FAO. من مناطقه المعروفة غوطة دمشق (الكلابي) وحماة (الحموي). [du_apricot_seeds_2021; ثقة: medium]
 
+### التربة والمطر أو الري
+- إرشاد فلسطيني: يحتاج المشمش نحو 300–1000 ساعة برودة تحت 7 درجات حسب الصنف، وهو حساس جداً للصقيع الربيعي وقت الإزهار، فتُتجنب الأودية المنخفضة المغلقة. يفضل تربة جيدة الصرف درجة حموضتها نحو 6–7.5. [pal_apricot_guide; ثقة: high]
+
 ### الأصناف
 - من الأصناف: الكلابي (نواة مرة)، والعجمي، والبلدي، والحموي، وشكر بكر (نواة حلوة)، والتدمري (نواة مرة). [du_apricot_seeds_2021; ثقة: high]
 - حُصرت 50 سلالة من المشمش البذري الكلابي في بساتين الغوطة، وانتُخبت 11 سلالة بمواعيد نضج مختلفة لتسهيل القطاف والتسويق والتصنيع، وقُيمت لإنتاج قمر الدين. [du_apricot_ghouta_2002; ثقة: medium]
 
+### موعد الزراعة
+- إرشاد فلسطيني: أفضل موعد للغرس شباط وآذار. [pal_apricot_guide; ثقة: medium]
+
+### الإكثار
+- إرشاد فلسطيني: يُطعم المشمش البلدي على أصل اللوز المر، ويُنصح بأصول مقاومة للنيماتودا وأمراض الجذور. [pal_apricot_guide; ثقة: medium]
+
+### المسافات وحفرة الغرس
+- إرشاد فلسطيني: الحفرة بعمق 60 سم وعرض 80 سم مع 10–15 كغ سماد عضوي للشجرة، والمسافة 4–5 م بين الأشجار. [pal_apricot_guide; ثقة: medium]
+
+### رعاية الغراس الصغيرة
+- تقليم التربية شتاءً بقطع الساق على 60–80 سم وترك 3–4 أفرع جانبية، وتقليم الإثمار أواخر الشتاء قبل الإزهار لتجديد الدوابر. [pal_apricot_guide; ثقة: medium]
+
+### العمر حتى الإثمار أو النضج
+- تفترض الدراسة الاقتصادية في الدليل الفلسطيني بدء الإنتاج في السنة الرابعة. [pal_apricot_guide; ثقة: medium]
+
+### أهم الآفات والأمراض
+- من الآفات ذبابة الفاكهة وحفار الجذور (الكابنودس) وثاقبة الأفرع والمن والعنكبوت، ومن الأمراض التدرن التاجي والتقرح البكتيري والعفن البني والتثقب والبياض الدقيقي وفيروس جدري البرقوق. [pal_apricot_guide; ثقة: medium]
+
 ### الحصاد أو القطاف
+- علامات النضج: تحول لون القشرة من الأخضر إلى الأصفر أو البرتقالي مع صلابة مناسبة وحلاوة 12–15 بركس. يُقطف صباحاً دون إسقاط الثمار. [pal_apricot_guide; ثقة: medium]
 - حسب الإحصاءات الزراعية (2010) يذهب نحو 85% من الثمار للمربيات، ونحو 5% للتجفيف، ونحو 10% لقمر الدين. [du_apricot_seeds_2021; ثقة: low] ⚠️ يحتاج تأكيد
+
+### التخزين
+- يُبرد خلال 4–6 ساعات من القطاف، ويُخزن قصيراً على 0–2 درجة ورطوبة 90–95%. عمره في الظروف العادية 3–7 أيام. [pal_apricot_guide; ثقة: medium]
+
+### أسئلة مرتبطة في مجموعة الأسئلة والأجوبة
+v2-026
 
 ### الصور
 - [from_syria] التل، ريف دمشق (33.667645, 36.350407) · CC BY-SA · Pl@ntNet user (name in record) · https://identify.plantnet.org/k-caucasus/observations/1018744148 · field_photo · فحص بصري: not_done
@@ -1150,10 +1230,10 @@ v2-025
 ### المصادر
 - `du_apricot_seeds_2021` التركيب الكيميائي والمواد الفعالة في صنفي بذور المشمش الكلابي والحموي — Damascus University Journal of Agricultural Sciences 37(2) 2021 (بحث علمي سوري) https://journal.damascusuniversity.edu.sy/index.php/agrj/article/view/544/471
 - `du_apricot_ghouta_2002` دراسة فيزيائية وكيميائية لثمار بعض سلالات المشمش البذري في غوطة دمشق — Damascus University (via Shamra Academia) 2002 (بحث علمي سوري) https://shamra-academia.com/en/show/599d83f58f32e
+- `pal_apricot_guide` دليل زراعة المشمش في فلسطين — Palestinian Ministry of Agriculture with PARC and ESDC  (إرشاد من بلد مجاور) https://pal-arc.org/uploads/17587945891733434611.pdf
 
 ### نواقص معروفة
-- لا توجد معلومات مقروءة عن الأصول والتطعيم والمسافات وساعات البرودة والآفات والقطاف.
-- دليل وزارة الزراعة غير متاح من بيئة العمل.
+- معظم التفاصيل الزراعية من الدليل الفلسطيني، ولا يوجد دليل سوري مقروء عن زراعة المشمش.
 
 ## الكرز (Sweet cherry, *Prunus avium*)
 
@@ -1165,26 +1245,38 @@ v2-025
 ### أين يُزرع في سوريا
 - تتركز زراعة الكرز في عدد من المحافظات السورية في المناطق التي يزيد ارتفاعها على 800 م، ويفضل المناخ المعتدل البارد. [latakia_cherry_2025; ثقة: high]
 - الزبداني في ريف دمشق منطقة معروفة بالكرز والتفاح والإجاص، وبساتينها تعتمد على المياه الجوفية. [enab_cherry_2025; ثقة: medium]
+- في إدلب تُزرع الكرزة والمحلب في منطقة أريحا وقرى جبل الزاوية، ويُصدّر معظم الإنتاج (نحو 90%) إلى الخارج عبر تركيا. [enab_cherry_idlib_2022; ثقة: medium]
 
 ### التربة والمطر أو الري
 - في موسم 2025 الجاف قلت ساعات البرودة الشتوية فتأثرت جودة الثمار وحجمها وموعد نضجها، وأصاب الصقيع الأزهار، وتراجع الإنتاج كثيراً. [enab_cherry_2025; ثقة: medium]
 
 ### الإكثار
 - الكرز الحلو عقيم ذاتياً، فيحتاج صنفاً ملقحاً آخر، والنحل هو الملقح المناسب. [latakia_cherry_2025; ثقة: high]
+- يُطعم الكرز على أصل المحلب لأنه يتحمل الجفاف والحشرات. من الأنواع المحلية في إدلب الكرز الحلو البلدي والكرز الحامض (الوشنة). [enab_cherry_idlib_2022; ثقة: medium]
+
+### أهم الآفات والأمراض
+- ذكر مزارعون في إدلب أن حشرة حفار الساق تقتل كثيراً من نباتات المحلب، وأن الجفاف أيبس أشجاراً كثيرة، وأن موجة صقيع في أواخر الشتاء أضرت بالكرز والمحلب. [enab_cherry_idlib_2022; ثقة: low] ⚠️ يحتاج تأكيد
 
 ### الحصاد أو القطاف
 - في عين الوادي باللاذقية (نحو 1200 م) بدأ إزهار صنف رينر في 28 آذار وبلغ ذروته في 7 نيسان، ونضجت الثمار في أوائل حزيران. [latakia_cherry_2025; ثقة: high]
 
+### خبرة محلية (تحتاج تأكيد المراجعين)
+- رأي مهندس زراعي في إدلب: تحميل الكرز والمحلب بين أشجار الزيتون أضر بالكرز المجاور. [enab_cherry_idlib_2022; ثقة: low] ⚠️ يحتاج تأكيد
+
 ### أسئلة مرتبطة في مجموعة الأسئلة والأجوبة
 v2-044
+
+### الصور
+- [not_from_syria] عثمانية، تركيا (36.986271, 36.365322) · CC BY-NC · Mehmet Çelik (iNaturalist) · https://www.inaturalist.org/photos/267171430 · field_photo · فحص بصري: not_done
 
 ### المصادر
 - `latakia_cherry_2025` دراسة صنف الكرز رينر من النواحي الشكلية والتشريحية والكيميائية (عين الوادي، اللاذقية) — Latakia University Journal, Biological Sciences 47(4) 2025 (بحث علمي سوري) https://journal.latakia-univ.edu.sy/index.php/biosc/article/download/20978/14733/94765
 - `enab_cherry_2025` الكرز السوري في خطر.. ضحية الجفاف والتصدير — Enab Baladi 2025-07-04 (خبر سوري) https://www.enabbaladi.net/762385/
+- `enab_cherry_idlib_2022` عوامل تجارية ومناخية تهدد مزارعي الكرز والمحلب في إدلب — Enab Baladi, quoting farmers and an agricultural engineer 2022-06-30 (خبر سوري) https://www.enabbaladi.net/585552/?amp=1
 
 ### نواقص معروفة
 - دليل وزارة الزراعة الفني لأشجار الكرز غير متاح من بيئة العمل.
-- لا معلومات مقروءة عن الأصل (المحلب) والمسافات والآفات.
+- لا معلومات مقروءة عن المسافات وموعد الغرس.
 
 ## نخيل التمر (Date palm, *Phoenix dactylifera*)
 
@@ -1274,6 +1366,123 @@ v2-021, v2-022, v2-023
 
 ### نواقص معروفة
 - لا معلومات مقروءة عن التطعيم والمسافات وموعد الغرس.
+
+## التوت (الأبيض والشامي) (Mulberry (white and black), *Morus alba, Morus nigra*)
+
+- المعرّف: `cc-mulberry` · النوع: fruit_tree · الفئة: fruit_tree · حتى تاريخ: 2027-01-01
+- مناطق الاستقرار: 1
+- تنبيهات: thin_card
+- بالعامية: التوت الأبيض ورقو أكل دودة القز، والتوت الشامي (الأرندلي) تمرو بينوكل وبينعمل عصير ومربى، والشجرة الوحدة ممكن تعطي كتير.
+
+### أين يُزرع في سوريا
+- في دراسة بستة مواقع في طرطوس (0–500 م) حُدد 33 طرازاً: 22 من التوت الأبيض و11 من التوت الأسود، في ضهر صفرا وحصين البحر وعمريت وبصيرة وخراب ومتن الساحل. [tishreen_mulberry_tartus_2017; ثقة: high]
+
+### الأصناف
+- التوت الأسود يُسمى في سوريا التوت الشامي أو الأرندلي، وذكر البحث أن الشجرة الواحدة في حديقة منزلية قد تعطي حتى نحو 300 كغ. [tishreen_mulberry_tartus_2017; ثقة: medium] ⚠️ يحتاج تأكيد
+
+### الحصاد أو القطاف
+- أوراق التوت الأبيض الغذاء الأساسي ليرقات دودة القز، والثمار تؤكل طازجة أو تُصنع عصيراً ومربى، وتُستعمل علفاً وصبغة طبيعية. [tishreen_mulberry_tartus_2017; ثقة: high]
+
+### الصور
+- [from_syria] القورية، دير الزور (34.955626, 40.526985) · CC BY-NC 4.0 · moe_wardeh (iNaturalist) · https://www.inaturalist.org/photos/715507138 · field_photo · فحص بصري: not_done
+- [from_syria] السويداء (32.636432, 36.745502) · CC BY-NC-ND 4.0 · Wa'el Almatni (iNaturalist) · https://www.inaturalist.org/observations/174699446 · field_photo · فحص بصري: not_done
+
+### المصادر
+- `tishreen_mulberry_tartus_2017` التنوع المورفولوجي لنوعي التوت الأبيض والأسود لبعض المواقع في محافظة طرطوس — Tishreen University Journal, Biological Sciences 39(1) 2017 (بحث علمي سوري) https://journal.latakia-univ.edu.sy/index.php/bioscnc/ar/article/download/3423/3227/13051
+
+### نواقص معروفة
+- دليل وزارة الزراعة الفني لأشجار التوت غير متاح من بيئة العمل.
+- لا معلومات مقروءة عن الإكثار والمسافات والآفات.
+
+## الكزبرة (للبذور) (Coriander (seed crop), *Coriandrum sativum*)
+
+- المعرّف: `cc-coriander` · النوع: field_crop · الفئة: spice · حتى تاريخ: 2027-01-01
+- بالعامية: الكزبرة للبذر بدير الزور أحسن شي تنزرع بكير بأول تشرين الأول وكثيفة، وبالساحل الزراعة بشباط أحسن من آذار.
+
+### موعد الزراعة
+- في محطة سعلو بدير الزور أعطت الزراعة المبكرة (أوائل تشرين الأول) أعلى إنتاج ثمار (نحو 1590 كغ/هكتار) مقارنة بالمواعيد الأحدث. [furat_coriander_2025; ثقة: medium]
+- في صافيتا بطرطوس تفوقت زراعة 5 شباط على 5 آذار في معظم صفات النمو والإنتاج. [tishreen_coriander_safita_2022; ثقة: medium]
+
+### طريقة الزراعة
+- في تجربة دير الزور: سطور تبعد 20 سم، خمس بذور في الجورة ثم التفريد إلى نبات واحد بعد نحو أربعة أسابيع. أعلى كثافة (50 نبات/م²) أعطت أعلى إنتاج، وأفضل مزيج كان الزراعة المبكرة مع الكثافة العالية (نحو 1821 كغ/هكتار). [furat_coriander_2025; ثقة: medium]
+
+### الري والتسميد بشكل عام
+- في تجربة صافيتا تفوقت معدلات الآزوت المتوسطة والعالية على المنخفضة في معظم الصفات. الكميات حسب تحليل التربة والإرشاد. [tishreen_coriander_safita_2022; ثقة: low]
+
+### أسئلة مرتبطة في مجموعة الأسئلة والأجوبة
+v2-066
+
+### الصور
+- [from_syria] جبلة، اللاذقية (35.353057, 36.014914) · CC BY-NC · Ali Ali (iNaturalist) · https://www.inaturalist.org/photos/361053089 · field_photo · فحص بصري: not_done
+- [from_syria] شهبا، السويداء (32.85417, 36.62917) · CC BY · MNHN Paris herbarium · https://www.gbif.org/occurrence/442603486 · herbarium_specimen · فحص بصري: not_done
+
+### المصادر
+- `furat_coriander_2025` استجابة بعض الصفات المورفولوجية والإنتاجية لمواعيد الزراعة والكثافة النباتية للكزبرة تحت ظروف محافظة دير الزور — Al-Furat University Journal 75 2025 (بحث علمي سوري) https://journal.alfuratuniv.edu.sy/downloads/files/1771752252_75-6.pdf
+- `tishreen_coriander_safita_2022` Effect of planting date, nitrogen and salicylic acid on coriander (Safita, Tartous) — Tishreen University thesis (AGRIS record) 2022 (بحث علمي سوري) https://agris.fao.org/search/en/records/65e9b7661b4be2d52a177548
+
+### نواقص معروفة
+- لا معلومات مقروءة عن مساحات الكزبرة ومناطقها والآفات والتخزين.
+
+## السمسم (Sesame, *Sesamum indicum*)
+
+- المعرّف: `cc-sesame` · النوع: field_crop · الفئة: industrial · حتى تاريخ: 2027-01-01
+- تنبيهات: thin_card
+- بالعامية: السمسم صيفي، أكترو بدير الزور والرقة ودرعا، بينزرع بحزيران تقريباً والبذرة على عمق 2 سم.
+
+### أين يُزرع في سوريا
+- في 2017 كانت مساحة السمسم نحو 4,074 هكتاراً، ودير الزور الأولى مساحة وإنتاجاً، ثم الرقة ودرعا واللاذقية. [baath_sesame_2022; ثقة: medium]
+
+### موعد الزراعة
+- في تجربة بمركز البحوث العلمية الزراعية في القامشلي زُرع السمسم في بداية الشهر السادس تقريباً (حزيران؛ النص مشوش). [baath_sesame_2022; ثقة: low] ⚠️ يحتاج تأكيد
+
+### طريقة الزراعة
+- في التجربة: سطور تبعد 40 سم، و25 سم بين الجور، ونحو 4 بذور في الجورة بعمق 2 سم، مع رية خفيفة بعد الزراعة ثم ريات حسب الحاجة، في تربة طينية حمراء ثقيلة. [baath_sesame_2022; ثقة: medium]
+
+### الحصاد أو القطاف
+- إنتاج الطرز المحلية في التجربة نحو 300–330 كغ/هكتار. [baath_sesame_2022; ثقة: low]
+
+### الصور
+- [from_syria] جبل سمعان، حلب (36.36583, 36.8875) · CC BY · MNHN Paris herbarium (collected by Frères Maristes d'Alep) · https://www.gbif.org/occurrence/607794355 · herbarium_specimen · فحص بصري: not_done
+
+### المصادر
+- `baath_sesame_2022` تأثير أشعة غاما على الغلة البذرية ومكوناتها في الجيل الثالث للسمسم (القامشلي) — Al-Baath University Journal 44(4) 2022 (بحث علمي سوري) https://albaath-univ.edu.sy/journal/index.php/Agri/article/download/1005/944
+
+### نواقص معروفة
+- لا معلومات مقروءة عن الآفات والحصاد وتجنب انفراط الكبسولات.
+
+## البامية (Okra, *Abelmoschus esculentus*)
+
+- المعرّف: `cc-okra` · النوع: field_crop · الفئة: vegetable · حتى تاريخ: 2027-01-01
+- تنبيهات: neighbour_country_guidance_mostly
+- بالعامية: البامية بدها شوب وشمس، ما بتنبت بالبرد، منزرعها بالربيع، ومنقطفها صغيرة وطرية كل يوم أو يومين قبل ما تصير قاسية.
+
+### التربة والمطر أو الري
+- إرشاد أردني: محصول صيفي يعطي أفضل إنتاج على 25–35 درجة، والبرد يشوه القرون ويوقف النمو. تنبت البذور على 21–35 درجة وتتأخر أو تفشل تحت 15 وفوق 40 درجة. تحتاج شمساً كاملة وتربة جيدة الصرف والتهوية. [narc_okra_2018; ثقة: medium]
+
+### موعد الزراعة
+- إرشاد أردني: في الزراعة البعلية تُزرع العروة الرئيسية من منتصف نيسان إلى منتصف أيار، وعروة مبكرة محدودة من آذار إلى منتصف نيسان. في الأغوار المروية تمتد العروات من أواخر كانون الثاني إلى منتصف آب. [narc_okra_2018; ثقة: medium]
+
+### طريقة الزراعة
+- إرشاد أردني: بذار نحو 1.5–3 كغ للدونم بعمق 3–5 سم. في المروي 1–2 بذرة في الجورة والمسافة 20–30 سم بين النباتات و80–100 سم بين المساطب، وفي البعلي 2–4 بذور في الجورة و30–40 سم بين النباتات. يسرّع نقع البذور في الماء قبل الزراعة الإنبات في الجو البارد، والنقع الطويل جداً قد يقتل البذرة. [narc_okra_2018; ثقة: medium]
+
+### الري والتسميد بشكل عام
+- إرشاد أردني: الري الأول بعد 3–7 أيام من الزراعة ثم كل 2–4 أيام في المروي، والري صباحاً أفضل. سماد عضوي متخمر قبل الحراثة الأخيرة، وفوسفور وبوتاس أساساً، وآزوت على دفعات، والبوتاس مهم عند الإزهار والعقد. يُحدد البرنامج بعد تحليل التربة والماء وبإشراف الوحدة الإرشادية. [narc_okra_2018; ثقة: medium]
+
+### أهم الآفات والأمراض
+- إرشاد أردني: من الأمراض سقوط البادرات وتعفن الجذور والذبول الفيوزاريومي والبياض الدقيقي ونيماتودا تعقد الجذور، ومن الآفات الذبابة البيضاء والمن ودودة القرون والعنكبوت الأحمر والديدان القارضة. المكافحة أولاً بالأصناف المتحملة والدورة الزراعية وإزالة البقايا والأعشاب والمصائد اللاصقة، والمبيد آخر حل حسب الملصق وبعيداً عن القطاف. [narc_okra_2018; ثقة: medium]
+
+### الحصاد أو القطاف
+- إرشاد أردني: تُقطف القرون بعد 3–7 أيام من الإزهار وهي صغيرة طرية خضراء قبل أن تتليف (نحو 3–4 سم للسوق المحلي)، كل 1–2 يوم في الحر، صباحاً أو مساءً، ويستمر القطاف 2–4 أشهر. [narc_okra_2018; ثقة: medium]
+
+### التخزين
+- إرشاد أردني: تُبرد بسرعة دون ماء أو ثلج وتُخزن على 7–10 درجات ورطوبة عالية نحو 7–10 أيام، وتتضرر تحت 7 درجات. للحفظ الطويل تُجفف في الظل على خيوط أو تُسلق سلقاً خفيفاً وتُجمد. [narc_okra_2018; ثقة: medium]
+
+### المصادر
+- `narc_okra_2018` الدليل الفني لإنتاج البامية في الأردن — NCARE (Jordan) with FAO, REGEP project 2018 (إرشاد من بلد مجاور) https://portal.jordan.gov.jo/OD/files/7231.pdf
+
+### نواقص معروفة
+- لا يوجد مصدر سوري مقروء عن مناطق زراعة البامية ومواعيدها في سوريا.
+- لا صورة مفتوحة الترخيص محددة الموقع.
 
 ## التحريج وإعادة زراعة الأشجار الحراجية (دليل عام) (Reforestation with native trees (general guide), *—*)
 
@@ -1459,7 +1668,6 @@ v2-046
 
 - المعرّف: `cc-saltbush` · النوع: forest_tree · الفئة: fodder_shrub · حتى تاريخ: 2027-01-01
 - مناطق الاستقرار: 4, 5
-- تنبيهات: thin_card
 - بالعامية: الرغل شجيرة علف للبادية، الدولة زرعتها من السبعينات بالمناطق اللي مطرها قليل، بس كتير من المزارع الخاصة ما استمرت.
 
 ### أين يُزرع في سوريا
@@ -1467,8 +1675,20 @@ v2-046
 - جرّبت إيكاردا زراعة الرغل بنظام الممرات (شرائط من الشجيرات بينها محاصيل) في خناصر، مع رعي الأغنام لإعادة تأهيل المراعي. [icarda_atriplex_khanasra_photo; ثقة: medium]
 - قانون 1993 حدد زراعة الحبوب بـ 45 هكتاراً للعائلة في البادية، مع زراعة 30% منها بالشجيرات العلفية. لكن قليلاً من المزارع الخاصة بقي في شمال سوريا، وأسباب الفشل كانت موضوع مسح ميداني. ينصح بسؤال مربي المنطقة ومراكز البحوث عما نجح محلياً قبل الزراعة. [icarda_fodder_shrubs_1995; ثقة: medium] ⚠️ يحتاج تأكيد
 
+### التربة والمطر أو الري
+- يتحمل الجفاف والملوحة والتربة القلوية، وينمو في التربة الفقيرة والضحلة والمنحدرات والمنخفضات حيث المطر نحو 150–500 ملم. [icarda_halimus_factsheet_2014; ثقة: medium]
+
 ### الإكثار
 - كانت الحكومة توزع الغراس وتشرف أحياناً على الزراعة. [icarda_fodder_shrubs_1995; ثقة: high]
+- إيكاردا: حيث المطر 150–250 ملم يُبذر مباشرة في شرائط كنتورية عرضها 50–100 سم، وحيث المطر 100–150 ملم تُنقل غراس بعمر 5–6 أشهر في أكياس إلى حواف أو سدود كنتورية تحجز الماء. [icarda_halimus_factsheet_2014; ثقة: medium]
+- نقع البذور في ماء جار 10–12 ساعة يحسن الإنبات (نحو 60% دون نقع). تُنظف البذور وتُجفف وتُخزن جافة جيدة التهوية. [icarda_halimus_factsheet_2014; ثقة: medium]
+
+### رعاية الغراس الصغيرة
+- في تجربة أردنية في محمية الخناصري بقيت الغراس بعمر 4 أشهر بنسبة 94% والغراس بعمر 10 أشهر بنسبة 77%، وتساوى الإنتاج بعد سنتين، فالغراس الصغيرة أرخص وأنجح. نُقلت الغراس في كانون الثاني. [alsatari_atriplex_2018; ثقة: medium]
+- في البادية السورية (مطر نحو 117 ملم) بقي 54% من الرغل الملحي بعد أربع سنوات في مستجمعات مائية صغيرة، واحتفظت الأحواض الهلالية برطوبة أكثر من الحواف المستمرة. ويبقى الرعي الجائر أكبر تحدٍّ. [wegener_microcatchment_2010; ثقة: medium]
+
+### الحصاد أو القطاف
+- يزهر من حزيران إلى أيلول وتنضج البذور في تشرين الثاني وكانون الأول، ويصبح إنتاج البذور مهماً بعد موسمين. وهو العلف الأخضر الغني بالبروتين الوحيد أواخر الصيف وأول الخريف للنعاج والماعز الحوامل والمرضعة. [icarda_halimus_factsheet_2014; ثقة: medium]
 
 ### أسئلة مرتبطة في مجموعة الأسئلة والأجوبة
 v2-069
@@ -1479,9 +1699,12 @@ v2-069
 ### المصادر
 - `icarda_fodder_shrubs_1995` The utilization of fodder shrubs (Atriplex spp., Salsola vermiculata) by agro-pastoralists in the northern Syrian steppe — ICARDA symposium abstract (AGRIS record) 1995 (بحث علمي سوري) https://agris.fao.org/search/en/records/6471fa9477fd37171a72683d
 - `icarda_atriplex_khanasra_photo` Grazing Atriplex halimus planted in alley cropping in Khanasra, Syria (photo record) — ICARDA MEL repository 2021 (منظمة دولية) https://repo.mel.cgiar.org/items/80252ff1-231f-4d72-b5d3-59e1e0423702/full
+- `icarda_halimus_factsheet_2014` Managing rangelands: promoting sustainable native shrub species. Atriplex halimus — ICARDA 2014-12 (منظمة دولية) https://mel.cgiar.org/reporting/download/hash/E35J4WSS
+- `alsatari_atriplex_2018` Impact of seedling age on the survival and productivity of Atriplex halimus shrubs in drought-affected rangelands of Jordan (abstract) — The Rangeland Journal 40(3) 2018 (إرشاد من بلد مجاور) https://connectsci.au/rj/article/40/3/287/73168/Impact-of-seedling-age-on-the-survival-and
+- `wegener_microcatchment_2010` Mechanized micro-catchment water harvesting for improving arid rangelands in Syria — Tropentag 2010 (ICARDA authors) 2010-09 (بحث علمي سوري) https://www.tropentag.de/2010/abstracts/links/Wegener_wbByEFF8.pdf
 
 ### نواقص معروفة
-- لا توجد مواعيد غرس ومسافات وطريقة رعي مقروءة من المصدر الكامل.
+- لا أرقام مقروءة عن المسافات بين الشجيرات وحمولة الرعي.
 
 ## الأرز اللبناني (Cedar of Lebanon, *Cedrus libani*)
 
@@ -1520,15 +1743,20 @@ v2-069
 
 - المعرّف: `cc-sumac` · النوع: forest_tree · الفئة: forest_tree · حتى تاريخ: 2027-01-01
 - مناطق الاستقرار: 1, 2
-- تنبيهات: thin_card
+- تنبيهات: chemical_safety_acid_treatment
 - بالعامية: السماق شجيرة بلدية بتطلع لحالها على أطراف الأراضي والطرقات، بتمسك التربة من الانجراف، وبتفيد بهار ودباغة.
 
 ### أين يُزرع في سوريا
 - ينمو السماق برياً على أطراف الأراضي والطرقات والغابات. سُجلت شجيراته في مسوح عام 2022 في جبلة ومصياف ومشقيتا وبانياس والقدموس والشيخ بدر ووادي العيون. [tishreen_sumac_2022; ثقة: high]
 - اختارته مديرية الحراج مع الخروب والغار من الأنواع متعددة الفوائد لتحريج المواقع المحروقة في اللاذقية. [enab_latakia_fires_2025; ثقة: high]
+- جُمعت أوراق السماق وثماره لدراسة عام 2025 من قاسيون ومصياف وحماة والعدوي قرب دمشق. [du_sumac_extract_2025; ثقة: low]
+
+### الإكثار
+- بذوره ذات غلاف صلب وسكون، ونسبة إنباتها منخفضة. كسرت أبحاث في العراق وغيره السكون بمعاملة البذور بحمض قوي ثم تنضيد بارد نحو شهرين، ولم يتجاوز الإنبات الحقلي نحو 40%. هذه المعاملة خطرة ويجريها مختصون في المشاتل فقط. [sumac_germination_core, duhok_sumac_2016; ثقة: medium]
 
 ### تحمل الجفاف
 - يساهم في منع انجراف التربة. [tishreen_sumac_2022; ثقة: high]
+- جذوره قوية تتغلغل في التربة وتنتشر بسرعة، فيصلح لتثبيت التربة على المنحدرات والمواقع الصخرية والأودية، لكنه قد يصعب ضبطه حيث ينتشر. [du_sumac_extract_2025; ثقة: medium]
 
 ### أهم الآفات والأمراض
 - سُجل لأول مرة في سوريا تبقع أوراق السماق الذي يسببه فطر Alternaria alternata. [tishreen_sumac_2022; ثقة: medium]
@@ -1542,7 +1770,139 @@ v2-069
 ### المصادر
 - `tishreen_sumac_2022` First report of Alternaria alternata causing leaf spot on Rhus coriaria (sumac) in Syria — Tishreen University Journal, Biological Sciences 44 2022 (بحث علمي سوري) https://journal.latakia-univ.edu.sy/index.php/bioscnc/ar/article/download/11709/11673/62023
 - `enab_latakia_fires_2025` بعد حرائق اللاذقية.. الزراعة تخطط لتحريج ألف هكتار — Enab Baladi, quoting the Forestry Directorate 2025-07-17 (خبر سوري) https://www.enabbaladi.net/764940/%D8%A8%D8%B9%D8%AF-%D8%AD%D8%B1%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D9%84%D8%A7%D8%B0%D9%82%D9%8A%D8%A9-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D8%AA%D8%AE%D8%B7%D8%B7-%D9%84%D8%AA%D8%AD%D8%B1/?amp=1
+- `du_sumac_extract_2025` Activity of ethanol extracts of Rhus coriaria and Acer negundo in control of some seed wheat fungi — Damascus University Journal of Agricultural Sciences 44(3) 2025 (بحث علمي سوري) https://journal.damascusuniversity.edu.sy/index.php/agrj/article/download/9221/3846/177629
+- `sumac_germination_core` Effects of light, temperature and pretreatment on germination of Rhus coriaria L. seeds (abstract) — CORE record  (دليل عام غير سوري) https://core.ac.uk/works/40685357
+- `duhok_sumac_2016` Effect of soaking periods in sulfuric acid and sowing media on germination of Rhus coriaria seeds under field conditions (abstract) — 2nd Scientific Agricultural Conference, University of Duhok 2016 (إرشاد من بلد مجاور) https://search.emarefa.net/en/detail/BIM-797434-effect-of-soaking-periods-in-sulfuric-acid-and-sowing-media-
 
 ### نواقص معروفة
-- لا معلومات مقروءة عن الإكثار والغرس والقطاف.
+- لا معلومات مقروءة عن موعد القطاف والإنتاج في سوريا.
+
+## الدردار السوري (Syrian ash, *Fraxinus syriaca*)
+
+- المعرّف: `cc-syrian-ash` · النوع: forest_tree · الفئة: forest_tree · حتى تاريخ: 2027-01-01
+- مناطق الاستقرار: 1
+- تنبيهات: threatened_species
+- بالعامية: الدردار السوري شجرة الأراضي الرطبة متل الغاب، صار مهدد، بذورو بتنبت منيح إذا نقعتها ونشفتها بالتناوب شهر.
+
+### أين يُزرع في سوريا
+- الدردار السوري مهدد بالانقراض في سوريا. بقيت منه بقع متفرقة غرب سهل الغاب على السفوح الشرقية للجبال الساحلية الشمالية (قطرة الريحان، عين سموم، عناب)، وعلى الحدود مع تركيا شمال غرب عفرين، وكان موجوداً سابقاً في دمشق وحلب وعلى النهر الكبير الشمالي. [tishreen_ash_2011; ثقة: high]
+
+### التربة والمطر أو الري
+- يحتاج تربة رطبة وماء وفيراً، وكان يغطي مساحات كبيرة من مستنقعات الغاب قبل تجفيفها واستصلاحها للزراعة. [tishreen_ash_2011; ثقة: high]
+
+### الإكثار
+- نقع البذور 12 ساعة ثم تجفيفها 12 ساعة بالتناوب لمدة 30 يوماً أعطى أعلى إنبات (نحو 95% مقابل 69% بدون معاملة) وأسرع إنبات، وجاء التنضيد البارد (4–5 درجات) ثانياً (نحو 84%). يوصي البحث بالإكثار بالبذور لإنتاج غراس بجذور عميقة. [tishreen_ash_2011; ثقة: high]
+- إرشاد من لبنان: بذور الدردار تحتاج تنضيداً دافئاً ثم بارداً، والدردار يحب الظل أثناء الإنبات والنمو. [iucn_nurseries_lebanon_2011; ثقة: medium]
+- يُنتج الدردار السوري في المشاتل الحراجية السورية ضمن خطة التحريج. [sana_reforestation_2025; ثقة: high]
+
+### الحصاد أو القطاف
+- خشبه قاسٍ كثيف للأثاث والأدوات، والشجرة تزيينية وتعطي رحيقاً للنحل في شباط حين تقل الأزهار. يوصي الباحثون بإعادة إدخاله إلى الغابات المناسبة والشوارع. [tishreen_ash_2011; ثقة: high]
+
+### الصور
+- [from_syria] يبرود، ريف دمشق (33.962552, 36.643589) · CC BY-NC · Safwan Dawod (iNaturalist) · https://www.inaturalist.org/photos/653101924 · field_photo · فحص بصري: not_done
+
+### المصادر
+- `tishreen_ash_2011` تأثير بعض المعاملات الفيزيائية والكيميائية في إنتاش بذور الدردار السوري — Tishreen University Journal, Biological Sciences 33(1) 2011 (بحث علمي سوري) https://journal.latakia-univ.edu.sy/index.php/bioscnc/article/download/6140/5890/23761
+- `iucn_nurseries_lebanon_2011` Forest nurseries in Lebanon for native species production — IUCN 2011 (إرشاد من بلد مجاور) https://portals.iucn.org/library/efiles/documents/2011-038.pdf
+- `sana_reforestation_2025` استعادة الغطاء النباتي وزيادة التشجير في سوريا… أولوية عمل بعد خسائر حرائق الغابات — SANA, quoting the Forestry Directorate 2025-11-25 (جهة رسمية سورية) https://sana.sy/locals/2336852/
+
+### نواقص معروفة
+- لا توجد صورة موقعها في سوريا على GBIF.
+- لا معلومات مقروءة عن مواعيد الغرس والمسافات.
+
+## الصنوبر الحلبي (Aleppo pine, *Pinus halepensis*)
+
+- المعرّف: `cc-aleppo-pine` · النوع: forest_tree · الفئة: forest_tree · حتى تاريخ: 2027-01-01
+- مناطق الاستقرار: 1, 2
+- تنبيهات: fire_safety
+- بالعامية: الصنوبر الحلبي صنوبر المناطق الواطية، بينفع للتحريج تحت الألف متر، وكوزو بيفتح بعد الحريق فبيتجدد لحالو.
+
+### أين يُزرع في سوريا
+- في مقال قديم لـ FAO عن سوريا ولبنان: غابات شبه نقية من الصنوبر الحلبي في البسيط قرب الساحل والباير (نحو 800 م) وفي كرد داغ. ونصح المقال بعدم استعمال الصنوبر الحلبي والثمري للتحريج فوق 1000 م، والأفضل فوقها الأرز والشوح والعرعر. [fao_unasylva_levant; ثقة: medium]
+- مرجع عام: ينتشر غالباً في الارتفاعات المنخفضة، وفي سوريا والأردن وفلسطين جماعات منفصلة عن مداه الرئيسي غرب المتوسط. [pausas_halepensis; ثقة: medium]
+
+### الإكثار
+- يُنتج الصنوبر في المشاتل الحراجية السورية. إرشاد من لبنان: بذور الصنوبر تُخزن جافة باردة، وتُنقع بماء بارد 24–48 ساعة، وتُبذر في الربيع، وتحتاج الغراس ضوءاً كاملاً. [sana_reforestation_2025, iucn_nurseries_lebanon_2011; ثقة: medium]
+
+### رعاية الغراس الصغيرة
+- الغراس الصغيرة تحتاج حماية من المواشي وخاصة الماعز، ولا تُستعمل الأنابيب البلاستيكية لحماية الصنوبريات. [fao_unasylva_levant, coello_reforleb_2019; ثقة: medium]
+
+### تحمل الجفاف
+- مرجع عام: الصنوبر الحلبي من أنظمة الحرائق التاجية، وله أكواز تبقى مغلقة حتى الحريق (سيروتينية) ولحاء رقيق، لذلك يتجدد من البذور بعد الحريق. [pausas_halepensis; ثقة: medium]
+
+### أسئلة مرتبطة في مجموعة الأسئلة والأجوبة
+v2-046
+
+### الصور
+- [from_syria] الحطانية، بانياس، طرطوس (35.136964, 36.112694) · CC BY-NC 4.0 · Zuheir Shater (iNaturalist) · https://www.inaturalist.org/observations/247947358 · field_photo · فحص بصري: not_done
+
+### المصادر
+- `fao_unasylva_levant` Forest conditions in Syria and Lebanon (Unasylva 2(2)) — FAO c. 1948 (منظمة دولية) https://www.fao.org/4/x5343e/x5343e06.htm
+- `pausas_halepensis` Aleppo pine (Pinus halepensis) — J.G. Pausas (researcher page, University of Valencia site)  (دليل عام غير سوري) https://www.uv.es/jgpausas/pinus-halepensis.html
+- `sana_reforestation_2025` استعادة الغطاء النباتي وزيادة التشجير في سوريا… أولوية عمل بعد خسائر حرائق الغابات — SANA, quoting the Forestry Directorate 2025-11-25 (جهة رسمية سورية) https://sana.sy/locals/2336852/
+- `iucn_nurseries_lebanon_2011` Forest nurseries in Lebanon for native species production — IUCN 2011 (إرشاد من بلد مجاور) https://portals.iucn.org/library/efiles/documents/2011-038.pdf
+- `coello_reforleb_2019` Forest Restoration Management Plans in West Bekaa, Lebanon: Technical guide — CTFC / REFORLEB project with the Lebanese Ministry of Agriculture 2019 (إرشاد من بلد مجاور) https://reforleb.ctfc.cat/docs/Guide_Forest_Restoration_Mgt_Lebanon-Coello_2019.pdf
+
+### نواقص معروفة
+- لا يوجد مصدر سوري حديث مقروء عن الصنوبر الحلبي خاصة.
+
+## العرعر (Junipers, *Juniperus excelsa, J. oxycedrus, J. drupacea*)
+
+- المعرّف: `cc-juniper` · النوع: forest_tree · الفئة: forest_tree · حتى تاريخ: 2027-01-01
+- مناطق الاستقرار: 1
+- تنبيهات: thin_card
+- بالعامية: العرعر شجر الجبال العالية، بذورو بطيئة الإنبات وبدها تنضيد بارد، وبيستحمل البرد والريح.
+
+### أين يُزرع في سوريا
+- العرعر من الصنوبريات في الغابات السورية حسب وزارة الزراعة. في محمية الأرز والشوح بصلنفة كان عرعر Juniperus drupacea أكثر كثافة من الأرز على السفح الشرقي (نحو 479 شجرة/هكتار). [sana_forests_2026, tishreen_cedar_dieback_2023; ثقة: medium]
+- في مقال قديم لـ FAO: العرعر الشجري (J. excelsa) يكوّن غابات مفتوحة حتى حد الأشجار نحو 1800 م، ويُنصح به مع الأرز والشوح للتحريج فوق 1000 م. [fao_unasylva_levant; ثقة: medium]
+
+### الإكثار
+- إرشاد من لبنان: بذور العرعر تحتاج تنضيداً بارداً على 2–4 درجات لمدة 30–90 يوماً (أو حفظها رطبة في أكياس)، ويمكن بذرها في الخريف. العرعر الشجري من الأنواع التي يُنصح بها في مشاريع إعادة التأهيل. [iucn_nurseries_lebanon_2011, coello_reforleb_2019; ثقة: medium]
+
+### الصور
+- [from_syria] الحفة، اللاذقية (35.604706, 36.19577) · CC BY-NC 4.0 · Safwan Dawod (iNaturalist) · https://www.inaturalist.org/observations/152663917 · field_photo · فحص بصري: not_done
+
+### المصادر
+- `sana_forests_2026` وزارة الزراعة لـ سانا: نحو 528 ألف هكتار من الأراضي الحراجية وجهود لحمايتها وتنميتها — SANA, quoting the Ministry of Agriculture 2026-11-06 (جهة رسمية سورية) https://sana.sy/locals/2628014/
+- `tishreen_cedar_dieback_2023` Studying the causes of Lebanese cedar dieback in the cedar-fir protected area in Slunfeh — Tishreen University thesis (AGRIS record) 2023 (بحث علمي سوري) https://agris.fao.org/search/zh/records/66e96518cd53c72de2cad7d7
+- `fao_unasylva_levant` Forest conditions in Syria and Lebanon (Unasylva 2(2)) — FAO c. 1948 (منظمة دولية) https://www.fao.org/4/x5343e/x5343e06.htm
+- `iucn_nurseries_lebanon_2011` Forest nurseries in Lebanon for native species production — IUCN 2011 (إرشاد من بلد مجاور) https://portals.iucn.org/library/efiles/documents/2011-038.pdf
+- `coello_reforleb_2019` Forest Restoration Management Plans in West Bekaa, Lebanon: Technical guide — CTFC / REFORLEB project with the Lebanese Ministry of Agriculture 2019 (إرشاد من بلد مجاور) https://reforleb.ctfc.cat/docs/Guide_Forest_Restoration_Mgt_Lebanon-Coello_2019.pdf
+
+### نواقص معروفة
+- لا يوجد مصدر سوري مقروء عن زراعة العرعر وانتشاره بالارتفاعات.
+
+## الغار (Bay laurel, *Laurus nobilis*)
+
+- المعرّف: `cc-laurel` · النوع: forest_tree · الفئة: forest_tree · حتى تاريخ: 2027-01-01
+- مناطق الاستقرار: 1
+- تنبيهات: claim_needs_check_production_figure
+- بالعامية: الغار شجر ساحلي بيحب جنب السواقي والينابيع، ورقه وزيته للصابون والطبخ، وبينفع لتحريج الأراضي المحروقة.
+
+### أين يُزرع في سوريا
+- ينتشر طبيعياً في سهل الغاب (حماة) قرب عين الكروم، مجموعات صغيرة وأشجاراً متفرقة على مجاري المياه والينابيع على السفح الشرقي للجبال الساحلية، على ارتفاع نحو 500–600 م ومطر نحو 744 ملم. وفي كسب (اللاذقية) أتت الحرائق على معظم المواقع البرية وبقيت أشجار في البساتين والحدائق. [tishreen_laurel_2023; ثقة: medium]
+- اختارته مديرية الحراج مع الخروب والسماق من الأنواع متعددة الفوائد لتحريج المواقع المحروقة في اللاذقية. [enab_latakia_fires_2025; ثقة: medium]
+- ينمو في أملاك الدولة الحراجية والأملاك الخاصة، وقال مدير الحراج في وزارة الزراعة عام 2023 إن الإنتاج السنوي من الورق 500–600 ألف طن، وهو رقم لم يُشرح كيف قيس ويحتاج تحققاً. [enab_laurel_2023; ثقة: low] ⚠️ يحتاج تأكيد
+
+### التربة والمطر أو الري
+- في الغاب تربة بنية متوسطية غنية بالمادة العضوية، وفي كسب تربة رملية طينية فقيرة بالكلس والفوسفور على صخور بركانية خضراء، فيتحمل ترباً مختلفة ما دامت الرطوبة جيدة. [tishreen_laurel_2023; ثقة: medium]
+
+### رعاية الغراس الصغيرة
+- يوصي الباحثون به في أنظمة الزراعة الحراجية وتحريج الغابات المحروقة لأنه متعدد الاستعمالات. [tishreen_laurel_2023; ثقة: medium]
+
+### الحصاد أو القطاف
+- الورق المجموع وقت الإزهار أغنى بالزيت منه وقت العقد، وموعد قطاف الثمار يختلف بين المواقع ويؤثر في تركيبها. [tishreen_laurel_2023; ثقة: medium]
+- رفعت الحكومة حصة تصدير ورق الغار لعام 2023 من 1000 إلى 3000 طن، بشرط الاستثمار المستدام وفق قانون الحراج. [enab_laurel_2023; ثقة: medium]
+
+### الصور
+- [from_syria] صافيتا، طرطوس (34.838982, 36.058891) · CC BY-NC · Ali Ali (iNaturalist) · https://www.inaturalist.org/photos/260869142 · field_photo · فحص بصري: not_done
+
+### المصادر
+- `tishreen_laurel_2023` Comparison of some chemical composition of the leaves and fruits of Laurus nobilis in natural distribution sites in Syria: Al-Ghab and Kassab — Tishreen University Journal, Biological Sciences 54(3) 2023 (بحث علمي سوري) https://journal.latakia-univ.edu.sy/index.php/bioscnc/article/download/14655/12623/61401
+- `enab_latakia_fires_2025` بعد حرائق اللاذقية.. الزراعة تخطط لتحريج ألف هكتار — Enab Baladi, quoting the Forestry Directorate 2025-07-17 (خبر سوري) https://www.enabbaladi.net/764940/%D8%A8%D8%B9%D8%AF-%D8%AD%D8%B1%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D9%84%D8%A7%D8%B0%D9%82%D9%8A%D8%A9-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D8%AA%D8%AE%D8%B7%D8%B7-%D9%84%D8%AA%D8%AD%D8%B1/?amp=1
+- `enab_laurel_2023` إنتاج ورق الغار يصل إلى 600 ألف طن سنويًا في سوريا — Enab Baladi, quoting the Ministry of Agriculture forestry director via Al-Watan 2023-04-11 (خبر سوري) https://www.enabbaladi.net/637461/
+
+### نواقص معروفة
+- لا معلومات مقروءة عن إكثار الغار ومسافات الغرس في سوريا.
 
