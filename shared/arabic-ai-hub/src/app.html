@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Arabic AI Hub</title>
+		<meta name="claude:search" content="A bilingual Arabic and English developer hub that catalogues Arabic AI models, datasets, benchmarks and tools with scores, quickstart code and notebooks to try each one. Builders search and filter by use case, dialect, licence and score, compare entries side by side, get picks from a decision helper, and browse open community projects for what is still missing. Sky-blue and navy design, like a model registry or leaderboard site." />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+		<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet" />
+		%sveltekit.head%
+		<script>
+			try { var l = localStorage.getItem('lang'); if (l === 'ar') { document.documentElement.lang = 'ar'; document.documentElement.dir = 'rtl'; } } catch (e) {}
+			new MutationObserver(function () { document.querySelectorAll('.stack td:not([data-l])').forEach(function (c) { var i = 0, p = c; while ((p = p.previousElementSibling)) i += p.colSpan; var h = c.closest('table').rows[0].cells[i]; c.dataset.l = h ? h.textContent : ''; }); }).observe(document, { childList: true, subtree: true });
+		</script>
+	</head>
+	<body data-sveltekit-preload-data="hover">
+		<div style="display: contents">%sveltekit.body%</div>
+	</body>
+</html>
