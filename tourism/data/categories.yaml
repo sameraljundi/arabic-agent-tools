@@ -1,0 +1,1467 @@
+- id: out_of_scope
+  description: Not about travelling to Syria (e.g. Syrians emigrating elsewhere, other
+    countries)
+  keywords:
+    en:
+    - asylum in germany
+    - resettlement
+    - green card
+    ar:
+    - لجوء في
+    - الهجرة إلى كندا
+- id: expatriates
+  description: 'Syrians abroad visiting or returning: passports, military service,
+    status settlement, refugee status'
+  keywords:
+    en:
+    - syrian passport
+    - military service
+    - conscription
+    - refugee
+    - returnee
+    - return to syria
+    - dual citizen
+    - syrian citizen
+    - diaspora
+    - expat
+    - unhcr
+    - my family in syria
+    ar:
+    - مغترب
+    - المغتربين
+    - خدمة العلم
+    - البدل
+    - تسوية
+    - جواز سفر سوري
+    - الجواز السوري
+    - العودة إلى سوريا
+    - العودة الى سوريا
+    - لاجئ
+    - اللاجئين
+    - العائدين
+    - السوريين في
+    - الجنسية
+    - إقامة الحماية
+    - حماية
+    de:
+    - eingebürgerte syrer
+    - schutzstatus
+    - flüchtling
+    - wehrdienst
+    fr:
+    - réfugié
+    - service militaire
+    tr:
+    - geçici koruma
+    - bayram izni
+    - suriyeli
+    es:
+    - refugiado
+- id: borders
+  description: Land border crossings into/out of Syria
+  keywords:
+    en:
+    - border
+    - crossing
+    - masnaa
+    - nasib
+    - jaber
+    - bab al-hawa
+    - bab al hawa
+    - kilis
+    - cilvegozu
+    - cilvegözü
+    - overland
+    - by land
+    - from lebanon
+    - from jordan
+    - from turkey
+    - from iraq
+    - from beirut
+    - from amman
+    - al-tanf
+    - abu kamal
+    ar:
+    - معبر
+    - المعابر
+    - الحدود
+    - الحدودي
+    - المصنع
+    - نصيب
+    - جابر
+    - باب الهوى
+    - باب السلامة
+    - برا
+    - براً
+    - من لبنان
+    - من الأردن
+    - من الاردن
+    - من تركيا
+    - من العراق
+    fr:
+    - frontière
+    - par la route
+    - depuis le liban
+    - depuis la jordanie
+    - depuis la turquie
+    - passage
+    es:
+    - frontera
+    - por tierra
+    - desde líbano
+    - desde jordania
+    - desde turquía
+    de:
+    - grenze
+    - grenzübergang
+    - landweg
+    tr:
+    - sınır
+    - sinir kapısı
+    - kapısı
+    - karayolu
+    it:
+    - frontiera
+    - confine
+    - via terra
+    ru:
+    - границ
+    - погранпереход
+    pt:
+    - fronteira
+- id: entry_visa
+  description: Visas, entry permits, passport stamps, entry requirements
+  keywords:
+    en:
+    - visa
+    - visas
+    - voa
+    - visa on arrival
+    - e-visa
+    - evisa
+    - entry requirement
+    - passport stamp
+    - israeli stamp
+    - permit
+    - pre-approval
+    - security clearance
+    - allowed to enter
+    - can i enter
+    - passport valid
+    - immigration
+    ar:
+    - تأشيرة
+    - تاشيرة
+    - فيزا
+    - الفيزا
+    - موافقة أمنية
+    - الموافقة المسبقة
+    - موافقة مسبقة
+    - دخول سوريا
+    - شروط الدخول
+    - ختم
+    - إذن دخول
+    - سمة
+    fr:
+    - visa
+    es:
+    - visado
+    - visa
+    de:
+    - visum
+    - einreise
+    tr:
+    - vize
+    it:
+    - visto
+    ru:
+    - виза
+    - визу
+    - въезд
+    pt:
+    - visto
+    nl:
+    - visum
+    fa:
+    - ویزا
+    - روادید
+- id: safety
+  description: Is it safe, security situation, advisories, kidnapping, checkpoints,
+    women/solo safety
+  keywords:
+    en:
+    - safe
+    - avoid
+    - safer
+    - unsafe
+    - safety
+    - dangerous
+    - danger
+    - security
+    - kidnap
+    - terror
+    - isis
+    - war
+    - checkpoint
+    - travel advisory
+    - advisory
+    - travel warning
+    - insurance
+    - unrest
+    - conflict
+    - bomb
+    - attack
+    - solo female
+    - woman alone
+    - women travel
+    ar:
+    - آمن
+    - امن
+    - أمان
+    - الأمان
+    - خطر
+    - خطير
+    - الوضع الأمني
+    - أمنية
+    - حواجز
+    - حاجز
+    - خطف
+    - تحذير
+    - مخاطر
+    fr:
+    - sécurité
+    - dangereux
+    - danger
+    - sûr
+    - risque
+    - guerre
+    - assurance
+    es:
+    - seguro
+    - segura
+    - seguridad
+    - peligro
+    - peligroso
+    - guerra
+    de:
+    - sicher
+    - sicherheit
+    - gefährlich
+    - reisewarnung
+    - krieg
+    tr:
+    - güvenli
+    - güvenlik
+    - tehlike
+    - tehlikeli
+    - savaş
+    it:
+    - sicuro
+    - sicura
+    - sicurezza
+    - pericol
+    - guerra
+    ru:
+    - безопас
+    - опасно
+    - войн
+    pt:
+    - seguro
+    - segura
+    - segurança
+    - perigo
+    nl:
+    - veilig
+    fa:
+    - امن
+    - امنیت
+    - خطرناک
+- id: danger_nature
+  description: Landmines, unexploded ordnance, heat, earthquakes, wildfires, wildlife
+  keywords:
+    en:
+    - landmine
+    - mine field
+    - unexploded
+    - ordnance
+    - earthquake
+    - wildfire
+    - sandstorm
+    - heatwave
+    - snake
+    - scorpion
+    ar:
+    - ألغام
+    - الغام
+    - لغم
+    - مخلفات الحرب
+    - زلزال
+    - حرائق
+    - عاصفة رملية
+    - عقارب
+    - أفاعي
+    fr:
+    - mines antipersonnel
+    - séisme
+    de:
+    - landmine
+    - erdbeben
+    es:
+    - minas
+    - terremoto
+    tr:
+    - mayın
+    - deprem
+- id: money
+  description: Currency, cash, cards, ATMs, exchange, costs, prices, budget
+  keywords:
+    en:
+    - money
+    - cash
+    - costs
+    - prices
+    - cards
+    - atms
+    - atm
+    - credit card
+    - debit card
+    - visa card
+    - mastercard
+    - exchange
+    - currency
+    - dollar
+    - usd
+    - euro
+    - lira
+    - pound
+    - syp
+    - cost
+    - price
+    - budget
+    - expensive
+    - cheap
+    - how much
+    - tip
+    - tipping
+    - western union
+    - bank
+    - 'pay '
+    ar:
+    - تصريف
+    - صرف
+    - الدولار
+    - دولار
+    - الليرة
+    - ليرة
+    - العملة
+    - بطاقة
+    - البطاقات
+    - ماستركارد
+    - فيزا كارد
+    - صراف
+    - الصراف
+    - تكلفة
+    - تكاليف
+    - سعر
+    - أسعار
+    - اسعار
+    - كم يكلف
+    - ميزانية
+    - الدفع
+    - بنك
+    - حوالة
+    - الحوالات
+    fr:
+    - argent
+    - carte bancaire
+    - distributeur
+    - change
+    - dollars
+    - euros
+    - budget
+    - prix
+    - coût
+    - combien
+    es:
+    - dinero
+    - tarjeta
+    - cajero
+    - cambio
+    - dólares
+    - euros
+    - presupuesto
+    - precio
+    - cuánto cuesta
+    - cuesta
+    de:
+    - geld
+    - kreditkarte
+    - geldautomat
+    - wechseln
+    - kosten
+    - preis
+    - bargeld
+    tr:
+    - para
+    - kredi kartı
+    - döviz
+    - dolar
+    - fiyat
+    - ücret
+    - masraf
+    it:
+    - soldi
+    - denaro
+    - carta di credito
+    - bancomat
+    - cambio
+    - costo
+    - prezzo
+    - quanto costa
+    ru:
+    - деньги
+    - денег
+    - карт
+    - доллар
+    - обмен
+    - стоимость
+    - цена
+    - сколько стоит
+    pt:
+    - dinheiro
+    - cartão
+    - câmbio
+    - custo
+    - preço
+    fa:
+    - هزینه
+    - قیمت
+    - پول
+    - ارز
+- id: internet_power
+  description: SIM cards, mobile data, internet, VPN, electricity cuts, phone charging
+  keywords:
+    en:
+    - sim
+    - esim
+    - internet
+    - wifi
+    - wi-fi
+    - mobile data
+    - data plan
+    - vpn
+    - syriatel
+    - mtn
+    - phone
+    - electricity
+    - power cut
+    - power outage
+    - blackout
+    - generator
+    - whatsapp
+    - roaming
+    - plug
+    - adapter
+    ar:
+    - شريحة
+    - شرائح
+    - الإنترنت
+    - الانترنت
+    - انترنت
+    - إنترنت
+    - واي فاي
+    - سيريتل
+    - ام تي ان
+    - إم تي إن
+    - الكهرباء
+    - كهرباء
+    - التقنين
+    - انقطاع
+    - مولدة
+    - رومينغ
+    - تجوال
+    - VPN
+    - في بي إن
+    - الاتصالات
+    - الهاتف
+    fr:
+    - carte sim
+    - internet
+    - électricité
+    - coupure
+    - téléphone
+    - wifi
+    es:
+    - tarjeta sim
+    - internet
+    - electricidad
+    - teléfono
+    - wifi
+    de:
+    - sim-karte
+    - simkarte
+    - internet
+    - strom
+    - handy
+    tr:
+    - hat
+    - internet
+    - elektrik
+    - telefon
+    it:
+    - sim
+    - internet
+    - elettricità
+    - telefono
+    ru:
+    - сим
+    - интернет
+    - электричеств
+    - связь
+    pt:
+    - chip
+    - internet
+    - eletricidade
+- id: transport
+  description: Flights, airports, buses, taxis, car hire, driving, getting around
+  keywords:
+    en:
+    - flight
+    - ferry
+    - fly
+    - airline
+    - airport
+    - bus
+    - taxi
+    - uber
+    - car rental
+    - rent a car
+    - hire a car
+    - drive
+    - driving
+    - train
+    - transport
+    - get around
+    - getting around
+    - get to
+    - how to get
+    - how do i get
+    - from damascus to
+    - minibus
+    - microbus
+    - service taxi
+    - driver
+    - route
+    ar:
+    - رحلة طيران
+    - رحلات
+    - طيران
+    - طائرة
+    - الطيران
+    - مطار
+    - المطار
+    - تذكرة
+    - تذاكر
+    - باص
+    - حافلة
+    - حافلات
+    - تكسي
+    - تاكسي
+    - سيارة
+    - استئجار سيارة
+    - قيادة
+    - القطار
+    - قطار
+    - المواصلات
+    - مواصلات
+    - النقل
+    - كيف أصل
+    - كيف اصل
+    - كيفية الوصول
+    - الطريق إلى
+    - السفر برا
+    - سرفيس
+    - كم تبعد
+    - المسافة
+    fr:
+    - vol
+    - avion
+    - aéroport
+    - bus
+    - taxi
+    - voiture
+    - location
+    - train
+    - transport
+    - se déplacer
+    - aller à
+    - conduire
+    es:
+    - vuelo
+    - avión
+    - aeropuerto
+    - autobús
+    - bus
+    - taxi
+    - coche
+    - alquiler
+    - tren
+    - transporte
+    - moverse
+    - llegar a
+    - cómo llegar
+    - conducir
+    de:
+    - flug
+    - flughafen
+    - bus
+    - taxi
+    - mietwagen
+    - auto
+    - zug
+    - anreise
+    - fahren
+    tr:
+    - uçak
+    - uçuş
+    - havalimanı
+    - havaalanı
+    - otobüs
+    - taksi
+    - araç
+    - araba
+    - tren
+    - ulaşım
+    - nasıl gidilir
+    - bilet
+    it:
+    - volo
+    - aereo
+    - aeroporto
+    - autobus
+    - pullman
+    - taxi
+    - auto
+    - treno
+    - trasport
+    - come arrivare
+    ru:
+    - рейс
+    - самолет
+    - самолёт
+    - аэропорт
+    - автобус
+    - такси
+    - машин
+    - поезд
+    - добраться
+    - транспорт
+    pt:
+    - voo
+    - avião
+    - aeroporto
+    - ônibus
+    - táxi
+    - carro
+    - transporte
+    - chegar
+    fa:
+    - پرواز
+    - فرودگاه
+    - بلیط
+    - اتوبوس
+    nl:
+    - vlucht
+    - vliegen
+    - bus
+- id: stay
+  description: Hotels, hostels, guesthouses, Airbnb, booking accommodation
+  keywords:
+    en:
+    - hotel
+    - stay
+    - hotels
+    - hostels
+    - rooms
+    - hostel
+    - guesthouse
+    - guest house
+    - airbnb
+    - accommodation
+    - where to stay
+    - booking.com
+    - room
+    - homestay
+    - couchsurf
+    ar:
+    - فندق
+    - فنادق
+    - الفنادق
+    - الفندق
+    - إقامة
+    - الإقامة
+    - اقامة
+    - شقق
+    - شقة
+    - نزل
+    - حجز
+    - أين أقيم
+    - اين اقيم
+    - منتجع
+    - منتجعات
+    fr:
+    - hôtel
+    - hotel
+    - auberge
+    - hébergement
+    - logement
+    - dormir
+    - chambre
+    es:
+    - hotel
+    - hostal
+    - alojamiento
+    - dormir
+    - habitación
+    de:
+    - hotel
+    - unterkunft
+    - hostel
+    - übernachten
+    tr:
+    - otel
+    - konaklama
+    - pansiyon
+    it:
+    - hotel
+    - albergo
+    - alloggio
+    - dormire
+    - ostello
+    ru:
+    - отел
+    - гостиниц
+    - хостел
+    - жиль
+    pt:
+    - hotel
+    - hospedagem
+    - pousada
+    - albergue
+    fa:
+    - هتل
+    nl:
+    - hotel
+    - overnachten
+- id: food
+  description: Food, restaurants, drinks, alcohol, water, vegetarian, Ramadan eating
+  keywords:
+    en:
+    - food
+    - foods
+    - eat
+    - eating
+    - restaurant
+    - dish
+    - cuisine
+    - vegetarian
+    - vegan
+    - halal
+    - alcohol
+    - beer
+    - wine
+    - drink
+    - tap water
+    - coffee
+    - shawarma
+    - falafel
+    - kibbeh
+    - ice cream
+    - bakdash
+    - sweets
+    - breakfast
+    ar:
+    - أكل
+    - اكل
+    - أكلات
+    - اكلات
+    - طعام
+    - مطعم
+    - مطاعم
+    - المطاعم
+    - الطعام
+    - أطباق
+    - مأكولات
+    - نباتي
+    - كحول
+    - الكحول
+    - مشروبات
+    - ماء الشرب
+    - مياه الشرب
+    - قهوة
+    - شاورما
+    - فلافل
+    - كبة
+    - بكداش
+    - حلويات
+    - فطور
+    - شاي
+    fr:
+    - manger
+    - nourriture
+    - restaurant
+    - cuisine
+    - plat
+    - végétarien
+    - alcool
+    - bière
+    - vin
+    - eau du robinet
+    es:
+    - comer
+    - comida
+    - restaurante
+    - gastronomía
+    - plato
+    - vegetariano
+    - alcohol
+    - cerveza
+    - vino
+    - agua del grifo
+    de:
+    - essen
+    - restaurant
+    - küche
+    - gericht
+    - vegetarisch
+    - alkohol
+    - bier
+    - wein
+    - leitungswasser
+    tr:
+    - yemek
+    - restoran
+    - mutfak
+    - lezzet
+    - alkol
+    - içki
+    - 'su '
+    it:
+    - mangiare
+    - cibo
+    - ristorant
+    - cucina
+    - piatt
+    - vegetarian
+    - alcol
+    - birra
+    - vino
+    ru:
+    - еда
+    - ресторан
+    - кухн
+    - блюд
+    - алкогол
+    - пиво
+    - вино
+    pt:
+    - comida
+    - comer
+    - restaurante
+    - culinária
+    - álcool
+    fa:
+    - غذا
+    - رستوران
+- id: health
+  description: Vaccinations, medicine, hospitals, pharmacies, illness, medical care
+  keywords:
+    en:
+    - vaccin
+    - vaccine
+    - medicine
+    - medication
+    - hospital
+    - pharmacy
+    - doctor
+    - health
+    - cholera
+    - malaria
+    - covid
+    - sick
+    - medical
+    - first aid
+    ar:
+    - لقاح
+    - لقاحات
+    - تطعيم
+    - دواء
+    - أدوية
+    - ادوية
+    - مستشفى
+    - مشفى
+    - صيدلية
+    - طبيب
+    - صحة
+    - الصحية
+    - كوليرا
+    - كورونا
+    - مرض
+    fr:
+    - vaccin
+    - médicament
+    - hôpital
+    - pharmacie
+    - santé
+    - médecin
+    es:
+    - vacuna
+    - medicamento
+    - hospital
+    - farmacia
+    - salud
+    - médico
+    de:
+    - impfung
+    - medikament
+    - krankenhaus
+    - apotheke
+    - gesundheit
+    - arzt
+    tr:
+    - aşı
+    - ilaç
+    - hastane
+    - eczane
+    - sağlık
+    it:
+    - vaccin
+    - medicin
+    - ospedale
+    - farmacia
+    - salute
+    ru:
+    - прививк
+    - вакцин
+    - лекарств
+    - больниц
+    - аптек
+    - здоров
+    pt:
+    - vacina
+    - remédio
+    - hospital
+    - farmácia
+    - saúde
+- id: law_customs
+  description: Laws, customs rules, photography and drone rules, what you can bring,
+    police, registration
+  keywords:
+    en:
+    - drone
+    - photograph
+    - photo
+    - camera
+    - customs
+    - allowed to bring
+    - bring into
+    - duty free
+    - law
+    - legal
+    - illegal
+    - police
+    - arrest
+    - register
+    - binoculars
+    - starlink
+    - satellite phone
+    - confiscat
+    - declare
+    ar:
+    - درون
+    - الدرون
+    - طائرة مسيرة
+    - تصوير
+    - التصوير
+    - كاميرا
+    - الجمارك
+    - جمرك
+    - جمركي
+    - قانون
+    - القانون
+    - مسموح
+    - ممنوع
+    - يسمح
+    - الشرطة
+    - مصادرة
+    - التصريح عن
+    - إدخال
+    - ادخال
+    fr:
+    - drone
+    - photo
+    - appareil photo
+    - douane
+    - loi
+    - interdit
+    - police
+    es:
+    - dron
+    - fotograf
+    - cámara
+    - aduana
+    - ley
+    - prohibido
+    - policía
+    de:
+    - drohne
+    - fotografieren
+    - kamera
+    - zoll
+    - gesetz
+    - verboten
+    - polizei
+    tr:
+    - drone
+    - fotoğraf
+    - gümrük
+    - yasak
+    - kanun
+    - polis
+    it:
+    - drone
+    - fotograf
+    - dogana
+    - legge
+    - vietato
+    - polizia
+    ru:
+    - дрон
+    - фото
+    - таможн
+    - закон
+    - запрещ
+    - полици
+    pt:
+    - drone
+    - fotograf
+    - alfândega
+    - proibido
+- id: culture
+  description: Dress code, religion, etiquette, language, Ramadan, holidays, people,
+    women's dress
+  keywords:
+    en:
+    - dress
+    - wear
+    - clothes
+    - clothing
+    - hijab
+    - headscarf
+    - veil
+    - modest
+    - religion
+    - religious
+    - christian
+    - muslim
+    - mosque etiquette
+    - ramadan
+    - eid
+    - holiday
+    - culture
+    - custom
+    - etiquette
+    - language
+    - arabic
+    - english spoken
+    - speak english
+    - people friendly
+    - locals
+    - gift
+    - lgbt
+    - gay
+    - couple
+    - unmarried
+    ar:
+    - لباس
+    - اللباس
+    - ملابس
+    - الملابس
+    - الحجاب
+    - حجاب
+    - ارتداء
+    - رمضان
+    - العيد
+    - عيد
+    - الأعياد
+    - الأعياد
+    - عطلة
+    - العطل
+    - ثقافة
+    - عادات
+    - تقاليد
+    - اللغة
+    - لغة
+    - المسيحي
+    - الديني
+    - الدينية
+    - الشعب السوري
+    - السوريين
+    fr:
+    - s'habiller
+    - tenue
+    - vêtements
+    - voile
+    - foulard
+    - religion
+    - ramadan
+    - culture
+    - coutume
+    - langue
+    - anglais
+    - femme
+    es:
+    - vestir
+    - ropa
+    - velo
+    - pañuelo
+    - religión
+    - ramadán
+    - cultura
+    - costumbre
+    - idioma
+    - inglés
+    - mujer
+    de:
+    - kleidung
+    - anziehen
+    - kopftuch
+    - religion
+    - ramadan
+    - kultur
+    - sprache
+    - englisch
+    - frau
+    tr:
+    - kıyafet
+    - giyim
+    - başörtüsü
+    - türban
+    - ramazan
+    - bayram
+    - kültür
+    - dil
+    it:
+    - vestir
+    - abbigliamento
+    - velo
+    - religion
+    - ramadan
+    - cultura
+    - lingua
+    - inglese
+    - donna
+    ru:
+    - одежд
+    - одеваться
+    - хиджаб
+    - платок
+    - религи
+    - рамадан
+    - культур
+    - язык
+    pt:
+    - roupa
+    - vestir
+    - véu
+    - religião
+    - ramadã
+    - cultura
+    - idioma
+    - mulher
+    fa:
+    - حجاب
+    - پوشش
+- id: activities
+  description: 'Things to do: hiking, tours, guides, beaches, museums, nightlife,
+    shopping, festivals'
+  keywords:
+    en:
+    - tour
+    - tours
+    - guide
+    - guides
+    - guided
+    - hike
+    - hikes
+    - hiking
+    - trek
+    - beach
+    - swim
+    - museum
+    - nightlife
+    - bar
+    - club
+    - shopping
+    - souvenir
+    - souk
+    - market
+    - hammam
+    - festival
+    - ski
+    - camping
+    - things to do
+    - what to do
+    - attraction
+    - sightseeing
+    - excursion
+    - day trip
+    ar:
+    - جولة
+    - جولات
+    - دليل سياحي
+    - مرشد
+    - المرشد
+    - رحلة يوم
+    - شاطئ
+    - شواطئ
+    - سباحة
+    - متحف
+    - متاحف
+    - سهر
+    - تسوق
+    - التسوق
+    - هدايا
+    - سوق
+    - أسواق
+    - حمام
+    - مهرجان
+    - تزلج
+    - تخييم
+    - أنشطة
+    - نشاطات
+    - ماذا أفعل
+    - أفضل الأماكن
+    - معالم
+    - المعالم
+    - السياحية
+    - سياحية
+    - أماكن سياحية
+    - زيارة
+    - نزهة
+    fr:
+    - visite
+    - guide
+    - randonnée
+    - plage
+    - musée
+    - souk
+    - excursion
+    - que faire
+    - à voir
+    - activités
+    - circuit
+    es:
+    - tour
+    - guía
+    - excursión
+    - senderismo
+    - playa
+    - museo
+    - zoco
+    - qué hacer
+    - qué ver
+    - actividades
+    - visitar
+    de:
+    - tour
+    - führer
+    - reiseführer
+    - wandern
+    - strand
+    - museum
+    - souk
+    - ausflug
+    - sehenswürdigkeit
+    - besichtigen
+    - rundreise
+    tr:
+    - tur
+    - rehber
+    - gezi
+    - gezilecek
+    - plaj
+    - müze
+    - çarşı
+    - görülecek
+    - yapılacak
+    it:
+    - tour
+    - guida
+    - escursion
+    - spiaggia
+    - museo
+    - suk
+    - cosa fare
+    - cosa vedere
+    - visitare
+    ru:
+    - экскурс
+    - гид
+    - тур
+    - пляж
+    - музей
+    - что посмотреть
+    - достопримечательност
+    pt:
+    - passeio
+    - guia
+    - excursão
+    - praia
+    - museu
+    - o que fazer
+    - o que ver
+    fa:
+    - دیدنی
+    - جاذبه
+    - تور
+    nl:
+    - rondreis
+    - bezienswaardig
+- id: planning
+  description: Itineraries, how many days, best time to visit, weather, what to pack,
+    trip planning, solo/group
+  keywords:
+    en:
+    - itinerary
+    - hot
+    - cold
+    - august
+    - do-able
+    - doable
+    - how many days
+    - how long
+    - best time
+    - weather
+    - climate
+    - temperature
+    - pack
+    - what to bring
+    - plan
+    - planning
+    - trip
+    - week in
+    - days in
+    - route
+    - season
+    - winter
+    - summer
+    - solo
+    - group
+    - agency
+    - travel agent
+    - advice
+    - tips
+    - recommend
+    ar:
+    - برنامج
+    - خطة
+    - كم يوم
+    - أيام
+    - افضل وقت
+    - أفضل وقت
+    - أفضل موسم
+    - الطقس
+    - طقس
+    - الجو
+    - المناخ
+    - حرارة
+    - الشتاء
+    - الصيف
+    - ماذا أحمل
+    - نصائح
+    - مكتب سياحي
+    - شركة سياحية
+    - وكالة سفر
+    - رحلة إلى
+    - السفر إلى سوريا
+    - السفر الى سوريا
+    fr:
+    - itinéraire
+    - combien de jours
+    - meilleure période
+    - météo
+    - climat
+    - préparer
+    - conseils
+    - circuit
+    - voyage
+    - agence
+    es:
+    - itinerario
+    - cuántos días
+    - mejor época
+    - clima
+    - tiempo
+    - preparar
+    - consejos
+    - viaje
+    - agencia
+    de:
+    - reiseroute
+    - wie viele tage
+    - beste reisezeit
+    - wetter
+    - klima
+    - planen
+    - tipps
+    - reise
+    - reisebüro
+    tr:
+    - rota
+    - kaç gün
+    - ne zaman
+    - hava durumu
+    - iklim
+    - öneri
+    - tavsiye
+    - seyahat
+    - gezi planı
+    it:
+    - itinerario
+    - quanti giorni
+    - periodo migliore
+    - meteo
+    - clima
+    - consigli
+    - viaggio
+    - agenzia
+    ru:
+    - маршрут
+    - сколько дней
+    - лучшее время
+    - погод
+    - климат
+    - совет
+    - поездк
+    - путешеств
+    - агентств
+    pt:
+    - roteiro
+    - quantos dias
+    - melhor época
+    - clima
+    - dicas
+    - viagem
+    fa:
+    - سفر
+    - برنامه
+    nl:
+    - reis
+    - weer
+- id: places
+  description: Questions about specific cities, sites and regions (assigned when a
+    place is named and no other category matched)
+  keywords: see places.yaml
+- id: general
+  description: General questions about Syria travel that fit no other category
